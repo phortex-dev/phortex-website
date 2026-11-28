@@ -23,6 +23,16 @@
     },
     {
       "date": "2026-11-28",
+      "title": "Boston Scientific says a phone scam let attackers copy data on about 118,000 people",
+      "why": "Boston Scientific is notifying 117,789 people after callers posing as IT or customers tricked staff into giving logins to its cloud business apps. Names, Social Security numbers, ID and insurance details were taken.",
+      "action": "Require your help desk to verify any password or MFA reset with a callback to a known number, and move staff to phishing-resistant MFA such as passkeys.",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/boston-scientific-data-breach",
+      "heat": 3,
+      "cat": "phishing"
+    },
+    {
+      "date": "2026-11-28",
       "title": "Official Q-Dir and DesktopOK downloads were altered to install a remote access trojan",
       "why": "AhnLab found that installers and updates from SoftwareOK's own site ran the real Windows utilities while quietly adding a Python RAT that can run commands and take screenshots.",
       "action": "Check PCs for Q-Dir or DesktopOK, uninstall affected 12.8x builds, reinstall only after checking the file hash, and look for unexpected Python files or scheduled tasks.",
@@ -48,16 +58,6 @@
       "action": "Replace shared FTP logins for client file exchange with per-user accounts on SFTP or a portal with MFA, and reset any FTP passwords you have not changed recently.",
       "source_name": "Cybernews",
       "source_url": "https://cybernews.com/security/afp-data-breach-global-news-platform/",
-      "heat": 3,
-      "cat": "breach"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "FIFA confirms a cyberattack after a new group claims 12 GB of internal files",
-      "why": "FIFA says attackers reached a limited set of personal and business data and it is working with police. The group claims the files came from FIFA's Microsoft environment; that is unverified.",
-      "action": "Review Microsoft 365 sign-in logs and admin roles for unusual access, and confirm every account, including shared and service accounts, uses MFA.",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/204100/data-breach/fifa-confirms-a-cyberattack-hackers-claim-12-gb-of-internal-files.html",
       "heat": 3,
       "cat": "breach"
     },
