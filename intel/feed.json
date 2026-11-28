@@ -12,6 +12,26 @@
   "items": [
     {
       "cat": "news",
+      "source": "BleepingComputer, on The New York Times",
+      "date": "2026-11-25",
+      "title": "Report: intruders using the ARTEX AI attack framework breached a CIA open-source intelligence system",
+      "tldr": "Citing an unnamed source, The New York Times reported that attackers broke into an unclassified CIA system used to analyze public information, with ODNI and the National Geospatial-Intelligence Agency also touched. The source said ARTEX was used and no classified data was exposed; the agencies have not commented.",
+      "smb": "Patch internet-facing systems quickly and alert on bursts of automated scanning or sign-in attempts, since AI attack tools now reach well-defended targets.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
+      "link_label": "Read the BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "Hackaday, on Okta and Permiso",
+      "date": "2026-11-27",
+      "title": "Okta: AI attack agents keep signing up for accounts with the same disposable email service",
+      "tldr": "Okta and Permiso found that four offensive AI frameworks, including ARTEX and Cairn, each chose mail.tm addresses when registering accounts on sites run by Okta and Auth0 customers. The sign-ups peaked in October and November and usually came alongside scanning and break-in attempts against the same targets.",
+      "smb": "Block or flag sign-ups from disposable email domains on your public registration pages and review recent new accounts that used them.",
+      "url": "https://hackaday.com/2026/11/27/this-week-in-security-federal-breaches-leaky-ai-routers-phpaftershell-bluetooth-trailer-brakes/",
+      "link_label": "Read the Hackaday roundup"
+    },
+    {
+      "cat": "news",
       "source": "Help Net Security, on Google",
       "date": "2026-11-26",
       "title": "Google will require AI agents to reach Workspace only through its MCP servers or CLI from February 2027",

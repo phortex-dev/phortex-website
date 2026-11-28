@@ -63,9 +63,16 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>8</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Hackaday, on Okta and Permiso &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Okta: AI attack agents keep signing up for accounts with the same disposable email service</h3>
+        <p class="intel-tldr">Okta and Permiso found that four offensive AI frameworks, including ARTEX and Cairn, each chose mail.tm addresses when registering accounts on sites run by Okta and Auth0 customers. The sign-ups peaked in October and November and usually came alongside scanning and break-in attempts against the same targets.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Block or flag sign-ups from disposable email domains on your public registration pages and review recent new accounts that used them.</div>
+        <a class="intel-link" href="https://hackaday.com/2026/11/27/this-week-in-security-federal-breaches-leaky-ai-routers-phpaftershell-bluetooth-trailer-brakes/" target="_blank" rel="noopener noreferrer">Read the Hackaday roundup &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="voices">
         <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Schneier says this month&#x27;s big outages came from cost cutting, not AI attacks</h3>
@@ -100,6 +107,13 @@
         <p class="intel-tldr">Accenture says attackers broke into Mitel MiCollab phone servers through five flaws before patches shipped on November 16, reaching root in about 30 minutes and backup servers within a day. Their infrastructure was in contact with two commercial AI services, though Accenture cannot say how the AI was used.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Patch any Mitel MiCollab server now, then check it for web shells and unfamiliar accounts, since attackers were inside before the fixes came out.</div>
         <a class="intel-link" href="https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on The New York Times &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Report: intruders using the ARTEX AI attack framework breached a CIA open-source intelligence system</h3>
+        <p class="intel-tldr">Citing an unnamed source, The New York Times reported that attackers broke into an unclassified CIA system used to analyze public information, with ODNI and the National Geospatial-Intelligence Agency also touched. The source said ARTEX was used and no classified data was exposed; the agencies have not commented.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing systems quickly and alert on bursts of automated scanning or sign-in attempts, since AI attack tools now reach well-defended targets.</div>
+        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Wiz Research &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
@@ -471,20 +485,6 @@
         <p class="intel-tldr">Simon Willison shared work with Prime Radiant on an external sandbox pattern, where the coding agent stays outside and every command it runs goes to an isolated mini computer. The setup adds a list of allowed websites and swaps in credentials at the edge so the agent never sees the real secret.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Run AI coding tools inside a container or virtual machine with limited internet access, and keep real passwords and keys out of their reach.</div>
         <a class="intel-link" href="https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Help Net Security interview, Peter Stöckli &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">GitHub&#x27;s Stöckli: fewer prompt instructions and a human check make AI code audits work</h3>
-        <p class="intel-tldr">GitHub Security Lab researcher Peter Stöckli explained that his team starts AI-driven audits by mapping what each part of an app is meant to do, and finds login and permission gaps a good first target. He said extra prompt rules can make newer models worse, and every finding is confirmed by a person before it goes out.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Point an AI review tool at your app&#x27;s login and access checks first, and have a person confirm each finding before acting on it.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/17/peter-stockli-github-ai-security-audits/" target="_blank" rel="noopener noreferrer">Read the interview &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Apple &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Apple splits Mac app-control permissions, citing the risk from more capable AI agents</h3>
-        <p class="intel-tldr">In the macOS 27.3 beta, Apple split the setting that lets apps control other apps into two narrower ones, added ask-every-time options and a menu bar light when one app is driving another. Apple said some apps misused Full Disk Access and that autonomous AI agents raise the stakes.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Review which apps on company Macs have Full Disk Access or Accessibility rights and remove any that do not need them.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/17/apple-macos-app-permission-changes/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
