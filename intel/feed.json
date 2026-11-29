@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "threat_of_the_week": {
     "source": "Microsoft Threat Intelligence",
     "date": "2026-11-25",
@@ -10,6 +10,36 @@
     "link_label": "Read Microsoft's analysis"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Cloud Security Alliance, on HKMA",
+      "date": "2026-11-28",
+      "title": "Hong Kong's bank regulator proposes a register of every AI agent banks put into production",
+      "tldr": "The Hong Kong Monetary Authority has proposed that banks record each AI agent before it goes live, with its owner, tools, access rights, stop switch and logs, and report the ones that can affect money or critical operations. It is a discussion paper with no binding rules yet, and comments are due by February 1, 2027.",
+      "smb": "List every AI agent you run with its owner, what it can access and how to switch it off, and test that switch once.",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-hkma-material-ai-agent-registry-20261128-c/",
+      "link_label": "Read the CSA research note"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security, on CREST",
+      "date": "2026-11-27",
+      "title": "CREST: most penetration testers now use AI, but regulated testers do not let it act alone",
+      "tldr": "A CREST study of 26 testing firms found 81 percent use AI in real work, and most expect it to handle a large share of threat-led testing within a year. None of the regulated providers that answered let AI test without a human in control, and nearly all want client approval before data goes to outside AI.",
+      "smb": "Ask any security tester you hire whether they use AI, where your data goes, and who approves each automated action.",
+      "url": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/",
+      "link_label": "Read Help Net Security's report"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security, on SailPoint",
+      "date": "2026-11-27",
+      "title": "SailPoint: most firms run AI agents, but very few have identity controls built for them",
+      "tldr": "SailPoint research says 79 percent of enterprises have AI agents in production while only 2 percent have identity controls designed for them. The company predicts a major supply chain outage in 2027 caused by an agent with too much access, and says blaming the agent will not shift responsibility.",
+      "smb": "Give each AI agent its own account with only the access it needs, and make sure it cannot change its own permissions.",
+      "url": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/",
+      "link_label": "Read Help Net Security's report"
+    },
     {
       "cat": "news",
       "source": "BleepingComputer, on The New York Times",

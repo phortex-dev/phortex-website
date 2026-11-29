@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Nov 28, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Nov 29, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,30 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>8</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>52</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Cloud Security Alliance, on HKMA &middot; <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Hong Kong&#x27;s bank regulator proposes a register of every AI agent banks put into production</h3>
+        <p class="intel-tldr">The Hong Kong Monetary Authority has proposed that banks record each AI agent before it goes live, with its owner, tools, access rights, stop switch and logs, and report the ones that can affect money or critical operations. It is a discussion paper with no binding rules yet, and comments are due by February 1, 2027.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List every AI agent you run with its owner, what it can access and how to switch it off, and test that switch once.</div>
+        <a class="intel-link" href="https://labs.cloudsecurityalliance.org/research/csa-research-note-hkma-material-ai-agent-registry-20261128-c/" target="_blank" rel="noopener noreferrer">Read the CSA research note &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on CREST &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">CREST: most penetration testers now use AI, but regulated testers do not let it act alone</h3>
+        <p class="intel-tldr">A CREST study of 26 testing firms found 81 percent use AI in real work, and most expect it to handle a large share of threat-led testing within a year. None of the regulated providers that answered let AI test without a human in control, and nearly all want client approval before data goes to outside AI.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask any security tester you hire whether they use AI, where your data goes, and who approves each automated action.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/" target="_blank" rel="noopener noreferrer">Read Help Net Security&#x27;s report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on SailPoint &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">SailPoint: most firms run AI agents, but very few have identity controls built for them</h3>
+        <p class="intel-tldr">SailPoint research says 79 percent of enterprises have AI agents in production while only 2 percent have identity controls designed for them. The company predicts a major supply chain outage in 2027 caused by an agent with too much access, and says blaming the agent will not shift responsibility.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own account with only the access it needs, and make sure it cannot change its own permissions.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/" target="_blank" rel="noopener noreferrer">Read Help Net Security&#x27;s report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Hackaday, on Okta and Permiso &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Okta: AI attack agents keep signing up for accounts with the same disposable email service</h3>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">Uber told state regulators that stolen credentials belonging to a service provider, reported to be AI firm Fireworks, were used to open a cloud storage area Uber had set up for that vendor. Images and text from driver&#x27;s licenses were taken, and Uber&#x27;s alerts never fired because the logins were valid.</p>
         <div class="intel-smb"><span>SMB takeaway</span>List every AI vendor that holds copies of your customer data, delete what they no longer need, and require them to tell you within days of a breach.</div>
         <a class="intel-link" href="https://therecord.media/uber-says-150000-impacted-third-party-breach" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Palo Alto Networks &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Survey: 40% of companies could not reconstruct what an AI agent had done</h3>
-        <p class="intel-tldr">Palo Alto Networks&#x27; 2026 cloud security survey found nearly every firm lets AI agents act in its development pipelines, and about three in four let them change code or production systems. More than half log agent actions under developers&#x27; own accounts, and 40% have failed to retrace an agent&#x27;s steps.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own named account and keep its activity log separate from staff logs, so you can see exactly what it changed.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/17/palo-alto-networks-ai-cloud-security-risks-report/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Anthropic &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Anthropic will publish serious bugs it reports after 30 days instead of 90, starting in January</h3>
-        <p class="intel-tldr">From January 1, 2027, Anthropic will make high and critical flaws it reports to software makers public after 30 days, and other bugs after 45. It says AI now helps write fixes faster and keeps rediscovering the same flaws, so long quiet periods no longer protect users.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask your key software vendors how fast they ship security fixes, and plan to install critical patches within a couple of weeks of release.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/17/anthropic-vulnerability-disclosure-days/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Simon Willison&#x27;s Weblog &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Willison: run the code your coding agent writes in a separate sandbox, not on your laptop</h3>
-        <p class="intel-tldr">Simon Willison shared work with Prime Radiant on an external sandbox pattern, where the coding agent stays outside and every command it runs goes to an isolated mini computer. The setup adds a list of allowed websites and swaps in credentials at the edge so the agent never sees the real secret.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Run AI coding tools inside a container or virtual machine with limited internet access, and keep real passwords and keys out of their reach.</div>
-        <a class="intel-link" href="https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
