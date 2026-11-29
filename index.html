@@ -145,37 +145,37 @@
 <!-- TLDR:START -->
 <section class="compact" id="tldr" aria-labelledby="tldr-heading">
   <div class="container">
-    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-11-28">November 28, 2026</time></div>
+    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-11-29">November 29, 2026</time></div>
     <h2 class="heading-md" id="tldr-heading">Today&rsquo;s top security stories, <span class="text-accent-cyan">ranked</span></h2>
     <div class="tl-grid">
 <article class="tl-card tl-feature" data-cat="patch">
   <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Critical WP Rocket WordPress plugin flaw is under active attack</h3>
-    <p class="tl-why">Attackers began exploiting a critical WP Rocket flaw on November 25 to plant and run PHP files. Sites on versions before 3.24.2 are exposed if CSS background LazyLoad or Host Fonts Locally is turned on.</p>
-    <p class="tl-do"><strong>Do this:</strong> Update WP Rocket to 3.24.2 or later today, then check wp-content and uploads for unexpected PHP files such as wp-media-*.php, since updating does not remove them.</p>
-    <a class="tl-src" href="https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/" target="_blank" rel="noopener noreferrer">Patchstack &rarr;</a>
+    <h3 class="tl-title">CISA confirms attacks on two GeoServer flaws and adds the Drupal takeover bug to its list</h3>
+    <p class="tl-why">CISA added two GeoServer flaws that let outsiders read server files or skip access checks, plus the Drupal core site-takeover bug, to its exploited list. Agencies and businesses running either one are being probed now.</p>
+    <p class="tl-do"><strong>Do this:</strong> Update GeoServer and Drupal core to their latest releases today, then check web server logs for unusual requests to those sites.</p>
+    <a class="tl-src" href="https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html" target="_blank" rel="noopener noreferrer">Security Affairs &rarr;</a>
+  </div>
+</article>
+<article class="tl-card tl-feature" data-cat="patch">
+  <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
+  <div class="tl-body">
+    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">12-year-old Linux file-sharing flaw lets an attacker get root without a password</h3>
+    <p class="tl-why">A critical bug in the Linux kernel&#x27;s NFS server, called NFS2ROOT, lets anyone who can reach port 2049 take full control. File servers, NAS boxes and storage nodes are at risk. No attacks are reported yet.</p>
+    <p class="tl-do"><strong>Do this:</strong> Install your distribution&#x27;s kernel update for NFS2ROOT on any server or NAS sharing files over NFS, reboot, and block port 2049 from networks that don&#x27;t need it.</p>
+    <a class="tl-src" href="https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html" target="_blank" rel="noopener noreferrer">Security Affairs &rarr;</a>
   </div>
 </article>
 <article class="tl-card tl-feature" data-cat="breach">
   <div class="tl-art tl-art-md" style="--c:#8B5CF6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v12c0 3 6 5 13 5s13-2 13-5V12"/><path d="M11 24v10c0 3 6 5 13 5"/><path d="M33 31l6 6M39 31l-6 6"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">UK benefits agency takes Universal Credit services offline after a cyber incident</h3>
-    <p class="tl-why">The Department for Work and Pensions shut down online claims and sign-ins late Thursday as a precaution. It says payments continue and the incident is not ransomware; scope and data access are still unknown.</p>
-    <p class="tl-do"><strong>Do this:</strong> Write down who can shut systems off in an incident and how you will tell customers, and remind staff that scammers exploit outages with fake messages.</p>
-    <a class="tl-src" href="https://cybernews.com/security/uk-government-benefits-system-dwp-offline" target="_blank" rel="noopener noreferrer">Cybernews &rarr;</a>
-  </div>
-</article>
-<article class="tl-card tl-feature" data-cat="phishing">
-  <div class="tl-art tl-art-md" style="--c:#F5A524" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="34" height="24" rx="3"/><path d="M7 15l17 12 17-12"/><path d="M33 30v6a4 4 0 0 1-8 0"/></svg></div>
-  <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#F5A524">Phishing</span><span class="tl-heat" title="Heat 3 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Notable</span></div>
-    <h3 class="tl-title">Boston Scientific says a phone scam let attackers copy data on about 118,000 people</h3>
-    <p class="tl-why">Boston Scientific is notifying 117,789 people after callers posing as IT or customers tricked staff into giving logins to its cloud business apps. Names, Social Security numbers, ID and insurance details were taken.</p>
-    <p class="tl-do"><strong>Do this:</strong> Require your help desk to verify any password or MFA reset with a callback to a known number, and move staff to phishing-resistant MFA such as passkeys.</p>
-    <a class="tl-src" href="https://gbhackers.com/boston-scientific-data-breach" target="_blank" rel="noopener noreferrer">GBHackers &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 3 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Notable</span></div>
+    <h3 class="tl-title">FIFA confirms hackers reached a limited set of personal and business information</h3>
+    <p class="tl-why">Soccer&#x27;s governing body says intruders accessed personal and business data and that it is working with law enforcement. A group calling itself the Handsome Boy Hacking Club claimed more than 12 GB of internal files.</p>
+    <p class="tl-do"><strong>Do this:</strong> Treat emails that mention FIFA, tickets or World Cup business with extra care, and verify any payment or login request through a channel you already trust.</p>
+    <a class="tl-src" href="https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
   </div>
 </article>
     </div>
