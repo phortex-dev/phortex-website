@@ -23,6 +23,16 @@
     },
     {
       "date": "2026-11-29",
+      "title": "Telegram warns iPhone users that older iOS versions are being hacked through websites",
+      "why": "Telegram sent an in-app warning to users on outdated iOS. Exploit kits called Coruna and DarkSword take over older iPhones when Safari opens a booby-trapped page, then steal messages, passwords and wallet keys.",
+      "action": "Update every company iPhone to the newest iOS it supports, check the version under Settings, General, About, and replace devices that can no longer get updates.",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks/",
+      "heat": 3,
+      "cat": "browser"
+    },
+    {
+      "date": "2026-11-29",
       "title": "FIFA confirms hackers reached a limited set of personal and business information",
       "why": "Soccer's governing body says intruders accessed personal and business data and that it is working with law enforcement. A group calling itself the Handsome Boy Hacking Club claimed more than 12 GB of internal files.",
       "action": "Treat emails that mention FIFA, tickets or World Cup business with extra care, and verify any payment or login request through a channel you already trust.",
@@ -33,6 +43,16 @@
     },
     {
       "date": "2026-11-29",
+      "title": "Booba ransomware spread from a US water plant into the local government's network",
+      "why": "ThreatDown says the ransomware started on an East Coast water plant network run by a different provider, then encrypted local government files from a machine with no security software. Water operations were not disrupted.",
+      "action": "List every computer and network your business runs, including ones a second vendor manages, and make sure each one has monitoring and security software installed.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html",
+      "heat": 3,
+      "cat": "ransomware"
+    },
+    {
+      "date": "2026-11-29",
       "title": "Fake Facebook ads for Canva, CapCut and Office spread malware that steals business pages",
       "why": "Bitdefender found thousands of Meta ads pushing the SYS01 stealer, which grabs browser cookies and takes over Facebook Business and ad accounts, then uses them to buy more malicious ads.",
       "action": "Download software only from the vendor's own site, turn on two-factor sign-in for Meta Business accounts, and review who has admin access to your pages and ad accounts.",
@@ -40,26 +60,6 @@
       "source_url": "https://gbhackers.com/fake-facebook-ads/",
       "heat": 3,
       "cat": "malware"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "A Microsoft Store app was used to install a remote access trojan on Windows PCs",
-      "why": "eSentire found a fake Snipping Tool download that installed a Microsoft Store app called Setup Assistant, which then loaded Vinci RAT for full remote control. Lookalike Teams download pages were part of the same setup.",
-      "action": "Block installs from the Microsoft Store on work PCs unless approved, and remind staff to get Teams and other tools only from links IT provides.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "heat": 3,
-      "cat": "malware"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "November Windows updates can break sign-in for some proxies and single sign-on tools",
-      "why": "Microsoft says updates from November 10 onward require signed NTLM connections on Windows clients, which can cause logon failures with some third-party proxies, SSO and packaging tools. Servers will enforce it in May 2027.",
-      "action": "If users report new sign-in failures, check the NTLM Operational log for Event ID 4021 and ask the affected vendor for an update rather than removing the Windows patch.",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/windows-ntlm-security-update-causes-authentication-failures/",
-      "heat": 2,
-      "cat": "patch"
     },
     {
       "date": "2026-11-28",

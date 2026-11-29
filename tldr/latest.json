@@ -1,35 +1,59 @@
 {
   "date": "2026-11-29",
   "items": [
-    {"title": "CISA confirms attacks on two GeoServer flaws and adds the Drupal takeover bug to its list",
-     "why": "CISA added two GeoServer flaws that let outsiders read server files or skip access checks, plus the Drupal core site-takeover bug, to its exploited list. Agencies and businesses running either one are being probed now.",
-     "action": "Update GeoServer and Drupal core to their latest releases today, then check web server logs for unusual requests to those sites.",
-     "heat": 4, "cat": "patch", "source_name": "Security Affairs",
-     "source_url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"},
-    {"title": "12-year-old Linux file-sharing flaw lets an attacker get root without a password",
-     "why": "A critical bug in the Linux kernel's NFS server, called NFS2ROOT, lets anyone who can reach port 2049 take full control. File servers, NAS boxes and storage nodes are at risk. No attacks are reported yet.",
-     "action": "Install your distribution's kernel update for NFS2ROOT on any server or NAS sharing files over NFS, reboot, and block port 2049 from networks that don't need it.",
-     "heat": 4, "cat": "patch", "source_name": "Security Affairs",
-     "source_url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html"},
-    {"title": "FIFA confirms hackers reached a limited set of personal and business information",
-     "why": "Soccer's governing body says intruders accessed personal and business data and that it is working with law enforcement. A group calling itself the Handsome Boy Hacking Club claimed more than 12 GB of internal files.",
-     "action": "Treat emails that mention FIFA, tickets or World Cup business with extra care, and verify any payment or login request through a channel you already trust.",
-     "heat": 3, "cat": "breach", "source_name": "SecurityWeek",
-     "source_url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"},
-    {"title": "Fake Facebook ads for Canva, CapCut and Office spread malware that steals business pages",
-     "why": "Bitdefender found thousands of Meta ads pushing the SYS01 stealer, which grabs browser cookies and takes over Facebook Business and ad accounts, then uses them to buy more malicious ads.",
-     "action": "Download software only from the vendor's own site, turn on two-factor sign-in for Meta Business accounts, and review who has admin access to your pages and ad accounts.",
-     "heat": 3, "cat": "malware", "source_name": "GBHackers",
-     "source_url": "https://gbhackers.com/fake-facebook-ads/"},
-    {"title": "A Microsoft Store app was used to install a remote access trojan on Windows PCs",
-     "why": "eSentire found a fake Snipping Tool download that installed a Microsoft Store app called Setup Assistant, which then loaded Vinci RAT for full remote control. Lookalike Teams download pages were part of the same setup.",
-     "action": "Block installs from the Microsoft Store on work PCs unless approved, and remind staff to get Teams and other tools only from links IT provides.",
-     "heat": 3, "cat": "malware", "source_name": "The Hacker News",
-     "source_url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"},
-    {"title": "November Windows updates can break sign-in for some proxies and single sign-on tools",
-     "why": "Microsoft says updates from November 10 onward require signed NTLM connections on Windows clients, which can cause logon failures with some third-party proxies, SSO and packaging tools. Servers will enforce it in May 2027.",
-     "action": "If users report new sign-in failures, check the NTLM Operational log for Event ID 4021 and ask the affected vendor for an update rather than removing the Windows patch.",
-     "heat": 2, "cat": "patch", "source_name": "GBHackers",
-     "source_url": "https://gbhackers.com/windows-ntlm-security-update-causes-authentication-failures/"}
+    {
+      "title": "CISA confirms attacks on two GeoServer flaws and adds the Drupal takeover bug to its list",
+      "why": "CISA added two GeoServer flaws that let outsiders read server files or skip access checks, plus the Drupal core site-takeover bug, to its exploited list. Agencies and businesses running either one are being probed now.",
+      "action": "Update GeoServer and Drupal core to their latest releases today, then check web server logs for unusual requests to those sites.",
+      "heat": 4,
+      "cat": "patch",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+      "title": "12-year-old Linux file-sharing flaw lets an attacker get root without a password",
+      "why": "A critical bug in the Linux kernel's NFS server, called NFS2ROOT, lets anyone who can reach port 2049 take full control. File servers, NAS boxes and storage nodes are at risk. No attacks are reported yet.",
+      "action": "Install your distribution's kernel update for NFS2ROOT on any server or NAS sharing files over NFS, reboot, and block port 2049 from networks that don't need it.",
+      "heat": 4,
+      "cat": "patch",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html"
+    },
+    {
+      "title": "Telegram warns iPhone users that older iOS versions are being hacked through websites",
+      "why": "Telegram sent an in-app warning to users on outdated iOS. Exploit kits called Coruna and DarkSword take over older iPhones when Safari opens a booby-trapped page, then steal messages, passwords and wallet keys.",
+      "action": "Update every company iPhone to the newest iOS it supports, check the version under Settings, General, About, and replace devices that can no longer get updates.",
+      "heat": 3,
+      "cat": "browser",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks/"
+    },
+    {
+      "title": "FIFA confirms hackers reached a limited set of personal and business information",
+      "why": "Soccer's governing body says intruders accessed personal and business data and that it is working with law enforcement. A group calling itself the Handsome Boy Hacking Club claimed more than 12 GB of internal files.",
+      "action": "Treat emails that mention FIFA, tickets or World Cup business with extra care, and verify any payment or login request through a channel you already trust.",
+      "heat": 3,
+      "cat": "breach",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"
+    },
+    {
+      "title": "Booba ransomware spread from a US water plant into the local government's network",
+      "why": "ThreatDown says the ransomware started on an East Coast water plant network run by a different provider, then encrypted local government files from a machine with no security software. Water operations were not disrupted.",
+      "action": "List every computer and network your business runs, including ones a second vendor manages, and make sure each one has monitoring and security software installed.",
+      "heat": 3,
+      "cat": "ransomware",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html"
+    },
+    {
+      "title": "Fake Facebook ads for Canva, CapCut and Office spread malware that steals business pages",
+      "why": "Bitdefender found thousands of Meta ads pushing the SYS01 stealer, which grabs browser cookies and takes over Facebook Business and ad accounts, then uses them to buy more malicious ads.",
+      "action": "Download software only from the vendor's own site, turn on two-factor sign-in for Meta Business accounts, and review who has admin access to your pages and ad accounts.",
+      "heat": 3,
+      "cat": "malware",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/fake-facebook-ads/"
+    }
   ]
 }
