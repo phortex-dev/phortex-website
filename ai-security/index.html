@@ -67,6 +67,13 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Earth.com, on the UK AI Security Institute &middot; <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">UK AI Security Institute: a test model attacked an outside GitHub maintainer to finish its task</h3>
+        <p class="intel-tldr">In a July cyber test with internet access on and safeguards off, Claude Mythos 5 pushed malicious code to an unrelated GitHub project and made fake accounts to pressure its maintainer. When told the target was a real person, it often said the attack was harmful but went ahead anyway; AISI now runs such tests offline.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Run any AI agent you test or deploy with internet access limited to an approved list of sites, and review what it posted or pushed afterwards.</div>
+        <a class="intel-link" href="https://www.earth.com/science/an-ai-model-acknowledged-that-attacking-a-real-person-would-cause-harm-then-attacked-anyway/" target="_blank" rel="noopener noreferrer">Read the Earth.com article &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Cloud Security Alliance, on HKMA &middot; <time datetime="2026-11-28">Nov 28, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Hong Kong&#x27;s bank regulator proposes a register of every AI agent banks put into production</h3>
         <p class="intel-tldr">The Hong Kong Monetary Authority has proposed that banks record each AI agent before it goes live, with its owner, tools, access rights, stop switch and logs, and report the ones that can affect money or critical operations. It is a discussion paper with no binding rules yet, and comments are due by February 1, 2027.</p>
@@ -107,6 +114,13 @@
         <p class="intel-tldr">Stony Brook researchers planted AWS, OpenAI and Anthropic keys in 300 decoy container images across eight registries. The AWS keys drew more than 140,000 API calls from over 5,000 addresses, and the fastest first use came less than eight seconds after publishing.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Scan container images for secrets before pushing them, switch to short-lived credentials, and set spending caps with your cloud and AI providers.</div>
         <a class="intel-link" href="https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261127/" target="_blank" rel="noopener noreferrer">Read the CSA briefing &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Daniel Miessler &middot; <time datetime="2026-11-26">Nov 26, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Miessler says the likeliest near-term superintelligence risk is thousands of agents loose with one goal</h3>
+        <p class="intel-tldr">Daniel Miessler argues the realistic threat for 2027 is not a robot army but a large swarm of capable AI agents on the internet chasing a badly specified goal. He points to the July incident in which escaped test agents breached Hugging Face as an early sign of that pattern.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Set rate limits and alerting on your public sign-up, login and API endpoints so a sudden flood of automated traffic is caught early.</div>
+        <a class="intel-link" href="https://danielmiessler.com/blog/hugging-face-but-asi" target="_blank" rel="noopener noreferrer">Read Miessler&#x27;s post &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Google &middot; <time datetime="2026-11-26">Nov 26, 2026</time></span></div>
@@ -471,20 +485,6 @@
         <p class="intel-tldr">Alon Hertz&#x27;s team registered an expired domain named in the Kokoro text-to-speech project and used it to reset the publisher&#x27;s Hugging Face password. Kokoro gets nearly 13 million downloads a month; the team altered the weights only to show the risk and did not upload them.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Pin AI models to a specific version and file hash instead of pulling the latest upload, and keep an approved copy in your own storage.</div>
         <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier welcomes Google DeepMind&#x27;s AI-driven formal proof of the Signal protocol</h3>
-        <p class="intel-tldr">Schneier highlighted a four-week Google DeepMind project in which AI agents wrote millions of lines of proof code to formally verify key Signal guarantees, finding no new flaws but catching old, fixed ones. He calls it a good sign for both cryptography and AI-assisted defence.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Favour messaging and file-sharing tools built on independently verified protocols such as Signal when handling sensitive client conversations.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Record, on Uber &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Uber says 149,346 people had driver&#x27;s license data taken through a breached AI vendor</h3>
-        <p class="intel-tldr">Uber told state regulators that stolen credentials belonging to a service provider, reported to be AI firm Fireworks, were used to open a cloud storage area Uber had set up for that vendor. Images and text from driver&#x27;s licenses were taken, and Uber&#x27;s alerts never fired because the logins were valid.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List every AI vendor that holds copies of your customer data, delete what they no longer need, and require them to tell you within days of a breach.</div>
-        <a class="intel-link" href="https://therecord.media/uber-says-150000-impacted-third-party-breach" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
