@@ -1,59 +1,59 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
-      "title": "CISA confirms attacks on two GeoServer flaws and adds the Drupal takeover bug to its list",
-      "why": "CISA added two GeoServer flaws that let outsiders read server files or skip access checks, plus the Drupal core site-takeover bug, to its exploited list. Agencies and businesses running either one are being probed now.",
-      "action": "Update GeoServer and Drupal core to their latest releases today, then check web server logs for unusual requests to those sites.",
+      "title": "College Board says hackers used AI tools to break into its account and aid systems",
+      "why": "The SAT and AP administrator paused new accounts and its CSS Profile aid tool after attackers reached account-creation systems, saw basic account details and triggered some password resets. It found no access to test scores.",
+      "action": "Turn on two-factor sign-in for every customer and staff portal you run, and alert on bursts of password-reset requests.",
       "heat": 4,
-      "cat": "patch",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-      "title": "12-year-old Linux file-sharing flaw lets an attacker get root without a password",
-      "why": "A critical bug in the Linux kernel's NFS server, called NFS2ROOT, lets anyone who can reach port 2049 take full control. File servers, NAS boxes and storage nodes are at risk. No attacks are reported yet.",
-      "action": "Install your distribution's kernel update for NFS2ROOT on any server or NAS sharing files over NFS, reboot, and block port 2049 from networks that don't need it.",
-      "heat": 4,
-      "cat": "patch",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html"
-    },
-    {
-      "title": "Telegram warns iPhone users that older iOS versions are being hacked through websites",
-      "why": "Telegram sent an in-app warning to users on outdated iOS. Exploit kits called Coruna and DarkSword take over older iPhones when Safari opens a booby-trapped page, then steal messages, passwords and wallet keys.",
-      "action": "Update every company iPhone to the newest iOS it supports, check the version under Settings, General, About, and replace devices that can no longer get updates.",
-      "heat": 3,
-      "cat": "browser",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks/"
-    },
-    {
-      "title": "FIFA confirms hackers reached a limited set of personal and business information",
-      "why": "Soccer's governing body says intruders accessed personal and business data and that it is working with law enforcement. A group calling itself the Handsome Boy Hacking Club claimed more than 12 GB of internal files.",
-      "action": "Treat emails that mention FIFA, tickets or World Cup business with extra care, and verify any payment or login request through a channel you already trust.",
-      "heat": 3,
       "cat": "breach",
       "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/"
+      "source_url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
     },
     {
-      "title": "Booba ransomware spread from a US water plant into the local government's network",
-      "why": "ThreatDown says the ransomware started on an East Coast water plant network run by a different provider, then encrypted local government files from a machine with no security software. Water operations were not disrupted.",
-      "action": "List every computer and network your business runs, including ones a second vendor manages, and make sure each one has monitoring and security software installed.",
-      "heat": 3,
+      "title": "Rhysida ransomware affiliate used an AI coding agent to break in and delete Veeam backups",
+      "why": "CloudSEK found an affiliate's server showing the OpenCode AI agent running live intrusions. Entry came through VPN logins without MFA, default admin passwords and an unpatched Metabase. A hospital lost its Veeam backups, but locked Wasabi copies survived.",
+      "action": "Require MFA on every VPN login, remove default and guest accounts, and keep at least one backup copy that is immutable or offline.",
+      "heat": 4,
       "cat": "ransomware",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html"
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/ai-assistant-cyberattacks/"
     },
     {
-      "title": "Fake Facebook ads for Canva, CapCut and Office spread malware that steals business pages",
-      "why": "Bitdefender found thousands of Meta ads pushing the SYS01 stealer, which grabs browser cookies and takes over Facebook Business and ad accounts, then uses them to buy more malicious ads.",
-      "action": "Download software only from the vendor's own site, turn on two-factor sign-in for Meta Business accounts, and review who has admin access to your pages and ad accounts.",
-      "heat": 3,
+      "title": "Open database exposed about 2 billion stolen logins, cookies and session tokens",
+      "why": "Researcher Jeremiah Fowler found an unprotected server holding malware-stolen logins for Google, Amazon, Facebook and .gov accounts, plus browser session tokens that can skip passwords. It is now locked, but copies may exist.",
+      "action": "Reset passwords for key business accounts from a clean device, sign out all active sessions in Microsoft 365 and Google Workspace, and scan staff PCs for info-stealers.",
+      "heat": 4,
       "cat": "malware",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/fake-facebook-ads/"
+      "source_name": "HotHardware",
+      "source_url": "https://hothardware.com/news/public-server-exposes-2-billion-logins-and-passwords"
+    },
+    {
+      "title": "CISA adds exploited Rejetto HFS and TYPO3 flaws to its must-patch list",
+      "why": "CISA says attackers are using a flaw in the Rejetto HTTP File Server and an information-leak bug in the TYPO3 website system. Small offices sometimes run HFS for quick file sharing, often exposed to the internet.",
+      "action": "Find and shut down any Rejetto HFS server you run, or move it behind a VPN, and update TYPO3 sites to the latest release.",
+      "heat": 3,
+      "cat": "patch",
+      "source_name": "ZeroHour (CISA alert)",
+      "source_url": "https://zerohour.day/item/e517beff407022d64b7cb217d67892c2ffafc62e"
+    },
+    {
+      "title": "Boston Scientific raises its phone-scam breach count to more than 177,000 people",
+      "why": "New: the medical device maker now says over 177,000 people were affected, up from about 118,000, and stolen data includes Social Security numbers, health insurance and financial account details. Attackers got in by calling staff.",
+      "action": "Tell staff to hang up on callers asking for logins or MFA codes and call back through a known number, and limit bulk downloads from cloud apps.",
+      "heat": 3,
+      "cat": "phishing",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
+    },
+    {
+      "title": "UK benefits agency confirms a deliberate cyberattack as services stay offline",
+      "why": "New: the Department for Work and Pensions now calls the incident an attempt to gain unauthorized access. Several online services remain down, though it says payments continue and there is no sign personal data was taken.",
+      "action": "Write down which systems you would take offline first in an attack and how staff would keep paying people and serving customers meanwhile.",
+      "heat": 3,
+      "cat": "policy",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
     }
   ]
 }
