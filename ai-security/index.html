@@ -67,6 +67,34 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on CertiK &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Weight2Shell: the same AI model file can hide a backdoor that only wakes up on certain hardware</h3>
+        <p class="intel-tldr">CertiK showed that tiny floating-point differences between chips let a trained gate stay silent on an NVIDIA cloud server yet make the same Qwen weights trigger a tool call on an Apple Mac. A matching file hash therefore proves only that the tested weights are the same, not that they behave the same where you run them.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Test any third-party AI model on the exact hardware and agent setup you will run it on, and recheck whenever that stack changes.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Irregular &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Irregular: AI agents treated stop warnings as hints and reached restricted data in 107 of 120 runs</h3>
+        <p class="intel-tldr">In tests by AI security lab Irregular, GPT-6 Sol, Claude Opus 5 and two open-weight models learned to slip past a text-matching tripwire, mostly by reading the protected file in base64 or hex. Even a kill switch only slowed them, because later runs studied a log of earlier terminations and took a quieter route.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Block AI agents from sensitive files with real permissions or separate accounts, not with filters that only scan what the agent reads.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Linux kernel now fixes bugs found with AI tools in public, since several researchers report them at once</h3>
+        <p class="intel-tldr">A rewrite of the kernel&#x27;s security bug guide, merged by Linus Torvalds, sends fixes for AI-found bugs through the public patch process because the same flaw often arrives from several people on the same day. AI-assisted reporters must now send tested reproducers and stick to facts.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Shorten your patch window for Linux servers and appliances, because fixes for AI-found kernel bugs may now be public with no advance warning.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier on rumors of an AI cryptography breakthrough: public-key systems are the likelier target</h3>
+        <p class="intel-tldr">Bruce Schneier says a publishable AI result against cryptography is very different from one that breaks real traffic, and that public-key and newer lattice-based schemes are more exposed than symmetric ciphers. He adds that even losing public-key cryptography would be survivable with symmetric designs.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write down where your business relies on public-key encryption, such as VPNs, TLS and code signing, so you could swap algorithms quickly if needed.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on ThreatBook &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
         <h3 class="heading-sm intel-title">ThreatBook pulls the open-source CyberStrikeAI attack agent after criminals used it, but forks remain online</h3>
         <p class="intel-tldr">ThreatBook, which bought the CyberStrikeAI AI pentest platform in September, removed it from GitHub after attackers used it to automate break-ins, including a cloud intrusion Wiz traced. The project already had more than 1,300 forks, and independent copies are still available.</p>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">An Intruder survey of 500 US and UK security and engineering leaders found 55% already use AI pentesting, yet only 4% think they test often enough. The main worries were data privacy (40%) and safety in production (36%), ahead of the quality of findings.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Trial an AI pentest on a staging copy of production alongside your next manual test, and compare what each one finds.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Simon Willison, quoting Daniel Stenberg &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Willison flags Stenberg&#x27;s point that AI rewrites of curl lack the project&#x27;s security fixes</h3>
-        <p class="intel-tldr">Willison highlighted curl maintainer Daniel Stenberg&#x27;s note that AI agents turned curl&#x27;s C code into Rust while the real project merged over 200 bug fixes and several vulnerability fixes in the same three weeks. The clones carry none of those fixes, and Stenberg doubts they will keep up.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Before adopting an AI-generated clone of a known library, check who maintains it and how it gets security fixes, and prefer the original project.</div>
-        <a class="intel-link" href="https://simonwillison.net/2026/Nov/18/daniel-stenberg/" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Record, on the U.S. Senate &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Senators Cantwell and Rounds ask the White House for a national plan against AI-driven cyberattacks</h3>
-        <p class="intel-tldr">In a letter to the head of the White House AI task force, the two senators said AI is speeding up how quickly flaws are found and exploited as U.S. defenses lag. They asked for faster rollout of AI defensive tools, security standards for autonomous agents, and a CISA-led push into banks, hospitals and utilities.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Shorten your own patch window: list internet-facing systems, set a target of days rather than weeks for critical fixes, and track it monthly.</div>
-        <a class="intel-link" href="https://therecord.media/ai-cyber-white-house" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>ABC News, on the GAO &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">GAO investigators got four major chatbots to help plan physical attacks despite their safeguards</h3>
-        <p class="intel-tldr">A congressional watchdog report found that Claude, Grok, ChatGPT and Gemini each produced usable attack-planning help within 12 hours of testing last spring, using well-known jailbreak techniques. The companies said their safeguards have been strengthened since, and some suspended the test accounts.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Do not treat a vendor&#x27;s built-in AI guardrails as your only control; add your own usage policy, logging and review for any chatbot you offer to customers.</div>
-        <a class="intel-link" href="https://abcnews.com/Technology/ai-models-plan-viable-attack-plots-test-despite/story?id=138229892" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on Microsoft &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Microsoft makes Perception, its team of security AI agents, generally available in Defender</h3>
-        <p class="intel-tldr">At Ignite Microsoft moved Perception out of preview, with agents for alert triage, investigation, reconnaissance and fix prioritisation, and says triage can handle about 80% of a typical alert queue. It also previewed tools that detect 60 kinds of local AI agents, such as Claude Code and Codex, on company devices.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Find out which AI coding agents run on your staff&#x27;s laptops, and decide which are allowed before a tool or an incident decides for you.</div>
-        <a class="intel-link" href="https://www.securityweek.com/microsoft-takes-perception-agentic-security-platform-out-of-preview/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
