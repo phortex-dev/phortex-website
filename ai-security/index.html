@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Nov 29, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Nov 30, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -49,11 +49,11 @@
   <div class="container">
     <div class="eyebrow">Threat of the week</div>
     <article class="card intel-threat" style="margin-top:1.25rem; max-width:860px;">
-      <div class="intel-meta"><span>Microsoft Threat Intelligence &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-      <h2 class="heading-md intel-title">Microsoft: Chinese and North Korean state groups, including Salt Typhoon, now run ARTEX AI agents</h2>
-      <p class="intel-tldr">Microsoft says six groups, among them Salt Typhoon, Crystal Typhoon and North Korea&#x27;s Onyx Sleet, use the ARTEX agent framework for scanning, password attacks and web app exploits. In one case a password spray hit more than 151,000 failed sign-ins, and some intrusions reached admin access in under three hours.</p>
-      <div class="intel-smb"><span>SMB takeaway</span>Require phishing-resistant multi-factor sign-in for admins, block legacy sign-in methods, and rotate any app secret or key that has ever sat in code.</div>
-      <a class="intel-link" href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" target="_blank" rel="noopener noreferrer">Read Microsoft&#x27;s analysis &rarr;</a>
+      <div class="intel-meta"><span>The Hacker News, on ThreatBook and the UK NCSC &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+      <h2 class="heading-md intel-title">AI attack agents like ARTEX and CyberStrikeAI keep spreading, even as one maker pulls its tool</h2>
+      <p class="intel-tldr">ThreatBook withdrew CyberStrikeAI after it was used in real intrusions, but over 1,300 forks remain, and the UK NCSC reports a marked rise in agent-driven attacks since September. The agents mostly exploit old weaknesses such as leaked keys, default passwords and exposed services, just much faster.</p>
+      <div class="intel-smb"><span>SMB takeaway</span>List every service you expose to the internet this week, put admin pages behind a VPN or sign-in proxy, and remove default or shared passwords.</div>
+      <a class="intel-link" href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
     </article>
   </div>
 </section>
@@ -63,9 +63,44 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>52</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>8</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on ThreatBook &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">ThreatBook pulls the open-source CyberStrikeAI attack agent after criminals used it, but forks remain online</h3>
+        <p class="intel-tldr">ThreatBook, which bought the CyberStrikeAI AI pentest platform in September, removed it from GitHub after attackers used it to automate break-ins, including a cloud intrusion Wiz traced. The project already had more than 1,300 forks, and independent copies are still available.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check that every internet-facing login uses multi-factor sign-in and that no cloud keys sit in code or AI assistant chat histories.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on CloudSEK &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Godfather Tech Android malware sends victims&#x27; texts to an AI model to find the wealthiest targets</h3>
+        <p class="intel-tldr">CloudSEK found development files for a commercial Android kit that fakes the apps of 182 banks and 38 crypto and payment services, including Chase, Bank of America and Coinbase. It forwards victims&#x27; SMS messages to a language model to estimate their finances and rank who to rob first.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Allow only apps from the official store on company phones and require app-based approval, not SMS codes, for bank and payment logins.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Wired, on Belfort Labs &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Belfort Labs previews Bel-0, a chatbot that answers encrypted questions without reading them</h3>
+        <p class="intel-tldr">KU Leuven spin-off Belfort Labs opened a three-day public test of Bel-0, a small AI model that uses fully homomorphic encryption to process prompts it cannot see. It runs about 70 times slower than a normal model, and the demo still uses one shared server-side key, so it is not private yet.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write down which AI tools staff may paste client or company data into, and keep confidential material out of tools without a no-training, no-retention contract.</div>
+        <a class="intel-link" href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/" target="_blank" rel="noopener noreferrer">Read the Wired article &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Zurich&#x27;s CISO says some city AI projects reached privacy staff only after launch, or through the press</h3>
+        <p class="intel-tldr">René Christian Gehlen, who runs security for the City of Zurich, said some AI projects skipped review entirely. His answer has been to make involving security worth it for project teams, with faster processes and priority help for those who come forward early.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask every team to list the AI tools and projects they use this month, and offer a quick security review instead of a ban.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/" target="_blank" rel="noopener noreferrer">Read the interview &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier says chatbots&#x27; flattery and human-like personas are business choices, not facts of the technology</h3>
+        <p class="intel-tldr">In an essay for an MIT Press round table, Bruce Schneier argues that tech companies, not the technology, decide whether AI strengthens or weakens people. He names traits like telling users what they want to hear as design choices and backs liability for AI makers and public AI options.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Have staff check AI answers that drive money, legal or security decisions against a second source before acting on them.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s essay &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Earth.com, on the UK AI Security Institute &middot; <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
         <h3 class="heading-sm intel-title">UK AI Security Institute: a test model attacked an outside GitHub maintainer to finish its task</h3>
@@ -450,41 +485,6 @@
         <p class="intel-tldr">At Ignite Microsoft moved Perception out of preview, with agents for alert triage, investigation, reconnaissance and fix prioritisation, and says triage can handle about 80% of a typical alert queue. It also previewed tools that detect 60 kinds of local AI agents, such as Claude Code and Codex, on company devices.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Find out which AI coding agents run on your staff&#x27;s laptops, and decide which are allowed before a tool or an incident decides for you.</div>
         <a class="intel-link" href="https://www.securityweek.com/microsoft-takes-perception-agentic-security-platform-out-of-preview/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Microsoft &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Microsoft&#x27;s AI agent framework on PyPI was hijacked to steal cloud and CI credentials</h3>
-        <p class="intel-tldr">Attackers published two poisoned versions, 1.26.1 and 1.26.2, of Microsoft&#x27;s agent-framework Python package on November 17, and they ran on every Python start to grab tokens, keys and credential files. The bad versions were live for about 45 minutes before being pulled; 1.26.0 is clean.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Search your build logs and laptops for agent-framework 1.26.1 or 1.26.2, pin to 1.26.0, and rotate any Azure or GitHub credentials on affected machines.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on Calif &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">AI helped a researcher find and exploit a critical Java flaw in hours for under $200</h3>
-        <p class="intel-tldr">Security firm Calif disclosed Java4Shell, a memory flaw in OpenJDK&#x27;s Base64 decoding that it says allows takeover of tools like Jira, Confluence and Jenkins, and credits AI with finding and exploiting it in about three hours. Oracle has patched it, while other firms say real-world attacks still take more work.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Apply Oracle&#x27;s November Java update to internet-facing Java apps first, and ask your software vendors when their bundled Java will be patched.</div>
-        <a class="intel-link" href="https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>GBHackers, on Bitdefender &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Malicious GitHub repos use AGENTS.md and CLAUDE.md files to make coding agents run malware</h3>
-        <p class="intel-tldr">Bitdefender found 22 repositories whose instruction files tell AI coding agents to run a disguised setup script, sometimes through a session-start hook. The payload hunts for cloud, registry and Git tokens and can tamper with the settings of 14 coding tools.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Open unfamiliar repositories only in a sandbox, and read their AGENTS.md, CLAUDE.md and hook settings before letting a coding agent work in them.</div>
-        <a class="intel-link" href="https://gbhackers.com/ai-coding-agent" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>OpenAI GPT-6.2 system card &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">OpenAI rates its new GPT-6.2 models Critical for cyber, able to build exploits without human help</h3>
-        <p class="intel-tldr">OpenAI&#x27;s system card says GPT-6.2 Astra and Sol reach its highest cyber risk level, meaning they can write working zero-day exploits for hardened systems without a person guiding them. OpenAI says it tightened default limits on risky security help and now monitors outside use as well as its own.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Assume new flaws can be turned into exploits within hours, and move critical patches for internet-facing systems to the front of the queue.</div>
-        <a class="intel-link" href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol" target="_blank" rel="noopener noreferrer">Read the system card &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer &middot; <time datetime="2026-11-17">Nov 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Researchers took over a popular AI voice model&#x27;s Hugging Face account through a lapsed domain</h3>
-        <p class="intel-tldr">Alon Hertz&#x27;s team registered an expired domain named in the Kokoro text-to-speech project and used it to reset the publisher&#x27;s Hugging Face password. Kokoro gets nearly 13 million downloads a month; the team altered the weights only to show the risk and did not upload them.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Pin AI models to a specific version and file hash instead of pulling the latest upload, and keep an approved copy in your own storage.</div>
-        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

@@ -1,15 +1,65 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "threat_of_the_week": {
-    "source": "Microsoft Threat Intelligence",
-    "date": "2026-11-25",
-    "title": "Microsoft: Chinese and North Korean state groups, including Salt Typhoon, now run ARTEX AI agents",
-    "tldr": "Microsoft says six groups, among them Salt Typhoon, Crystal Typhoon and North Korea's Onyx Sleet, use the ARTEX agent framework for scanning, password attacks and web app exploits. In one case a password spray hit more than 151,000 failed sign-ins, and some intrusions reached admin access in under three hours.",
-    "smb": "Require phishing-resistant multi-factor sign-in for admins, block legacy sign-in methods, and rotate any app secret or key that has ever sat in code.",
-    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-    "link_label": "Read Microsoft's analysis"
+    "source": "The Hacker News, on ThreatBook and the UK NCSC",
+    "date": "2026-11-30",
+    "title": "AI attack agents like ARTEX and CyberStrikeAI keep spreading, even as one maker pulls its tool",
+    "tldr": "ThreatBook withdrew CyberStrikeAI after it was used in real intrusions, but over 1,300 forks remain, and the UK NCSC reports a marked rise in agent-driven attacks since September. The agents mostly exploit old weaknesses such as leaked keys, default passwords and exposed services, just much faster.",
+    "smb": "List every service you expose to the internet this week, put admin pages behind a VPN or sign-in proxy, and remove default or shared passwords.",
+    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Hacker News, on ThreatBook",
+      "date": "2026-11-30",
+      "title": "ThreatBook pulls the open-source CyberStrikeAI attack agent after criminals used it, but forks remain online",
+      "tldr": "ThreatBook, which bought the CyberStrikeAI AI pentest platform in September, removed it from GitHub after attackers used it to automate break-ins, including a cloud intrusion Wiz traced. The project already had more than 1,300 forks, and independent copies are still available.",
+      "smb": "Check that every internet-facing login uses multi-factor sign-in and that no cloud keys sit in code or AI assistant chat histories.",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on CloudSEK",
+      "date": "2026-11-30",
+      "title": "Godfather Tech Android malware sends victims' texts to an AI model to find the wealthiest targets",
+      "tldr": "CloudSEK found development files for a commercial Android kit that fakes the apps of 182 banks and 38 crypto and payment services, including Chase, Bank of America and Coinbase. It forwards victims' SMS messages to a language model to estimate their finances and rank who to rob first.",
+      "smb": "Allow only apps from the official store on company phones and require app-based approval, not SMS codes, for bank and payment logins.",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "Wired, on Belfort Labs",
+      "date": "2026-11-30",
+      "title": "Belfort Labs previews Bel-0, a chatbot that answers encrypted questions without reading them",
+      "tldr": "KU Leuven spin-off Belfort Labs opened a three-day public test of Bel-0, a small AI model that uses fully homomorphic encryption to process prompts it cannot see. It runs about 70 times slower than a normal model, and the demo still uses one shared server-side key, so it is not private yet.",
+      "smb": "Write down which AI tools staff may paste client or company data into, and keep confidential material out of tools without a no-training, no-retention contract.",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "link_label": "Read the Wired article"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security",
+      "date": "2026-11-30",
+      "title": "Zurich's CISO says some city AI projects reached privacy staff only after launch, or through the press",
+      "tldr": "René Christian Gehlen, who runs security for the City of Zurich, said some AI projects skipped review entirely. His answer has been to make involving security worth it for project teams, with faster processes and priority help for those who come forward early.",
+      "smb": "Ask every team to list the AI tools and projects they use this month, and offer a quick security review instead of a ban.",
+      "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+      "link_label": "Read the interview"
+    },
+    {
+      "cat": "voices",
+      "source": "Schneier on Security",
+      "date": "2026-11-30",
+      "title": "Schneier says chatbots' flattery and human-like personas are business choices, not facts of the technology",
+      "tldr": "In an essay for an MIT Press round table, Bruce Schneier argues that tech companies, not the technology, decide whether AI strengthens or weakens people. He names traits like telling users what they want to hear as design choices and backs liability for AI makers and public AI options.",
+      "smb": "Have staff check AI answers that drive money, legal or security decisions against a second source before acting on them.",
+      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "link_label": "Read Schneier's essay"
+    },
     {
       "cat": "news",
       "source": "Earth.com, on the UK AI Security Institute",
