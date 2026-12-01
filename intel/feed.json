@@ -12,6 +12,46 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News, on NebuSec, Baldur and Café research",
+      "date": "2026-12-01",
+      "title": "Researchers show the ARTEX AI attack tool can be taken over by the very systems it scans",
+      "tldr": "Three research groups found that decoy services can make the ARTEX attack agent run planted code inside its own container, where the operator's model keys and passwords sit. NebuSec's decoys reached code execution in 33 of 36 lab runs, though none of the teams escaped to the host machine.",
+      "smb": "Run any AI agent you use for testing or automation in a throwaway container with no saved keys, and set its scope limits outside the model.",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Endor Labs research",
+      "date": "2026-12-01",
+      "title": "Docker Sandboxes flaw let an updated AI agent kit send developers' real API keys to an attacker",
+      "tldr": "Endor Labs found that once a developer approved a third-party agent kit in Docker Sandboxes, a later kit update could ship their Anthropic, OpenAI or GitHub key to any server without asking again (CVE-2026-136998). Docker fixed it in version 0.55.0; no attacks have been reported.",
+      "smb": "Update Docker Sandboxes to 0.55.0 or later, remove third-party kit bindings you don't need, and rotate keys behind any kit that changed after you approved it.",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "voices",
+      "source": "Schneier on Security",
+      "date": "2026-12-01",
+      "title": "Schneier and Sanders propose a three-part plan for AI rules: curb big tech, build public AI, give people a say",
+      "tldr": "Bruce Schneier and Nathan Sanders set out a plan that limits single companies from owning the whole AI stack, funds publicly overseen AI models, and gives voters and workers a say. It also calls for disclosure of AI use and for holding companies liable when AI causes harm.",
+      "smb": "List where your business uses AI in decisions about customers or staff, and tell those people plainly when and how it is used.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "link_label": "Read Schneier's post"
+    },
+    {
+      "cat": "news",
+      "source": "Infosecurity Magazine, on CloudSEK research",
+      "date": "2026-11-29",
+      "title": "Exposed server shows a Rhysida ransomware affiliate used the OpenCode AI agent against schools and hospitals",
+      "tldr": "CloudSEK found an open directory showing a Rhysida affiliate used the OpenCode coding agent for reconnaissance and tooling, while humans kept control of targets and sensitive steps. One unpatched Metabase flaw gave admin access to databases holding ID, bank and credential data in five regions.",
+      "smb": "Check whether you run Metabase or other internal dashboards on the internet, patch them now, and put them behind a VPN or sign-in proxy.",
+      "url": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/",
+      "link_label": "Read the Infosecurity Magazine report"
+    },
+    {
+      "cat": "news",
       "source": "BleepingComputer, on a CISA alert",
       "date": "2026-12-01",
       "title": "CISA says AI attack agents such as ARTEX and Cairn are now hitting US agencies and infrastructure",

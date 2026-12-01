@@ -67,6 +67,27 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on NebuSec, Baldur and Café research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Researchers show the ARTEX AI attack tool can be taken over by the very systems it scans</h3>
+        <p class="intel-tldr">Three research groups found that decoy services can make the ARTEX attack agent run planted code inside its own container, where the operator&#x27;s model keys and passwords sit. NebuSec&#x27;s decoys reached code execution in 33 of 36 lab runs, though none of the teams escaped to the host machine.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Run any AI agent you use for testing or automation in a throwaway container with no saved keys, and set its scope limits outside the model.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Endor Labs research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Docker Sandboxes flaw let an updated AI agent kit send developers&#x27; real API keys to an attacker</h3>
+        <p class="intel-tldr">Endor Labs found that once a developer approved a third-party agent kit in Docker Sandboxes, a later kit update could ship their Anthropic, OpenAI or GitHub key to any server without asking again (CVE-2026-136998). Docker fixed it in version 0.55.0; no attacks have been reported.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Update Docker Sandboxes to 0.55.0 or later, remove third-party kit bindings you don&#x27;t need, and rotate keys behind any kit that changed after you approved it.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier and Sanders propose a three-part plan for AI rules: curb big tech, build public AI, give people a say</h3>
+        <p class="intel-tldr">Bruce Schneier and Nathan Sanders set out a plan that limits single companies from owning the whole AI stack, funds publicly overseen AI models, and gives voters and workers a say. It also calls for disclosure of AI use and for holding companies liable when AI causes harm.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List where your business uses AI in decisions about customers or staff, and tell those people plainly when and how it is used.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on a CISA alert &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
         <h3 class="heading-sm intel-title">CISA says AI attack agents such as ARTEX and Cairn are now hitting US agencies and infrastructure</h3>
         <p class="intel-tldr">CISA warned that attackers are using LLM-driven attack frameworks, including ARTEX, Cairn, PentAGI and HexStrike, against federal, state and local governments and critical infrastructure. It says the tools bring no new tricks but let attackers move faster and reach more targets.</p>
@@ -149,6 +170,13 @@
         <p class="intel-tldr">In an essay for an MIT Press round table, Bruce Schneier argues that tech companies, not the technology, decide whether AI strengthens or weakens people. He names traits like telling users what they want to hear as design choices and backs liability for AI makers and public AI options.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Have staff check AI answers that drive money, legal or security decisions against a second source before acting on them.</div>
         <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s essay &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Infosecurity Magazine, on CloudSEK research &middot; <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Exposed server shows a Rhysida ransomware affiliate used the OpenCode AI agent against schools and hospitals</h3>
+        <p class="intel-tldr">CloudSEK found an open directory showing a Rhysida affiliate used the OpenCode coding agent for reconnaissance and tooling, while humans kept control of targets and sensitive steps. One unpatched Metabase flaw gave admin access to databases holding ID, bank and credential data in five regions.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check whether you run Metabase or other internal dashboards on the internet, patch them now, and put them behind a VPN or sign-in proxy.</div>
+        <a class="intel-link" href="https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/" target="_blank" rel="noopener noreferrer">Read the Infosecurity Magazine report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Earth.com, on the UK AI Security Institute &middot; <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">CISA added CVE-2026-40217 in the LiteLLM AI gateway to its Known Exploited Vulnerabilities catalog, giving federal agencies until December 2 to fix it. Google says attackers used it to turn limited inference keys into full admin access at finance, retail, transport and tech firms.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Find any LiteLLM proxy you run, update it, and rotate the master and virtual keys it holds.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on the UK AI Security Institute &middot; <time datetime="2026-11-19">Nov 19, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">UK AI Security Institute built a universal jailbreak for pre-release GPT-6.2 Astra</h3>
-        <p class="intel-tldr">The UK AI Security Institute found a jailbreak that worked across two pre-release versions of OpenAI&#x27;s GPT-6.2 Astra, using half the attempts the earlier model needed. OpenAI says it has since fixed the regression.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Do not treat a model&#x27;s built-in safeguards as your only control; limit what data and tools any AI assistant can reach in your business.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html" target="_blank" rel="noopener noreferrer">Read the roundup &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Varonis Threat Labs &middot; <time datetime="2026-11-19">Nov 19, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">TheMailer phishing kit uses mainstream AI models to rewrite lures until they reach the inbox</h3>
-        <p class="intel-tldr">Varonis found a self-hosted phishing kit, sold for 3,000 to 6,000 dollars, that plugs in models such as Claude, ChatGPT and Gemini to write, vary and retest emails until spam filters let them through. Campaigns seen so far include fake account-security alerts sent to tens of thousands of mailboxes.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set DMARC to p=reject on your domains and update phishing training so staff stop relying on bad grammar as a warning sign.</div>
-        <a class="intel-link" href="https://www.varonis.com/blog/themailer-ai-phishing-kit" target="_blank" rel="noopener noreferrer">Read the research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Simon Willison&#x27;s Weblog &middot; <time datetime="2026-11-19">Nov 19, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Willison notes PostgreSQL 19 shipped two months late after a wave of AI-reported vulnerabilities</h3>
-        <p class="intel-tldr">Simon Willison pointed out that PostgreSQL 19, normally released in September, only arrived in November. He ties the delay to the flood of AI-reported security issues the Postgres team had to work through first.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Confirm every PostgreSQL database you run, including ones inside vendor products, is on a supported version with current security updates.</div>
-        <a class="intel-link" href="https://simonwillison.net/2026/Nov/19/postgresql-19/" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-11-19">Nov 19, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Attackers start probing for Java4Shell as Cisco, Red Hat and others list affected products</h3>
-        <p class="intel-tldr">Two days after the AI-found Java flaw was patched, GreyNoise, watchTowr and Cloudflare logged scanning and blind exploit attempts, with no confirmed break-ins so far. Cloudflare saw one address used for both Java4Shell probes and the ARTEX AI attack tool, as Cisco, Siemens, Elastic and Red Hat named affected products.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask each software vendor whether its product bundles OpenJDK 17 or later, and apply patched Java builds to Jira, Jenkins and Keycloak first.</div>
-        <a class="intel-link" href="https://www.securityweek.com/java4shell-exploitation-attempts-begin-as-vendors-rush-out-advisories/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
