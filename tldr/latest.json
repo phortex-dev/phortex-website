@@ -1,59 +1,41 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
-    {
-      "title": "College Board says hackers used AI tools to break into its account and aid systems",
-      "why": "The SAT and AP administrator paused new accounts and its CSS Profile aid tool after attackers reached account-creation systems, saw basic account details and triggered some password resets. It found no access to test scores.",
-      "action": "Turn on two-factor sign-in for every customer and staff portal you run, and alert on bursts of password-reset requests.",
-      "heat": 4,
-      "cat": "breach",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
-    },
-    {
-      "title": "Rhysida ransomware affiliate used an AI coding agent to break in and delete Veeam backups",
-      "why": "CloudSEK found an affiliate's server showing the OpenCode AI agent running live intrusions. Entry came through VPN logins without MFA, default admin passwords and an unpatched Metabase. A hospital lost its Veeam backups, but locked Wasabi copies survived.",
-      "action": "Require MFA on every VPN login, remove default and guest accounts, and keep at least one backup copy that is immutable or offline.",
-      "heat": 4,
-      "cat": "ransomware",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/ai-assistant-cyberattacks/"
-    },
-    {
-      "title": "Open database exposed about 2 billion stolen logins, cookies and session tokens",
-      "why": "Researcher Jeremiah Fowler found an unprotected server holding malware-stolen logins for Google, Amazon, Facebook and .gov accounts, plus browser session tokens that can skip passwords. It is now locked, but copies may exist.",
-      "action": "Reset passwords for key business accounts from a clean device, sign out all active sessions in Microsoft 365 and Google Workspace, and scan staff PCs for info-stealers.",
-      "heat": 4,
-      "cat": "malware",
-      "source_name": "HotHardware",
-      "source_url": "https://hothardware.com/news/public-server-exposes-2-billion-logins-and-passwords"
-    },
-    {
-      "title": "CISA adds exploited Rejetto HFS and TYPO3 flaws to its must-patch list",
-      "why": "CISA says attackers are using a flaw in the Rejetto HTTP File Server and an information-leak bug in the TYPO3 website system. Small offices sometimes run HFS for quick file sharing, often exposed to the internet.",
-      "action": "Find and shut down any Rejetto HFS server you run, or move it behind a VPN, and update TYPO3 sites to the latest release.",
-      "heat": 3,
-      "cat": "patch",
-      "source_name": "ZeroHour (CISA alert)",
-      "source_url": "https://zerohour.day/item/e517beff407022d64b7cb217d67892c2ffafc62e"
-    },
-    {
-      "title": "Boston Scientific raises its phone-scam breach count to more than 177,000 people",
-      "why": "New: the medical device maker now says over 177,000 people were affected, up from about 118,000, and stolen data includes Social Security numbers, health insurance and financial account details. Attackers got in by calling staff.",
-      "action": "Tell staff to hang up on callers asking for logins or MFA codes and call back through a known number, and limit bulk downloads from cloud apps.",
-      "heat": 3,
-      "cat": "phishing",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
-    },
-    {
-      "title": "UK benefits agency confirms a deliberate cyberattack as services stay offline",
-      "why": "New: the Department for Work and Pensions now calls the incident an attempt to gain unauthorized access. Several online services remain down, though it says payments continue and there is no sign personal data was taken.",
-      "action": "Write down which systems you would take offline first in an attack and how staff would keep paying people and serving customers meanwhile.",
-      "heat": 3,
-      "cat": "policy",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
-    }
+    {"title": "CISA warns attackers are using AI hacking frameworks to speed up break-ins",
+     "why": "CISA says it has responded to numerous incidents where criminals used AI attack tools such as ARTEX and HexStrike against agencies, local governments and critical infrastructure. The tools use known methods, just faster and at larger scale.",
+     "action": "Take admin and VPN portals off the internet where you can, patch the highest-risk flaws first, and require phishing-resistant MFA on email and remote access.",
+     "heat": 4, "cat": "ai",
+     "source_name": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"},
+    {"title": "Attacker server held 737,000 cards stolen from payment firms with AI-run attacks",
+     "why": "SOCRadar found an exposed server with card data taken from three payment processors, about 185,000 cards with CVVs. The operator used AI testing tools against 26 payment providers and exploited web flaws at several of them.",
+     "action": "Ask your payment processor and checkout plugin vendors how they store card data and patch, and keep card numbers and CVVs off your own systems.",
+     "heat": 4, "cat": "breach",
+     "source_name": "Security Affairs",
+     "source_url": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html"},
+    {"title": "Software payment processor Cleverbridge confirms card numbers and CVVs were copied",
+     "why": "Cleverbridge, which runs online checkout for many software companies, says an intruder in early November copied stored card data for a small share of customers. Notices began going out on November 20.",
+     "action": "If you buy software subscriptions online, watch company card statements for small test charges and turn on transaction alerts with your card issuer.",
+     "heat": 3, "cat": "breach",
+     "source_name": "Fox News",
+     "source_url": "https://www.foxnews.com/tech/hackers-steal-credit-card-numbers-cvv-codes-major-breach"},
+    {"title": "UK prime minister says the attack on the benefits agency was AI-enabled",
+     "why": "New: the government now says last week's attack on the Department for Work and Pensions used AI, and ordered a review of every department's cyber defenses. Online services remain down, payments continue and no data theft is confirmed.",
+     "action": "Write down which online services your business could run without for a week and how you would keep paying staff and serving customers if they went offline.",
+     "heat": 3, "cat": "policy",
+     "source_name": "The Record",
+     "source_url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"},
+    {"title": "Hacked Rejetto file servers are being used to attack Check Point management servers",
+     "why": "New: after CISA flagged the Rejetto HFS flaw as exploited, GreyNoise reported an AI-assisted group taking over HFS servers and using them as a relay against Check Point management servers. A fix has been out since July.",
+     "action": "Update or remove any Rejetto HFS server, and make sure firewall management consoles are reachable only from your internal network.",
+     "heat": 3, "cat": "patch",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"},
+    {"title": "Linux kernel flaw lets a rigged USB device get root without a login",
+     "why": "Researchers showed that plugging a crafted USB stick into an unpatched Linux machine running kernel 6.5 or later can give the attacker root. No attacks have been seen, and fixed kernels are available.",
+     "action": "Install your Linux distribution's latest kernel updates, and disable USB storage on servers and kiosks that do not need it.",
+     "heat": 2, "cat": "patch",
+     "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"}
   ]
 }
