@@ -1,41 +1,59 @@
 {
   "date": "2026-12-01",
   "items": [
-    {"title": "CISA warns attackers are using AI hacking frameworks to speed up break-ins",
-     "why": "CISA says it has responded to numerous incidents where criminals used AI attack tools such as ARTEX and HexStrike against agencies, local governments and critical infrastructure. The tools use known methods, just faster and at larger scale.",
-     "action": "Take admin and VPN portals off the internet where you can, patch the highest-risk flaws first, and require phishing-resistant MFA on email and remote access.",
-     "heat": 4, "cat": "ai",
-     "source_name": "BleepingComputer",
-     "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"},
-    {"title": "Attacker server held 737,000 cards stolen from payment firms with AI-run attacks",
-     "why": "SOCRadar found an exposed server with card data taken from three payment processors, about 185,000 cards with CVVs. The operator used AI testing tools against 26 payment providers and exploited web flaws at several of them.",
-     "action": "Ask your payment processor and checkout plugin vendors how they store card data and patch, and keep card numbers and CVVs off your own systems.",
-     "heat": 4, "cat": "breach",
-     "source_name": "Security Affairs",
-     "source_url": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html"},
-    {"title": "Software payment processor Cleverbridge confirms card numbers and CVVs were copied",
-     "why": "Cleverbridge, which runs online checkout for many software companies, says an intruder in early November copied stored card data for a small share of customers. Notices began going out on November 20.",
-     "action": "If you buy software subscriptions online, watch company card statements for small test charges and turn on transaction alerts with your card issuer.",
-     "heat": 3, "cat": "breach",
-     "source_name": "Fox News",
-     "source_url": "https://www.foxnews.com/tech/hackers-steal-credit-card-numbers-cvv-codes-major-breach"},
-    {"title": "UK prime minister says the attack on the benefits agency was AI-enabled",
-     "why": "New: the government now says last week's attack on the Department for Work and Pensions used AI, and ordered a review of every department's cyber defenses. Online services remain down, payments continue and no data theft is confirmed.",
-     "action": "Write down which online services your business could run without for a week and how you would keep paying staff and serving customers if they went offline.",
-     "heat": 3, "cat": "policy",
-     "source_name": "The Record",
-     "source_url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"},
-    {"title": "Hacked Rejetto file servers are being used to attack Check Point management servers",
-     "why": "New: after CISA flagged the Rejetto HFS flaw as exploited, GreyNoise reported an AI-assisted group taking over HFS servers and using them as a relay against Check Point management servers. A fix has been out since July.",
-     "action": "Update or remove any Rejetto HFS server, and make sure firewall management consoles are reachable only from your internal network.",
-     "heat": 3, "cat": "patch",
-     "source_name": "The Hacker News",
-     "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"},
-    {"title": "Linux kernel flaw lets a rigged USB device get root without a login",
-     "why": "Researchers showed that plugging a crafted USB stick into an unpatched Linux machine running kernel 6.5 or later can give the attacker root. No attacks have been seen, and fixed kernels are available.",
-     "action": "Install your Linux distribution's latest kernel updates, and disable USB storage on servers and kiosks that do not need it.",
-     "heat": 2, "cat": "patch",
-     "source_name": "The Hacker News",
-     "source_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"}
+    {
+      "title": "CISA warns attackers are using AI hacking frameworks to speed up break-ins",
+      "why": "CISA says it has responded to numerous incidents where criminals used AI attack tools such as ARTEX and HexStrike against agencies, local governments and critical infrastructure. The tools use known methods, just faster and at larger scale.",
+      "action": "Take admin and VPN portals off the internet where you can, patch the highest-risk flaws first, and require phishing-resistant MFA on email and remote access.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "heat": 4,
+      "cat": "ai"
+    },
+    {
+      "title": "React2Keys campaign stole 50,000+ secrets from unpatched Next.js servers",
+      "why": "Researchers say an AI-assisted operation used the React2Shell flaw to break into more than 19,000 Next.js hosts at over 400 organizations and take cloud keys, database passwords, SSH keys and AI tokens.",
+      "action": "Patch React and Next.js apps for React2Shell, then rotate every key, token and password those servers held and remove SSH keys you did not add.",
+      "heat": 4,
+      "cat": "cloud",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+    },
+    {
+      "title": "Attacker server held 737,000 cards stolen from payment firms with AI-run attacks",
+      "why": "SOCRadar found an exposed server with card data taken from three payment processors, about 185,000 cards with CVVs. The operator used AI testing tools against 26 payment providers and exploited web flaws at several of them.",
+      "action": "Ask your payment processor and checkout plugin vendors how they store card data and patch, and keep card numbers and CVVs off your own systems.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "title": "Cacti network-monitoring flaw is now under attack; fixes are out",
+      "why": "Attackers began exploiting the Cacti SQL injection flaw a day after public exploit code appeared, with about 1,800 attempts reported. It lets a low-level or guest login take over the server.",
+      "action": "Apply the Cacti patch or upgrade to 1.2.32, set the guest user to No User, and keep the Cacti web page off the internet.",
+      "heat": 4,
+      "cat": "patch",
+      "source_name": "ZeroHour (SecurityWeek)",
+      "source_url": "https://zerohour.day/item/29939f91fd94873a19524a155ae9ac3741045102"
+    },
+    {
+      "title": "Software payment processor Cleverbridge confirms card numbers and CVVs were copied",
+      "why": "Cleverbridge, which runs online checkout for many software companies, says an intruder in early November copied stored card data for a small share of customers. Notices began going out on November 20.",
+      "action": "If you buy software subscriptions online, watch company card statements for small test charges and turn on transaction alerts with your card issuer.",
+      "source_name": "Fox News",
+      "source_url": "https://www.foxnews.com/tech/hackers-steal-credit-card-numbers-cvv-codes-major-breach",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "title": "easyDNS breach exposed customers' stored AWS keys, and some were misused",
+      "why": "The DNS and email host says an attacker got into its AWS account and took AWS keys customers saved for its Route 53 sync, plus contact data and easyMail password hashes. Customers reported unauthorized key use.",
+      "action": "Rotate any AWS key you stored with easyDNS, check CloudTrail and billing for unknown activity, and change your easyMail password everywhere you reused it.",
+      "heat": 3,
+      "cat": "breach",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    }
   ]
 }
