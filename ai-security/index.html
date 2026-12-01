@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Nov 30, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 1, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -66,6 +66,27 @@
       <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>8</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on a CISA alert &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">CISA says AI attack agents such as ARTEX and Cairn are now hitting US agencies and infrastructure</h3>
+        <p class="intel-tldr">CISA warned that attackers are using LLM-driven attack frameworks, including ARTEX, Cairn, PentAGI and HexStrike, against federal, state and local governments and critical infrastructure. It says the tools bring no new tricks but let attackers move faster and reach more targets.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch or unplug your riskiest internet-facing devices first, then move staff to phishing-resistant MFA and trim admin rights to what each role needs.</div>
+        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Associated Press, via The Hill &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Canada finds suspected AI-assisted intrusions on government networks and may take services offline</h3>
+        <p class="intel-tldr">The Government of Canada said it found weeks of unauthorized activity on its networks that appears to involve AI tools, including a breach of an export-permit system that was shut down and later restored. Some public sites may go offline briefly while patches are installed.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Prepare a short plan for taking a breached web service offline quickly, including who decides, how customers are told and how it is restored.</div>
+        <a class="intel-link" href="https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/" target="_blank" rel="noopener noreferrer">Read the AP report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>IT-Connect, on CloudSEK research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">React2Keys: automated campaign used an old Next.js flaw to steal over 50,000 secrets, including AI keys</h3>
+        <p class="intel-tldr">CloudSEK says a ten-day campaign in November exploited the React2Shell flaw in unpatched Next.js servers and took cloud, database, payment and AI service keys from about 400 organizations. Stolen AI logins were then used to run requests billed to the victims.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Update React and Next.js, then rotate every key stored on any server that was unpatched, since stolen keys keep working after the patch.</div>
+        <a class="intel-link" href="https://www.it-connect.tech/react2keys-ai-powered-campaign-exploits-react2shell-to-steal-50000-secrets/" target="_blank" rel="noopener noreferrer">Read the IT-Connect report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on CertiK &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Weight2Shell: the same AI model file can hide a backdoor that only wakes up on certain hardware</h3>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">Two days after the AI-found Java flaw was patched, GreyNoise, watchTowr and Cloudflare logged scanning and blind exploit attempts, with no confirmed break-ins so far. Cloudflare saw one address used for both Java4Shell probes and the ARTEX AI attack tool, as Cisco, Siemens, Elastic and Red Hat named affected products.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Ask each software vendor whether its product bundles OpenJDK 17 or later, and apply patched Java builds to Jira, Jenkins and Keycloak first.</div>
         <a class="intel-link" href="https://www.securityweek.com/java4shell-exploitation-attempts-begin-as-vendors-rush-out-advisories/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>CSO Online &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">AI agents found critical nginx flaws, one hidden since 2015, that can lead to full server takeover</h3>
-        <p class="intel-tldr">F5 patched nginx flaws including CVE-2026-123007, an unauthenticated remote code execution bug in HTTP/2 handling, and four of the five credited research teams used AI agents to find them. Xint chained its finds with an unpatched Linux kernel bug to escape a container to host root.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Update nginx to 1.30.7 or 1.31.9, fully restart it rather than reloading, and ask your hosting or web provider to confirm they have done the same.</div>
-        <a class="intel-link" href="https://www.csoonline.com/article/4250460/ai-unearths-internet-breaker-flaws-in-nginx-web-server.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on Ukraine and the FBI &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Ukraine and the FBI arrest four in a ransomware gang that used AI voice calls posing as IT support</h3>
-        <p class="intel-tldr">Ukrainian police and the FBI arrested four suspected members of a ransomware group tied to more than $40.5 million in ransoms from at least 28 companies. The gang ran a platform that placed AI-voiced calls posing as IT support to get staff to hand over logins or install remote-access tools.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Tell staff that IT will never ask them to install remote-access software on a call, and give them one number to verify any such request.</div>
-        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Intruder &middot; <time datetime="2026-11-18">Nov 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Survey: data privacy and production safety, not quality, are what hold back AI pentesting</h3>
-        <p class="intel-tldr">An Intruder survey of 500 US and UK security and engineering leaders found 55% already use AI pentesting, yet only 4% think they test often enough. The main worries were data privacy (40%) and safety in production (36%), ahead of the quality of findings.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Trial an AI pentest on a staging copy of production alongside your next manual test, and compare what each one finds.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

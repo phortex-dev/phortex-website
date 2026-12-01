@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "threat_of_the_week": {
     "source": "The Hacker News, on ThreatBook and the UK NCSC",
     "date": "2026-11-30",
@@ -10,6 +10,36 @@
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "BleepingComputer, on a CISA alert",
+      "date": "2026-12-01",
+      "title": "CISA says AI attack agents such as ARTEX and Cairn are now hitting US agencies and infrastructure",
+      "tldr": "CISA warned that attackers are using LLM-driven attack frameworks, including ARTEX, Cairn, PentAGI and HexStrike, against federal, state and local governments and critical infrastructure. It says the tools bring no new tricks but let attackers move faster and reach more targets.",
+      "smb": "Patch or unplug your riskiest internet-facing devices first, then move staff to phishing-resistant MFA and trim admin rights to what each role needs.",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "link_label": "Read the BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "Associated Press, via The Hill",
+      "date": "2026-12-01",
+      "title": "Canada finds suspected AI-assisted intrusions on government networks and may take services offline",
+      "tldr": "The Government of Canada said it found weeks of unauthorized activity on its networks that appears to involve AI tools, including a breach of an export-permit system that was shut down and later restored. Some public sites may go offline briefly while patches are installed.",
+      "smb": "Prepare a short plan for taking a breached web service offline quickly, including who decides, how customers are told and how it is restored.",
+      "url": "https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/",
+      "link_label": "Read the AP report"
+    },
+    {
+      "cat": "news",
+      "source": "IT-Connect, on CloudSEK research",
+      "date": "2026-12-01",
+      "title": "React2Keys: automated campaign used an old Next.js flaw to steal over 50,000 secrets, including AI keys",
+      "tldr": "CloudSEK says a ten-day campaign in November exploited the React2Shell flaw in unpatched Next.js servers and took cloud, database, payment and AI service keys from about 400 organizations. Stolen AI logins were then used to run requests billed to the victims.",
+      "smb": "Update React and Next.js, then rotate every key stored on any server that was unpatched, since stolen keys keep working after the patch.",
+      "url": "https://www.it-connect.tech/react2keys-ai-powered-campaign-exploits-react2shell-to-steal-50000-secrets/",
+      "link_label": "Read the IT-Connect report"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on CertiK",
