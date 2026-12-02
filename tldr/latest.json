@@ -29,6 +29,24 @@
       "source_url": "https://bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand"
     },
     {
+      "title": "Proliance Surgeons and Omni Insurance each report breaches affecting over 1 million people",
+      "why": "Seattle's Proliance Surgeons says a ransomware intrusion exposed medical and some Social Security data on 1.69 million people; the Payouts King gang says it published the files. Omni Insurance reports 1.49 million affected by an October intrusion.",
+      "action": "Ask your healthcare and insurance vendors how they detect intruders and how fast they would tell you, and make sure your own backups and alerts would catch a weeks-long break-in.",
+      "heat": 3,
+      "cat": "breach",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+    },
+    {
+      "title": "Chrome 158 fixes 229 security flaws, 21 of them critical",
+      "why": "Google's new Chrome release patches 229 bugs, mostly memory flaws in its JavaScript and graphics code. None are reported as exploited yet, but critical browser bugs are often targeted soon after fixes ship.",
+      "action": "Update Chrome to version 158.0.8127.107 or later on every company computer, relaunch the browser, and check your admin console for machines that have not updated.",
+      "heat": 3,
+      "cat": "browser",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
+    },
+    {
       "title": "Microsoft details an AI-assisted break-in that spread to three servers in 13 minutes",
       "why": "Attackers entered an internet provider through a weak custom PHP app, read stored database passwords and planted web shells on peer servers within minutes. Microsoft linked it to the CyberStrikeAI tool and found seven similar intrusions.",
       "action": "Move passwords out of web app config files into a secrets vault, block unexpected file uploads, and rotate database and SSH credentials on any public web server.",
@@ -36,24 +54,6 @@
       "cat": "ai",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-    },
-    {
-      "title": "FBI warns startup founders about fake investors who steal crypto",
-      "why": "Scammers posing as European venture capitalists court US tech founders for months, then ask them to prove crypto collateral and hand over wallet keys or connect wallets to malicious sites before emptying them.",
-      "action": "Verify any unsolicited investor independently, and never share wallet keys, move funds or connect a wallet to prove you have money.",
-      "heat": 3,
-      "cat": "crypto",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
-    },
-    {
-      "title": "Cyberattacks take Cook County court filing and Alabama's pension system offline",
-      "why": "A Thanksgiving attack pushed Cook County, Illinois, courts to paper-only filing, and the Retirement Systems of Alabama took its systems offline after an attempted attack. Both say no data theft is confirmed.",
-      "action": "Write down how you would keep billing and filings going on paper for a week, and tell staff to ignore password-reset emails tied to these outages.",
-      "heat": 3,
-      "cat": "breach",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
     }
   ]
 }
