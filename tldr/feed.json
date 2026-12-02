@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-02",
+      "title": "Broker-dealer Osaic Wealth says a breach exposed data on 3.3 million people",
+      "why": "The Arizona-based investment firm says an intruder was in its systems from November 1 to 9 and may have reached names, Social Security numbers, account numbers, emails and phone numbers. No group has claimed it.",
+      "action": "If you or staff hold Osaic-linked accounts, enroll in the offered monitoring, freeze credit, and warn your team about calls or emails that cite account details.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "WhatsApp will require iPhone updates as website-based iPhone attacks spread",
+      "why": "New since Telegram's warning: WhatsApp is logging out suspected victims and will require older iOS versions to update. Attackers use leaked exploit kits on hijacked sites and ads to steal data and crypto wallets.",
+      "action": "Update every company iPhone to the latest iOS this week and use your device management tool or a quick check-in to confirm none are left on old versions.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Canada says about 125,000 files were taken in a suspected AI-driven government hack",
+      "why": "Attackers compromised Global Affairs Canada's export permit system and reached a few other departments, affecting about 4,600 people and organizations. Officials say AI tools let the attackers repeat attacks across many targets.",
+      "action": "Assume automated attackers will find any unpatched public system quickly: list your internet-facing apps and portals and patch or remove the ones you can't keep current.",
+      "source_name": "BNN Bloomberg",
+      "source_url": "https://bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Microsoft details an AI-assisted break-in that spread to three servers in 13 minutes",
+      "why": "Attackers entered an internet provider through a weak custom PHP app, read stored database passwords and planted web shells on peer servers within minutes. Microsoft linked it to the CyberStrikeAI tool and found seven similar intrusions.",
+      "action": "Move passwords out of web app config files into a secrets vault, block unexpected file uploads, and rotate database and SSH credentials on any public web server.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "heat": 3,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "FBI warns startup founders about fake investors who steal crypto",
+      "why": "Scammers posing as European venture capitalists court US tech founders for months, then ask them to prove crypto collateral and hand over wallet keys or connect wallets to malicious sites before emptying them.",
+      "action": "Verify any unsolicited investor independently, and never share wallet keys, move funds or connect a wallet to prove you have money.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+      "heat": 3,
+      "cat": "crypto"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Cyberattacks take Cook County court filing and Alabama's pension system offline",
+      "why": "A Thanksgiving attack pushed Cook County, Illinois, courts to paper-only filing, and the Retirement Systems of Alabama took its systems offline after an attempted attack. Both say no data theft is confirmed.",
+      "action": "Write down how you would keep billing and filings going on paper for a week, and tell staff to ignore password-reset emails tied to these outages.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "heat": 3,
+      "cat": "breach"
+    },
     {
       "date": "2026-12-01",
       "title": "CISA warns attackers are using AI hacking frameworks to speed up break-ins",

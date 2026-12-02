@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
-      "title": "CISA warns attackers are using AI hacking frameworks to speed up break-ins",
-      "why": "CISA says it has responded to numerous incidents where criminals used AI attack tools such as ARTEX and HexStrike against agencies, local governments and critical infrastructure. The tools use known methods, just faster and at larger scale.",
-      "action": "Take admin and VPN portals off the internet where you can, patch the highest-risk flaws first, and require phishing-resistant MFA on email and remote access.",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "title": "Broker-dealer Osaic Wealth says a breach exposed data on 3.3 million people",
+      "why": "The Arizona-based investment firm says an intruder was in its systems from November 1 to 9 and may have reached names, Social Security numbers, account numbers, emails and phone numbers. No group has claimed it.",
+      "action": "If you or staff hold Osaic-linked accounts, enroll in the offered monitoring, freeze credit, and warn your team about calls or emails that cite account details.",
       "heat": 4,
-      "cat": "ai"
-    },
-    {
-      "title": "React2Keys campaign stole 50,000+ secrets from unpatched Next.js servers",
-      "why": "Researchers say an AI-assisted operation used the React2Shell flaw to break into more than 19,000 Next.js hosts at over 400 organizations and take cloud keys, database passwords, SSH keys and AI tokens.",
-      "action": "Patch React and Next.js apps for React2Shell, then rotate every key, token and password those servers held and remove SSH keys you did not add.",
-      "heat": 4,
-      "cat": "cloud",
+      "cat": "breach",
       "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+      "source_url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
     },
     {
-      "title": "Attacker server held 737,000 cards stolen from payment firms with AI-run attacks",
-      "why": "SOCRadar found an exposed server with card data taken from three payment processors, about 185,000 cards with CVVs. The operator used AI testing tools against 26 payment providers and exploited web flaws at several of them.",
-      "action": "Ask your payment processor and checkout plugin vendors how they store card data and patch, and keep card numbers and CVVs off your own systems.",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/204347/cyber-crime/737793-payment-cards-found-on-server-linked-to-ai-assisted-attacks.html",
+      "title": "WhatsApp will require iPhone updates as website-based iPhone attacks spread",
+      "why": "New since Telegram's warning: WhatsApp is logging out suspected victims and will require older iOS versions to update. Attackers use leaked exploit kits on hijacked sites and ads to steal data and crypto wallets.",
+      "action": "Update every company iPhone to the latest iOS this week and use your device management tool or a quick check-in to confirm none are left on old versions.",
       "heat": 4,
-      "cat": "breach"
+      "cat": "malware",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
     },
     {
-      "title": "Cacti network-monitoring flaw is now under attack; fixes are out",
-      "why": "Attackers began exploiting the Cacti SQL injection flaw a day after public exploit code appeared, with about 1,800 attempts reported. It lets a low-level or guest login take over the server.",
-      "action": "Apply the Cacti patch or upgrade to 1.2.32, set the guest user to No User, and keep the Cacti web page off the internet.",
+      "title": "Canada says about 125,000 files were taken in a suspected AI-driven government hack",
+      "why": "Attackers compromised Global Affairs Canada's export permit system and reached a few other departments, affecting about 4,600 people and organizations. Officials say AI tools let the attackers repeat attacks across many targets.",
+      "action": "Assume automated attackers will find any unpatched public system quickly: list your internet-facing apps and portals and patch or remove the ones you can't keep current.",
       "heat": 4,
-      "cat": "patch",
-      "source_name": "ZeroHour (SecurityWeek)",
-      "source_url": "https://zerohour.day/item/29939f91fd94873a19524a155ae9ac3741045102"
+      "cat": "breach",
+      "source_name": "BNN Bloomberg",
+      "source_url": "https://bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand"
     },
     {
-      "title": "Software payment processor Cleverbridge confirms card numbers and CVVs were copied",
-      "why": "Cleverbridge, which runs online checkout for many software companies, says an intruder in early November copied stored card data for a small share of customers. Notices began going out on November 20.",
-      "action": "If you buy software subscriptions online, watch company card statements for small test charges and turn on transaction alerts with your card issuer.",
-      "source_name": "Fox News",
-      "source_url": "https://www.foxnews.com/tech/hackers-steal-credit-card-numbers-cvv-codes-major-breach",
+      "title": "Microsoft details an AI-assisted break-in that spread to three servers in 13 minutes",
+      "why": "Attackers entered an internet provider through a weak custom PHP app, read stored database passwords and planted web shells on peer servers within minutes. Microsoft linked it to the CyberStrikeAI tool and found seven similar intrusions.",
+      "action": "Move passwords out of web app config files into a secrets vault, block unexpected file uploads, and rotate database and SSH credentials on any public web server.",
       "heat": 3,
-      "cat": "breach"
+      "cat": "ai",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
     },
     {
-      "title": "easyDNS breach exposed customers' stored AWS keys, and some were misused",
-      "why": "The DNS and email host says an attacker got into its AWS account and took AWS keys customers saved for its Route 53 sync, plus contact data and easyMail password hashes. Customers reported unauthorized key use.",
-      "action": "Rotate any AWS key you stored with easyDNS, check CloudTrail and billing for unknown activity, and change your easyMail password everywhere you reused it.",
+      "title": "FBI warns startup founders about fake investors who steal crypto",
+      "why": "Scammers posing as European venture capitalists court US tech founders for months, then ask them to prove crypto collateral and hand over wallet keys or connect wallets to malicious sites before emptying them.",
+      "action": "Verify any unsolicited investor independently, and never share wallet keys, move funds or connect a wallet to prove you have money.",
+      "heat": 3,
+      "cat": "crypto",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
+    },
+    {
+      "title": "Cyberattacks take Cook County court filing and Alabama's pension system offline",
+      "why": "A Thanksgiving attack pushed Cook County, Illinois, courts to paper-only filing, and the Retirement Systems of Alabama took its systems offline after an attempted attack. Both say no data theft is confirmed.",
+      "action": "Write down how you would keep billing and filings going on paper for a week, and tell staff to ignore password-reset emails tied to these outages.",
       "heat": 3,
       "cat": "breach",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
     }
   ]
 }
