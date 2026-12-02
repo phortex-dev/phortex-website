@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 1, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 2, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,37 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>8</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>52</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on the UK AI Security Institute &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">OpenAI&#x27;s Astra models beat the UK&#x27;s hardest AI hacking range, Zero Energy, on its first use</h3>
+        <p class="intel-tldr">The UK AI Security Institute said GPT-6.2 Astra reached admin credentials in all 12 runs on a realistic simulated company network, its fastest run taking about five hours and costing about $50. The range had no planted path and no defenders watching, and the NCSC expects similar skills in open models within months.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Turn on phishing-resistant sign-in for every admin account and make sure someone actually reviews security alerts, because AI attackers now find their own way in.</div>
+        <a class="intel-link" href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Anthropic research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Claude helped find a theoretical quantum attack on the math behind ML-KEM and ML-DSA</h3>
+        <p class="intel-tldr">Anthropic&#x27;s unreleased Claude models helped produce a quantum algorithm against some lattice problems that underpin the new post-quantum standards. Independent cryptographers say it is far from practical and does not weaken systems in use today, but they urge hybrid designs that can swap algorithms quickly.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep your post-quantum plans on track and ask your VPN, TLS and software vendors whether they support hybrid key exchange that can be updated without a rebuild.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Google and Anthropic research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Google and Anthropic AI tools both found an 18-year-old network boot flaw that can bypass Secure Boot</h3>
+        <p class="intel-tldr">AI review tools at Google and Anthropic separately found CVE-2026-97631, a critical bug in the EDK II code that many PC and server makers use for UEFI firmware. An attacker on the same network can crash or take over a machine while it boots over the network, and firmware fixes are still rolling out slowly.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Disable network boot (PXE) on any PC or server that does not need it, and install the latest BIOS update from your hardware maker.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on JFrog research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Over 3,500 Hugging Face Spaces push fake game cheats that install a password stealer</h3>
+        <p class="intel-tldr">JFrog found thousands of Hugging Face Spaces and GitHub projects, boosted with traded stars, that lure people to fake download pages for game cheats. The pages trick visitors into pasting a command into Windows Run, which installs malware that steals browser passwords, cookies and game sessions.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Tell staff never to paste a command from a website into Windows Run or PowerShell, and block that path with application control on company PCs.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on NebuSec, Baldur and Café research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Researchers show the ARTEX AI attack tool can be taken over by the very systems it scans</h3>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Postman surveyed nearly 9,000 developers and leaders and found about a quarter already have AI agents using their APIs in production. Three in ten let agents share the same credentials as other clients, and fewer than a quarter keep an inventory of their agents.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own API key or account so you can see, limit and revoke what it does on its own.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/20/ai-agent-api-security-production/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on university research &middot; <time datetime="2026-11-20">Nov 20, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Research: training AI agents on more prompt-injection attacks can make them easier to hijack</h3>
-        <p class="intel-tldr">Researchers from Waterloo, Zhejiang and KTH found that agents retrained on a larger but repetitive set of prompt-injection attacks were hijacked more often in three of four tests. Their fix rewards finding new attack techniques and has the agent check each action against what the user asked.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask AI vendors how many distinct attack techniques they tested their agent against, not how many attacks they ran.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/20/ai-prompt-injection-red-team/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Simon Willison&#x27;s Weblog &middot; <time datetime="2026-11-20">Nov 20, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Willison highlights token fraud forcing ChatPRD to wind down its free trials</h3>
-        <p class="intel-tldr">Simon Willison shared Claire Vo&#x27;s account of fraud rings abusing the free trial of her AI product ChatPRD to get free model usage or resell it. She is ending free trials, and Willison notes the abusers&#x27; test prompts can help reveal which model sits behind a service.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set per-account spending caps and alerts on any AI feature you offer for free, and watch for many sign-ups sharing the same payment or IP details.</div>
-        <a class="intel-link" href="https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>AP via ABC News, on the European Commission &middot; <time datetime="2026-11-19">Nov 19, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">The European Commission confirms an AI-assisted cyberattack took several of its applications offline</h3>
-        <p class="intel-tldr">The Commission said an attack carried out with AI tools was detected on October 22, forcing it to take several internal applications offline while it investigated. Most are back, no attacker has been named, and it says it has seen no evidence of a breach affecting staff as a whole.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Write down which internal apps you could switch off quickly during an attack, and test that you can run payroll and timesheets without them for a week.</div>
-        <a class="intel-link" href="https://abcnews.com/International/wireStory/cyberattack-artificial-intelligence-targeted-eu-october-official-138284407" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on CISA &middot; <time datetime="2026-11-19">Nov 19, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">CISA adds a LiteLLM flaw used to hijack AI inference keys to its exploited list</h3>
-        <p class="intel-tldr">CISA added CVE-2026-40217 in the LiteLLM AI gateway to its Known Exploited Vulnerabilities catalog, giving federal agencies until December 2 to fix it. Google says attackers used it to turn limited inference keys into full admin access at finance, retail, transport and tech firms.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Find any LiteLLM proxy you run, update it, and rotate the master and virtual keys it holds.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

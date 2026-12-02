@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "threat_of_the_week": {
     "source": "The Hacker News, on ThreatBook and the UK NCSC",
     "date": "2026-11-30",
@@ -10,6 +10,46 @@
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "SecurityWeek, on the UK AI Security Institute",
+      "date": "2026-12-02",
+      "title": "OpenAI's Astra models beat the UK's hardest AI hacking range, Zero Energy, on its first use",
+      "tldr": "The UK AI Security Institute said GPT-6.2 Astra reached admin credentials in all 12 runs on a realistic simulated company network, its fastest run taking about five hours and costing about $50. The range had no planted path and no defenders watching, and the NCSC expects similar skills in open models within months.",
+      "smb": "Turn on phishing-resistant sign-in for every admin account and make sure someone actually reviews security alerts, because AI attackers now find their own way in.",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Anthropic research",
+      "date": "2026-12-01",
+      "title": "Claude helped find a theoretical quantum attack on the math behind ML-KEM and ML-DSA",
+      "tldr": "Anthropic's unreleased Claude models helped produce a quantum algorithm against some lattice problems that underpin the new post-quantum standards. Independent cryptographers say it is far from practical and does not weaken systems in use today, but they urge hybrid designs that can swap algorithms quickly.",
+      "smb": "Keep your post-quantum plans on track and ask your VPN, TLS and software vendors whether they support hybrid key exchange that can be updated without a rebuild.",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Google and Anthropic research",
+      "date": "2026-12-01",
+      "title": "Google and Anthropic AI tools both found an 18-year-old network boot flaw that can bypass Secure Boot",
+      "tldr": "AI review tools at Google and Anthropic separately found CVE-2026-97631, a critical bug in the EDK II code that many PC and server makers use for UEFI firmware. An attacker on the same network can crash or take over a machine while it boots over the network, and firmware fixes are still rolling out slowly.",
+      "smb": "Disable network boot (PXE) on any PC or server that does not need it, and install the latest BIOS update from your hardware maker.",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on JFrog research",
+      "date": "2026-12-01",
+      "title": "Over 3,500 Hugging Face Spaces push fake game cheats that install a password stealer",
+      "tldr": "JFrog found thousands of Hugging Face Spaces and GitHub projects, boosted with traded stars, that lure people to fake download pages for game cheats. The pages trick visitors into pasting a command into Windows Run, which installs malware that steals browser passwords, cookies and game sessions.",
+      "smb": "Tell staff never to paste a command from a website into Windows Run or PowerShell, and block that path with application control on company PCs.",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "link_label": "Read The Hacker News report"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on NebuSec, Baldur and Café research",
