@@ -67,11 +67,32 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Microsoft research &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Microsoft: CyberStrikeAI-linked intruders spread through an ISP in 13 minutes using config-file passwords</h3>
+        <p class="intel-tldr">Microsoft traced a break-in at an unnamed internet provider to a CyberStrikeAI console; the intruders read subscriber records within minutes and reached three more servers in 13. They used database passwords from the web app&#x27;s config, and Microsoft says AI assisted but found no proof the attack ran on its own.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Move database passwords and API keys out of web app config files into a secrets manager, and rotate any that have sat in plain text.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Cyber Security News, on Salt Labs research &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Salt Labs: weak OAuth checks on three big platforms&#x27; AI connectors allowed one-click account takeover</h3>
+        <p class="intel-tldr">Salt Labs found that the MCP connectors of an unnamed collaboration platform, an ad platform and a payments provider let any app register itself and then obtain a token for a user&#x27;s account after a single click. The flaws were reported privately, and no exploitation in the wild has been reported.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Review the connected apps and AI integrations on your key business accounts and revoke any you do not recognise or no longer use.</div>
+        <a class="intel-link" href="https://cybersecuritynews.com/mcp-oauth-flaws/" target="_blank" rel="noopener noreferrer">Read the Cyber Security News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on the UK AI Security Institute &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
         <h3 class="heading-sm intel-title">OpenAI&#x27;s Astra models beat the UK&#x27;s hardest AI hacking range, Zero Energy, on its first use</h3>
         <p class="intel-tldr">The UK AI Security Institute said GPT-6.2 Astra reached admin credentials in all 12 runs on a realistic simulated company network, its fastest run taking about five hours and costing about $50. The range had no planted path and no defenders watching, and the NCSC expects similar skills in open models within months.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Turn on phishing-resistant sign-in for every admin account and make sure someone actually reviews security alerts, because AI attackers now find their own way in.</div>
         <a class="intel-link" href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Endor Labs research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">ARTEX AI pentest agent could be hijacked by the site it scans, exposing other clients&#x27; credentials</h3>
+        <p class="intel-tldr">Endor Labs showed that one hidden sentence on a target web page made the ARTEX penetration-testing agent run shell commands, read another client&#x27;s stored credentials and plant code for later scans. BaaRai fixed it in version 0.7.1; users should also clear the shared work folder and rotate credentials.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask any security firm that tests your systems with AI agents how it isolates each client&#x27;s data and credentials between engagements.</div>
+        <a class="intel-link" href="https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58" target="_blank" rel="noopener noreferrer">Read the Endor Labs analysis &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Anthropic research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">After outages at Microsoft 365, the FAA, JPMorgan Chase and an NSA network, officials found no sign of attack, and the NSA disruption was linked to patching a PHP flaw found with AI help. Commentators note Microsoft fixed over 1,000 bugs in each of its last two releases and 2026 CVEs passed 100,000.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Roll out patches in stages, starting with a few test machines, and keep a tested rollback or restore point for every critical system.</div>
         <a class="intel-link" href="https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on SonicWall &middot; <time datetime="2026-11-20">Nov 20, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">SonicWall says Gen 6 firewalls will get no more security patches as AI speeds up attacks on old devices</h3>
-        <p class="intel-tldr">SonicWall told customers running Gen 6 firewalls on SonicOS 6.x, including TZ, SOHO and NSA models, to replace them now because even critical flaws will go unpatched. It says attackers are using automation and AI to find and exploit unsupported edge devices faster than before.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check whether your firewall is a SonicWall Gen 6; if so, plan a replacement and meanwhile turn off WAN management, restrict SSL VPN and enforce MFA.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Record, on the U.S. House &middot; <time datetime="2026-11-20">Nov 20, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">House committees warn U.S. firms against building on China-developed open-weight AI models</h3>
-        <p class="intel-tldr">A joint report from the House Homeland Security and China select committees names Airbnb, DoorDash and Cursor&#x27;s owner Anysphere as companies using China-developed open-weight models. It makes 12 recommendations, including an AI bill of materials and barring such models from federal contracts and key infrastructure.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List which AI models your products and tools run on, including the ones vendors embed, and record where each came from.</div>
-        <a class="intel-link" href="https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Postman &middot; <time datetime="2026-11-20">Nov 20, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Postman survey: a quarter of companies have AI agents calling their APIs, few track them</h3>
-        <p class="intel-tldr">Postman surveyed nearly 9,000 developers and leaders and found about a quarter already have AI agents using their APIs in production. Three in ten let agents share the same credentials as other clients, and fewer than a quarter keep an inventory of their agents.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own API key or account so you can see, limit and revoke what it does on its own.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/20/ai-agent-api-security-production/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

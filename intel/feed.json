@@ -12,6 +12,36 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News, on Microsoft research",
+      "date": "2026-12-02",
+      "title": "Microsoft: CyberStrikeAI-linked intruders spread through an ISP in 13 minutes using config-file passwords",
+      "tldr": "Microsoft traced a break-in at an unnamed internet provider to a CyberStrikeAI console; the intruders read subscriber records within minutes and reached three more servers in 13. They used database passwords from the web app's config, and Microsoft says AI assisted but found no proof the attack ran on its own.",
+      "smb": "Move database passwords and API keys out of web app config files into a secrets manager, and rotate any that have sat in plain text.",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "Endor Labs research",
+      "date": "2026-12-01",
+      "title": "ARTEX AI pentest agent could be hijacked by the site it scans, exposing other clients' credentials",
+      "tldr": "Endor Labs showed that one hidden sentence on a target web page made the ARTEX penetration-testing agent run shell commands, read another client's stored credentials and plant code for later scans. BaaRai fixed it in version 0.7.1; users should also clear the shared work folder and rotate credentials.",
+      "smb": "Ask any security firm that tests your systems with AI agents how it isolates each client's data and credentials between engagements.",
+      "url": "https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58",
+      "link_label": "Read the Endor Labs analysis"
+    },
+    {
+      "cat": "news",
+      "source": "Cyber Security News, on Salt Labs research",
+      "date": "2026-12-02",
+      "title": "Salt Labs: weak OAuth checks on three big platforms' AI connectors allowed one-click account takeover",
+      "tldr": "Salt Labs found that the MCP connectors of an unnamed collaboration platform, an ad platform and a payments provider let any app register itself and then obtain a token for a user's account after a single click. The flaws were reported privately, and no exploitation in the wild has been reported.",
+      "smb": "Review the connected apps and AI integrations on your key business accounts and revoke any you do not recognise or no longer use.",
+      "url": "https://cybersecuritynews.com/mcp-oauth-flaws/",
+      "link_label": "Read the Cyber Security News report"
+    },
+    {
+      "cat": "news",
       "source": "SecurityWeek, on the UK AI Security Institute",
       "date": "2026-12-02",
       "title": "OpenAI's Astra models beat the UK's hardest AI hacking range, Zero Energy, on its first use",
