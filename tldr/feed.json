@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-03",
+      "title": "NSA and CISA urge a faster move to quantum-safe encryption after AI firms' findings",
+      "why": "AI companies privately reported discoveries affecting some encryption in use. US agencies say there is no immediate, widespread threat, but NSA wants sensitive systems moved sooner, and Amazon, Apple, Google and Microsoft back the call.",
+      "action": "Ask your key vendors (VPN, firewall, cloud, email) when they will support post-quantum encryption, and move your websites and VPNs to TLS 1.3 where you can.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "heat": 5,
+      "cat": "policy"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Accenture and Foxconn confirm breaches after ransomware gangs claim attacks",
+      "why": "The INC gang says it took 35 GB of Accenture employee and network data; Accenture says one environment was affected. WhiteArmor claims 12 GB from Foxconn and wants $15 million; Foxconn says systems were not encrypted and run normally.",
+      "action": "Ask large contractors and IT providers that hold your data how they would notify you of a breach, and limit the access and data you share with each one.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+      "heat": 4,
+      "cat": "ransomware"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Iran-linked hackers step up attacks on US and UK water and energy controllers",
+      "why": "Researchers say an IRGC-linked group is reaching internet-exposed industrial controllers at water, wastewater and energy sites, where it can change or delete control logic and alter operator screens. It also scans local government and healthcare.",
+      "action": "Take building, refrigeration and industrial controllers off the open internet, put them behind a VPN, and replace any default passwords on them.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Cyberattacks take Cook County's court systems and Alabama's pension site offline",
+      "why": "A Thanksgiving attack forced Cook County Circuit Court in Illinois to paper filings. The Retirement Systems of Alabama, with nearly 400,000 members, took its systems offline after an attempted attack and warned of password-reset emails.",
+      "action": "Write down how your business would keep working on paper for a week if a key system went offline, and test that plan with your team.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Android December update fixes flaws that could let attackers in without a tap",
+      "why": "Google patched 85 Android bugs, including a video decoder flaw and a calling-system flaw that could allow remote code execution with no user action. Google reports no attacks so far.",
+      "action": "Check that company Android phones show a security patch level of 2026-12-01 or later, and replace phones that no longer receive updates.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "heat": 3,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "HPE fixes two maximum-severity flaws in Networking Central On-Premises",
+      "why": "Built-in hard-coded passwords in version 2.5.8.12 and earlier let anyone take full admin control or read and change data without logging in. HPE fixed 13 flaws in all and says none are exploited yet.",
+      "action": "Upgrade HPE Networking Central On-Premises to 2.5.8.13 and allow its management pages only from a separate admin network.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "heat": 3,
+      "cat": "patch"
+    },
     {
       "date": "2026-12-02",
       "title": "Broker-dealer Osaic Wealth says a breach exposed data on 3.3 million people",

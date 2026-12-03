@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
     {
-      "title": "Broker-dealer Osaic Wealth says a breach exposed data on 3.3 million people",
-      "why": "The Arizona-based investment firm says an intruder was in its systems from November 1 to 9 and may have reached names, Social Security numbers, account numbers, emails and phone numbers. No group has claimed it.",
-      "action": "If you or staff hold Osaic-linked accounts, enroll in the offered monitoring, freeze credit, and warn your team about calls or emails that cite account details.",
-      "heat": 4,
-      "cat": "breach",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+      "title": "NSA and CISA urge a faster move to quantum-safe encryption after AI firms' findings",
+      "why": "AI companies privately reported discoveries affecting some encryption in use. US agencies say there is no immediate, widespread threat, but NSA wants sensitive systems moved sooner, and Amazon, Apple, Google and Microsoft back the call.",
+      "action": "Ask your key vendors (VPN, firewall, cloud, email) when they will support post-quantum encryption, and move your websites and VPNs to TLS 1.3 where you can.",
+      "heat": 5,
+      "cat": "policy",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
     },
     {
-      "title": "WhatsApp will require iPhone updates as website-based iPhone attacks spread",
-      "why": "New since Telegram's warning: WhatsApp is logging out suspected victims and will require older iOS versions to update. Attackers use leaked exploit kits on hijacked sites and ads to steal data and crypto wallets.",
-      "action": "Update every company iPhone to the latest iOS this week and use your device management tool or a quick check-in to confirm none are left on old versions.",
+      "title": "Accenture and Foxconn confirm breaches after ransomware gangs claim attacks",
+      "why": "The INC gang says it took 35 GB of Accenture employee and network data; Accenture says one environment was affected. WhiteArmor claims 12 GB from Foxconn and wants $15 million; Foxconn says systems were not encrypted and run normally.",
+      "action": "Ask large contractors and IT providers that hold your data how they would notify you of a breach, and limit the access and data you share with each one.",
+      "heat": 4,
+      "cat": "ransomware",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+    },
+    {
+      "title": "Iran-linked hackers step up attacks on US and UK water and energy controllers",
+      "why": "Researchers say an IRGC-linked group is reaching internet-exposed industrial controllers at water, wastewater and energy sites, where it can change or delete control logic and alter operator screens. It also scans local government and healthcare.",
+      "action": "Take building, refrigeration and industrial controllers off the open internet, put them behind a VPN, and replace any default passwords on them.",
       "heat": 4,
       "cat": "malware",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+      "source_url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
     },
     {
-      "title": "Canada says about 125,000 files were taken in a suspected AI-driven government hack",
-      "why": "Attackers compromised Global Affairs Canada's export permit system and reached a few other departments, affecting about 4,600 people and organizations. Officials say AI tools let the attackers repeat attacks across many targets.",
-      "action": "Assume automated attackers will find any unpatched public system quickly: list your internet-facing apps and portals and patch or remove the ones you can't keep current.",
-      "heat": 4,
-      "cat": "breach",
-      "source_name": "BNN Bloomberg",
-      "source_url": "https://bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand"
-    },
-    {
-      "title": "Proliance Surgeons and Omni Insurance each report breaches affecting over 1 million people",
-      "why": "Seattle's Proliance Surgeons says a ransomware intrusion exposed medical and some Social Security data on 1.69 million people; the Payouts King gang says it published the files. Omni Insurance reports 1.49 million affected by an October intrusion.",
-      "action": "Ask your healthcare and insurance vendors how they detect intruders and how fast they would tell you, and make sure your own backups and alerts would catch a weeks-long break-in.",
+      "title": "Cyberattacks take Cook County's court systems and Alabama's pension site offline",
+      "why": "A Thanksgiving attack forced Cook County Circuit Court in Illinois to paper filings. The Retirement Systems of Alabama, with nearly 400,000 members, took its systems offline after an attempted attack and warned of password-reset emails.",
+      "action": "Write down how your business would keep working on paper for a week if a key system went offline, and test that plan with your team.",
       "heat": 3,
       "cat": "breach",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
     },
     {
-      "title": "Chrome 158 fixes 229 security flaws, 21 of them critical",
-      "why": "Google's new Chrome release patches 229 bugs, mostly memory flaws in its JavaScript and graphics code. None are reported as exploited yet, but critical browser bugs are often targeted soon after fixes ship.",
-      "action": "Update Chrome to version 158.0.8127.107 or later on every company computer, relaunch the browser, and check your admin console for machines that have not updated.",
+      "title": "Android December update fixes flaws that could let attackers in without a tap",
+      "why": "Google patched 85 Android bugs, including a video decoder flaw and a calling-system flaw that could allow remote code execution with no user action. Google reports no attacks so far.",
+      "action": "Check that company Android phones show a security patch level of 2026-12-01 or later, and replace phones that no longer receive updates.",
       "heat": 3,
-      "cat": "browser",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/"
-    },
-    {
-      "title": "Microsoft details an AI-assisted break-in that spread to three servers in 13 minutes",
-      "why": "Attackers entered an internet provider through a weak custom PHP app, read stored database passwords and planted web shells on peer servers within minutes. Microsoft linked it to the CyberStrikeAI tool and found seven similar intrusions.",
-      "action": "Move passwords out of web app config files into a secrets vault, block unexpected file uploads, and rotate database and SSH credentials on any public web server.",
-      "heat": 3,
-      "cat": "ai",
+      "cat": "patch",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+      "source_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+    },
+    {
+      "title": "HPE fixes two maximum-severity flaws in Networking Central On-Premises",
+      "why": "Built-in hard-coded passwords in version 2.5.8.12 and earlier let anyone take full admin control or read and change data without logging in. HPE fixed 13 flaws in all and says none are exploited yet.",
+      "action": "Upgrade HPE Networking Central On-Premises to 2.5.8.13 and allow its management pages only from a separate admin network.",
+      "heat": 3,
+      "cat": "patch",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
     }
   ]
 }
