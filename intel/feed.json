@@ -12,6 +12,36 @@
   "items": [
     {
       "cat": "news",
+      "source": "Reuters, via The Kathmandu Post",
+      "date": "2026-12-03",
+      "title": "OpenAI, Anthropic, Google, Microsoft and Cloudflare urge a fast move to post-quantum encryption",
+      "tldr": "Major AI and tech firms issued near-identical statements urging organisations to speed up their move to post-quantum cryptography, after the NSA said AI labs' recent findings threaten today's encryption. US agencies also said there is no immediate, widespread threat, and the details of what was found remain unclear.",
+      "smb": "Ask your VPN, website hosting, email and payment providers when they will support post-quantum encryption, and keep a list of systems that still rely on RSA.",
+      "url": "https://kathmandupost.com/world/2026/12/03/big-tech-sounds-encryption-alarm-as-ai-fuels-cryptosecurity-fears",
+      "link_label": "Read the Reuters report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Perplexity",
+      "date": "2026-12-03",
+      "title": "Perplexity blocks an autonomous AI attacker hunting cloud keys; two other companies were breached",
+      "tldr": "Perplexity says an agent built on the open-source CAIRN framework used dozens of throwaway accounts to send about 48,000 requests in 13 minutes hunting for AWS keys, and failed. The same campaign breached two other firms via an old key in deleted git history and an exposed demo admin API.",
+      "smb": "Scan your code repositories, including old commits, for leaked keys, rotate anything found, and take down or lock any public demo or test environments.",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "SOCRadar",
+      "date": "2026-12-02",
+      "title": "SOCRadar: open-source AI attack agents stole over 737,000 card numbers from three payment processors",
+      "tldr": "SOCRadar found an exposed attacker server showing that the Strix and likely Cairn agent tools breached payment processors in Spain, the UK and a Russia-facing aggregator in late November. Entry came through an unpatched checkout widget, stolen logins with SQL injection, and leaked partner API keys.",
+      "smb": "Patch your checkout and payment plugins this week, turn on MFA for every admin login, and rotate any partner or payment API keys older than a year.",
+      "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+      "link_label": "Read the SOCRadar research"
+    },
+    {
+      "cat": "news",
       "source": "Investing.com, citing Bloomberg, on the Bank of Ghana",
       "date": "2026-12-01",
       "title": "Ghana's central bank says AI agent swarm attacks on its banks are largely contained",

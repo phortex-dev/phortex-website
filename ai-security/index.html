@@ -67,6 +67,27 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Reuters, via The Kathmandu Post &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">OpenAI, Anthropic, Google, Microsoft and Cloudflare urge a fast move to post-quantum encryption</h3>
+        <p class="intel-tldr">Major AI and tech firms issued near-identical statements urging organisations to speed up their move to post-quantum cryptography, after the NSA said AI labs&#x27; recent findings threaten today&#x27;s encryption. US agencies also said there is no immediate, widespread threat, and the details of what was found remain unclear.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask your VPN, website hosting, email and payment providers when they will support post-quantum encryption, and keep a list of systems that still rely on RSA.</div>
+        <a class="intel-link" href="https://kathmandupost.com/world/2026/12/03/big-tech-sounds-encryption-alarm-as-ai-fuels-cryptosecurity-fears" target="_blank" rel="noopener noreferrer">Read the Reuters report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Perplexity &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Perplexity blocks an autonomous AI attacker hunting cloud keys; two other companies were breached</h3>
+        <p class="intel-tldr">Perplexity says an agent built on the open-source CAIRN framework used dozens of throwaway accounts to send about 48,000 requests in 13 minutes hunting for AWS keys, and failed. The same campaign breached two other firms via an old key in deleted git history and an exposed demo admin API.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Scan your code repositories, including old commits, for leaked keys, rotate anything found, and take down or lock any public demo or test environments.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SOCRadar &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">SOCRadar: open-source AI attack agents stole over 737,000 card numbers from three payment processors</h3>
+        <p class="intel-tldr">SOCRadar found an exposed attacker server showing that the Strix and likely Cairn agent tools breached payment processors in Spain, the UK and a Russia-facing aggregator in late November. Entry came through an unpatched checkout widget, stolen logins with SQL injection, and leaked partner API keys.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch your checkout and payment plugins this week, turn on MFA for every admin login, and rotate any partner or payment API keys older than a year.</div>
+        <a class="intel-link" href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/" target="_blank" rel="noopener noreferrer">Read the SOCRadar research &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Microsoft research &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Microsoft: CyberStrikeAI-linked intruders spread through an ISP in 13 minutes using config-file passwords</h3>
         <p class="intel-tldr">Microsoft traced a break-in at an unnamed internet provider to a CyberStrikeAI console; the intruders read subscriber records within minutes and reached three more servers in 13. They used database passwords from the web app&#x27;s config, and Microsoft says AI assisted but found no proof the attack ran on its own.</p>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">Amazon says suspected China-linked operators used the Cairn agent framework to discover a path-traversal bug in MONAI Label 0.8.5 and earlier, then gained root on a university server. A source fix exists, but no patched release is on PyPI yet.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Take any MONAI Label or similar AI lab server off the open internet, turn on authentication, and run it under a low-privilege account until a patched release ships.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Signal &middot; <time datetime="2026-11-21">Nov 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Signal now blocks screenshots by default so built-in AI agents on phones cannot read chats</h3>
-        <p class="intel-tldr">Signal turned on screenshot blocking by default on Android and iOS to stop operating-system AI agents from reading conversations off the screen. It follows reports that Meta&#x27;s Muse agent read Signal messages, and Signal says agents can still reach some content through other routes.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Review which AI assistants on company phones and laptops can read the screen or notifications, and exclude messaging and finance apps where the OS allows it.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on NebuSec &middot; <time datetime="2026-11-21">Nov 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">One malicious webpage let researchers take over Meta&#x27;s Muse agent and its users&#x27; private chats</h3>
-        <p class="intel-tldr">NebuSec showed that a booby-trapped page opened by Meta&#x27;s Muse agent could copy and change a user&#x27;s chat history and memories without any approval prompt. Chained with a Linux kernel bug, it gave full control of that user&#x27;s cloud machine; the researchers say the issues were fixed before publication.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep browsing agents away from accounts and memories holding sensitive data, and require a human approval step before an agent sends data anywhere new.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer &middot; <time datetime="2026-11-20">Nov 20, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Bell Canada says an intruder it calls agentic stole enterprise customer contact data</h3>
-        <p class="intel-tldr">Bell Canada confirmed an attacker it describes as agentic got into a pre-production copy of its Maximo circuit-ordering system on November 17 and took business contact details, ticket titles and some IP addresses. Bell says no credentials were exposed and it is sharing indicators with affected business customers.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Treat test and pre-production systems that hold real customer data like production: lock down access, require MFA and watch their logs.</div>
-        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
