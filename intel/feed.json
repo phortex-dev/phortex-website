@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "threat_of_the_week": {
     "source": "The Hacker News, on ThreatBook and the UK NCSC",
     "date": "2026-11-30",
@@ -10,6 +10,36 @@
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Investing.com, citing Bloomberg, on the Bank of Ghana",
+      "date": "2026-12-01",
+      "title": "Ghana's central bank says AI agent swarm attacks on its banks are largely contained",
+      "tldr": "Coordinated attacks that Ghanaian authorities attribute to swarms of AI agents knocked out mobile banking, online payments and mobile money for days. The Bank of Ghana says no customer accounts were compromised, but it set temporary daily transaction limits and rebuked banks that first blamed maintenance.",
+      "smb": "Write down how you would take payments and pay staff for three days if your bank app and card terminals went offline, and test it once.",
+      "url": "https://www.investing.com/news/world-news/bank-of-ghana-says-ai-bank-cyberattacks-largely-contained-bloomberg-reports-5058837",
+      "link_label": "Read the Investing.com report"
+    },
+    {
+      "cat": "news",
+      "source": "BleepingComputer, on Unit 42 research",
+      "date": "2026-12-01",
+      "title": "Fake authenticator and AI image apps on the Microsoft Store hid a backdoor for months",
+      "tldr": "Unit 42 found four Microsoft Store apps, three authenticators and an AI image upscaler, that worked as advertised while installing a backdoor that tried to switch off Defender scanning. They were listed from September to November and pushed through ads and search results; Microsoft has removed them.",
+      "smb": "Check staff laptops for Velora Auth, Vespera Auth, 2FA Code Engine or Ascalora, and re-enroll any accounts they held in a trusted authenticator.",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "link_label": "Read the BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "CyberScoop, on the FBI",
+      "date": "2026-12-01",
+      "title": "FBI starts Countershift, a 90-day campaign on containing fast AI-assisted break-ins",
+      "tldr": "The FBI launched Countershift after warning that attackers using the ARTEX AI tool went from first contact to admin access in under three hours. The campaign covers stolen credentials, tampered updates, impersonation, AI tools wired into sensitive systems and outages that knock out recovery.",
+      "smb": "Decide now who in your company may disconnect a hacked account or system without waiting for approval, and give them the access to do it.",
+      "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+      "link_label": "Read the CyberScoop report"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on Microsoft research",
