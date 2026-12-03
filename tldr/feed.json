@@ -13,6 +13,16 @@
     },
     {
       "date": "2026-12-03",
+      "title": "Phishing campaign plants rogue devices in 305 Microsoft 365 organizations",
+      "why": "Huntress says attackers sent fake Adobe NDA lures that trick staff into approving a sign-in code, then registered 468 fake Windows devices in Entra ID. The device keeps access to email and OneDrive even after a password reset.",
+      "action": "Block device code sign-in, require MFA to register devices, and check Entra ID for unknown devices named MH- followed by letters and numbers; delete any you find.",
+      "source_name": "Huntress",
+      "source_url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "heat": 4,
+      "cat": "phishing"
+    },
+    {
+      "date": "2026-12-03",
       "title": "Accenture and Foxconn confirm breaches after ransomware gangs claim attacks",
       "why": "The INC gang says it took 35 GB of Accenture employee and network data; Accenture says one environment was affected. WhiteArmor claims 12 GB from Foxconn and wants $15 million; Foxconn says systems were not encrypted and run normally.",
       "action": "Ask large contractors and IT providers that hold your data how they would notify you of a breach, and limit the access and data you share with each one.",
@@ -48,16 +58,6 @@
       "action": "Check that company Android phones show a security patch level of 2026-12-01 or later, and replace phones that no longer receive updates.",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "heat": 3,
-      "cat": "patch"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "HPE fixes two maximum-severity flaws in Networking Central On-Premises",
-      "why": "Built-in hard-coded passwords in version 2.5.8.12 and earlier let anyone take full admin control or read and change data without logging in. HPE fixed 13 flaws in all and says none are exploited yet.",
-      "action": "Upgrade HPE Networking Central On-Premises to 2.5.8.13 and allow its management pages only from a separate admin network.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
       "heat": 3,
       "cat": "patch"
     },
