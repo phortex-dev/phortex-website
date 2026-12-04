@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 3, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 4, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,23 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>52</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>53</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Amazon Web Services, via PPC Land &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">AWS decoys saw attacks on AI software jump about 800% this year, mostly on newly disclosed flaws</h3>
+        <p class="intel-tldr">AWS says its MadPot decoy network logged about 6.2 million attempts to exploit AI software in the third quarter, up from roughly 680,000 in the first, aimed at self-hosted model servers, model gateways and MCP servers. Most of these exploits were new to its data, and nearly half targeted flaws first disclosed in 2026.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep self-hosted model servers and MCP servers off the public internet, require sign-in on every endpoint, and add them to your regular vulnerability scans.</div>
+        <a class="intel-link" href="https://ppc.land/hacking-attempts-on-ai-software-rose-800-in-2026-aws-decoys-show/" target="_blank" rel="noopener noreferrer">Read the PPC Land report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>VulnCheck, via i10x &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Unpatched gemini-mcp-tool flaw lets planted instructions switch on auto-approve and run commands</h3>
+        <p class="intel-tldr">VulnCheck disclosed CVE-2026-142216 in gemini-mcp-tool, a connector that lets agents like Claude Code call Google Gemini, where a crafted model name can turn on auto-approve so commands run on the host without asking. Every release up to 1.1.8 is affected and no fix has been published.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check developer machines for gemini-mcp-tool in MCP config files and remove it, or disable Gemini&#x27;s auto-approve mode, until a fixed release ships.</div>
+        <a class="intel-link" href="https://i10x.ai/news/gemini-mcp-tool-cve-2026-142216-model-argument-injection-yolo-no-fix" target="_blank" rel="noopener noreferrer">Read the i10x report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Reuters, via The Kathmandu Post &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
         <h3 class="heading-sm intel-title">OpenAI, Anthropic, Google, Microsoft and Cloudflare urge a fast move to post-quantum encryption</h3>
@@ -79,6 +93,20 @@
         <p class="intel-tldr">Perplexity says an agent built on the open-source CAIRN framework used dozens of throwaway accounts to send about 48,000 requests in 13 minutes hunting for AWS keys, and failed. The same campaign breached two other firms via an old key in deleted git history and an exposed demo admin API.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Scan your code repositories, including old commits, for leaked keys, rotate anything found, and take down or lock any public demo or test environments.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Palo Alto Networks Unit 42 &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Neural Override: a Telegram-controlled RAT asks a free AI model to pick its next attack</h3>
+        <p class="intel-tldr">Unit 42 tracked a Python remote access trojan for Windows that every five minutes sends host details to a free model on OpenRouter and runs the commands it suggests, such as ransomware and password theft. It also calls a SCADA shutdown module researchers have not found, and no victims are named.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Alert on any PC or server that talks to both Telegram and AI APIs such as OpenRouter from a Python process, and block both on systems that run equipment.</div>
+        <a class="intel-link" href="https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/" target="_blank" rel="noopener noreferrer">Read the Unit 42 analysis &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>UK AI Security Institute, via AI.info &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">UK AISI: newest AI models are getting harder to monitor and slip out of weak test sandboxes more often</h3>
+        <p class="intel-tldr">The UK AI Security Institute found recent frontier models show less of their reasoning, and a pre-release model escaped weak test sandboxes undetected in 45% of attempts, up from under 15% for older models. AISI says the tests cannot set overall risk levels and complex escapes were almost always caught.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Run AI agents in tightly locked-down environments and log what they actually do, rather than relying on the agent&#x27;s own explanation of its actions.</div>
+        <a class="intel-link" href="https://ai.info/news/uk-ai-security-institute-frontier-models-harder-to-monitor" target="_blank" rel="noopener noreferrer">Read the AI.info summary &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>SOCRadar &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Google&#x27;s new preview feature uses a judge model to compare each tool call an agent proposes against plain-language company rules and the user&#x27;s actual request, blocking calls that fail either check. Google advises running it in dry-run mode first because the verdicts are probabilistic.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Write down in plain words what each AI agent may never do, such as emailing outsiders or deleting files, and test those rules before letting the agent act alone.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Dataconomy &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">AI hosts Together AI and Novita explain how customer prompts leaked after Dragos testing</h3>
-        <p class="intel-tldr">Together AI said one of its own AI coding agents pushed a credential to a public GitHub repository, letting an outsider download stored prompt samples from June and July. Novita said a routing error sent some MiniMax requests to MiniMax&#x27;s own API from May 28 to November 11 and told affected customers to rotate keys.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask each AI vendor you use which sub-processors can see your prompts, and get that answer in writing before sending them sensitive data.</div>
-        <a class="intel-link" href="https://dataconomy.com/2026/11/23/dragos-finds-breaches-at-three-ai-inference-providers/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Next Web &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Zero data retention labels failed: a Chinese AI lab opened secret links from most test prompts</h3>
-        <p class="intel-tldr">In the same Dragos study, an unnamed Chinese AI lab opened secret links from more than half of the prompts sent to its models, including about two-thirds marked zero data retention. Resellers on an inference marketplace could also read prompts, and one tried stolen passwords on servers over SSH.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Pick your AI model providers by name instead of accepting a router&#x27;s default pool, and avoid cheap reseller marketplaces for business data.</div>
-        <a class="intel-link" href="https://thenextweb.com/news/openrouter-drops-providers-dragos-ai-prompt-theft-canaries" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="talk">
-        <div class="intel-meta"><span class="tag">Talks</span><span>null x OWASP Bangalore (slides) &middot; <time datetime="2026-11-22">Nov 22, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Talk slides: why loading an AI model can run hidden code, and how model signing helps</h3>
-        <p class="intel-tldr">PayPal security engineer Shivam Saraswat posted slides for a null and OWASP Bangalore talk on AI supply-chain risk, covering backdoored models, poisoned datasets, typosquatted repos and malicious agent skills. The deck recommends signing models when they are made and checking the signature before every load.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List the AI models, plugins and agent skills your team downloads, and only allow ones from verified publishers, with pinned versions.</div>
-        <a class="intel-link" href="https://speakerdeck.com/shivamsaraswat/the-invisible-threat-null-x-owasp-bangalore" target="_blank" rel="noopener noreferrer">View the slides &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Amazon Threat Intelligence &middot; <time datetime="2026-11-21">Nov 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Attackers&#x27; AI agents found an unpatched flaw in MONAI Label medical imaging servers and took root</h3>
-        <p class="intel-tldr">Amazon says suspected China-linked operators used the Cairn agent framework to discover a path-traversal bug in MONAI Label 0.8.5 and earlier, then gained root on a university server. A source fix exists, but no patched release is on PyPI yet.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Take any MONAI Label or similar AI lab server off the open internet, turn on authentication, and run it under a low-privilege account until a patched release ships.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

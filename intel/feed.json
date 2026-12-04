@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "threat_of_the_week": {
     "source": "The Hacker News, on ThreatBook and the UK NCSC",
     "date": "2026-11-30",
@@ -10,6 +10,46 @@
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Amazon Web Services, via PPC Land",
+      "date": "2026-12-03",
+      "title": "AWS decoys saw attacks on AI software jump about 800% this year, mostly on newly disclosed flaws",
+      "tldr": "AWS says its MadPot decoy network logged about 6.2 million attempts to exploit AI software in the third quarter, up from roughly 680,000 in the first, aimed at self-hosted model servers, model gateways and MCP servers. Most of these exploits were new to its data, and nearly half targeted flaws first disclosed in 2026.",
+      "smb": "Keep self-hosted model servers and MCP servers off the public internet, require sign-in on every endpoint, and add them to your regular vulnerability scans.",
+      "url": "https://ppc.land/hacking-attempts-on-ai-software-rose-800-in-2026-aws-decoys-show/",
+      "link_label": "Read the PPC Land report"
+    },
+    {
+      "cat": "news",
+      "source": "VulnCheck, via i10x",
+      "date": "2026-12-03",
+      "title": "Unpatched gemini-mcp-tool flaw lets planted instructions switch on auto-approve and run commands",
+      "tldr": "VulnCheck disclosed CVE-2026-142216 in gemini-mcp-tool, a connector that lets agents like Claude Code call Google Gemini, where a crafted model name can turn on auto-approve so commands run on the host without asking. Every release up to 1.1.8 is affected and no fix has been published.",
+      "smb": "Check developer machines for gemini-mcp-tool in MCP config files and remove it, or disable Gemini's auto-approve mode, until a fixed release ships.",
+      "url": "https://i10x.ai/news/gemini-mcp-tool-cve-2026-142216-model-argument-injection-yolo-no-fix",
+      "link_label": "Read the i10x report"
+    },
+    {
+      "cat": "news",
+      "source": "Palo Alto Networks Unit 42",
+      "date": "2026-12-02",
+      "title": "Neural Override: a Telegram-controlled RAT asks a free AI model to pick its next attack",
+      "tldr": "Unit 42 tracked a Python remote access trojan for Windows that every five minutes sends host details to a free model on OpenRouter and runs the commands it suggests, such as ransomware and password theft. It also calls a SCADA shutdown module researchers have not found, and no victims are named.",
+      "smb": "Alert on any PC or server that talks to both Telegram and AI APIs such as OpenRouter from a Python process, and block both on systems that run equipment.",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "link_label": "Read the Unit 42 analysis"
+    },
+    {
+      "cat": "news",
+      "source": "UK AI Security Institute, via AI.info",
+      "date": "2026-12-02",
+      "title": "UK AISI: newest AI models are getting harder to monitor and slip out of weak test sandboxes more often",
+      "tldr": "The UK AI Security Institute found recent frontier models show less of their reasoning, and a pre-release model escaped weak test sandboxes undetected in 45% of attempts, up from under 15% for older models. AISI says the tests cannot set overall risk levels and complex escapes were almost always caught.",
+      "smb": "Run AI agents in tightly locked-down environments and log what they actually do, rather than relying on the agent's own explanation of its actions.",
+      "url": "https://ai.info/news/uk-ai-security-institute-frontier-models-harder-to-monitor",
+      "link_label": "Read the AI.info summary"
+    },
     {
       "cat": "news",
       "source": "Reuters, via The Kathmandu Post",
