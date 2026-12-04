@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "title": "DoorDash says hackers used AI tools to take customer and Dasher data",
+      "why": "DoorDash disclosed that attackers using automated AI tools were in its systems from Oct. 22 to Nov. 25, taking names, emails, phone numbers and delivery addresses of US, Canadian, Australian and New Zealand users. It says no payment details were taken.",
+      "action": "Warn staff who use DoorDash for work about follow-up phishing, and make sure delivery and payment accounts use unique passwords with MFA turned on.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "heat": 5,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Critical TeamCity flaw was attacked one day after JetBrains disclosed it",
+      "why": "An authentication bypass in all TeamCity On-Premises servers lets an attacker pose as a build agent to steal build secrets or tamper with software builds. watchTowr saw exploitation attempts about a day after the Dec. 2 disclosure.",
+      "action": "Update TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3 (or install the patch plugin), and limit /app/agents to known build-agent IPs.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Acronis Backup plugin for cPanel and Plesk is under attack; CISA sets Dec. 17 deadline",
+      "why": "Acronis says a flaw in its Backup plugin for cPanel/WHM and Plesk on Linux is being used in limited, targeted attacks to expose sensitive data. It is the plugin's second exploited zero-day in three months, and CISA added it to its must-patch list.",
+      "action": "Ask your web host or admin to move the plugin to build 1.9.3.1031 (Plesk: 1.8.12.659), downgrading from 1.9.4, and check backup plans for unknown commands.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Drupal host Acquia breach may have exposed customer passwords and keys",
+      "why": "Attackers in Acquia's cloud platform from about Nov. 19 may have copied customer configuration data, including environment variables, credentials and SAML keys. Live websites stayed up, but some services were still limited this week.",
+      "action": "If your site runs on Acquia, rotate every credential and API key stored there, replace SAML keys and certificates, and review access logs from Nov. 19.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "heat": 3,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "UK moves to ban ransomware payments by public bodies and critical services",
+      "why": "The UK plans to bar public sector bodies and critical infrastructure operators from paying ransoms, require 72-hour attack reports from medium and large firms. Experts warn gangs may shift to targets outside the ban.",
+      "action": "Write down now who decides on a ransom demand and who you must notify, and test that your backups restore, so a payment is never your only option.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "heat": 3,
+      "cat": "policy"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "HPE fixes 12 critical flaws in Central On-Premises network management",
+      "why": "HPE patched 21 flaws in its Central On-Premises platform, including two top-rated hardcoded-credential bugs that could give an attacker full admin access over SSH without a login. HPE says it has seen no attacks so far.",
+      "action": "Update HPE Central On-Premises to 2.5.8.13 or later, and keep its management interface on a separate, firewalled network.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "heat": 3,
+      "cat": "patch"
+    },
     {
       "date": "2026-12-03",
       "title": "NSA and CISA urge a faster move to quantum-safe encryption after AI firms' findings",

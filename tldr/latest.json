@@ -1,59 +1,35 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
-    {
-      "title": "NSA and CISA urge a faster move to quantum-safe encryption after AI firms' findings",
-      "why": "AI companies privately reported discoveries affecting some encryption in use. US agencies say there is no immediate, widespread threat, but NSA wants sensitive systems moved sooner, and Amazon, Apple, Google and Microsoft back the call.",
-      "action": "Ask your key vendors (VPN, firewall, cloud, email) when they will support post-quantum encryption, and move your websites and VPNs to TLS 1.3 where you can.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "heat": 5,
-      "cat": "policy"
-    },
-    {
-      "title": "Phishing campaign plants rogue devices in 305 Microsoft 365 organizations",
-      "why": "Huntress says attackers sent fake Adobe NDA lures that trick staff into approving a sign-in code, then registered 468 fake Windows devices in Entra ID. The device keeps access to email and OneDrive even after a password reset.",
-      "action": "Block device code sign-in, require MFA to register devices, and check Entra ID for unknown devices named MH- followed by letters and numbers; delete any you find.",
-      "heat": 4,
-      "cat": "phishing",
-      "source_name": "Huntress",
-      "source_url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations"
-    },
-    {
-      "title": "Accenture and Foxconn confirm breaches after ransomware gangs claim attacks",
-      "why": "The INC gang says it took 35 GB of Accenture employee and network data; Accenture says one environment was affected. WhiteArmor claims 12 GB from Foxconn and wants $15 million; Foxconn says systems were not encrypted and run normally.",
-      "action": "Ask large contractors and IT providers that hold your data how they would notify you of a breach, and limit the access and data you share with each one.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-      "heat": 4,
-      "cat": "ransomware"
-    },
-    {
-      "title": "Iran-linked hackers step up attacks on US and UK water and energy controllers",
-      "why": "Researchers say an IRGC-linked group is reaching internet-exposed industrial controllers at water, wastewater and energy sites, where it can change or delete control logic and alter operator screens. It also scans local government and healthcare.",
-      "action": "Take building, refrigeration and industrial controllers off the open internet, put them behind a VPN, and replace any default passwords on them.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-      "heat": 4,
-      "cat": "malware"
-    },
-    {
-      "title": "Cyberattacks take Cook County's court systems and Alabama's pension site offline",
-      "why": "A Thanksgiving attack forced Cook County Circuit Court in Illinois to paper filings. The Retirement Systems of Alabama, with nearly 400,000 members, took its systems offline after an attempted attack and warned of password-reset emails.",
-      "action": "Write down how your business would keep working on paper for a week if a key system went offline, and test that plan with your team.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-      "heat": 3,
-      "cat": "breach"
-    },
-    {
-      "title": "Android December update fixes flaws that could let attackers in without a tap",
-      "why": "Google patched 85 Android bugs, including a video decoder flaw and a calling-system flaw that could allow remote code execution with no user action. Google reports no attacks so far.",
-      "action": "Check that company Android phones show a security patch level of 2026-12-01 or later, and replace phones that no longer receive updates.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "heat": 3,
-      "cat": "patch"
-    }
+    {"title": "DoorDash says hackers used AI tools to take customer and Dasher data",
+     "why": "DoorDash disclosed that attackers using automated AI tools were in its systems from Oct. 22 to Nov. 25, taking names, emails, phone numbers and delivery addresses of US, Canadian, Australian and New Zealand users. It says no payment details were taken.",
+     "action": "Warn staff who use DoorDash for work about follow-up phishing, and make sure delivery and payment accounts use unique passwords with MFA turned on.",
+     "heat": 5, "cat": "breach",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"},
+    {"title": "Critical TeamCity flaw was attacked one day after JetBrains disclosed it",
+     "why": "An authentication bypass in all TeamCity On-Premises servers lets an attacker pose as a build agent to steal build secrets or tamper with software builds. watchTowr saw exploitation attempts about a day after the Dec. 2 disclosure.",
+     "action": "Update TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3 (or install the patch plugin), and limit /app/agents to known build-agent IPs.",
+     "heat": 4, "cat": "patch",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"},
+    {"title": "Acronis Backup plugin for cPanel and Plesk is under attack; CISA sets Dec. 17 deadline",
+     "why": "Acronis says a flaw in its Backup plugin for cPanel/WHM and Plesk on Linux is being used in limited, targeted attacks to expose sensitive data. It is the plugin's second exploited zero-day in three months, and CISA added it to its must-patch list.",
+     "action": "Ask your web host or admin to move the plugin to build 1.9.3.1031 (Plesk: 1.8.12.659), downgrading from 1.9.4, and check backup plans for unknown commands.",
+     "heat": 4, "cat": "patch",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"},
+    {"title": "Drupal host Acquia breach may have exposed customer passwords and keys",
+     "why": "Attackers in Acquia's cloud platform from about Nov. 19 may have copied customer configuration data, including environment variables, credentials and SAML keys. Live websites stayed up, but some services were still limited this week.",
+     "action": "If your site runs on Acquia, rotate every credential and API key stored there, replace SAML keys and certificates, and review access logs from Nov. 19.",
+     "heat": 3, "cat": "cloud",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"},
+    {"title": "UK moves to ban ransomware payments by public bodies and critical services",
+     "why": "The UK plans to bar public sector bodies and critical infrastructure operators from paying ransoms, require 72-hour attack reports from medium and large firms. Experts warn gangs may shift to targets outside the ban.",
+     "action": "Write down now who decides on a ransom demand and who you must notify, and test that your backups restore, so a payment is never your only option.",
+     "heat": 3, "cat": "policy",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"},
+    {"title": "HPE fixes 12 critical flaws in Central On-Premises network management",
+     "why": "HPE patched 21 flaws in its Central On-Premises platform, including two top-rated hardcoded-credential bugs that could give an attacker full admin access over SSH without a login. HPE says it has seen no attacks so far.",
+     "action": "Update HPE Central On-Premises to 2.5.8.13 or later, and keep its management interface on a separate, firewalled network.",
+     "heat": 3, "cat": "patch",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"}
   ]
 }
