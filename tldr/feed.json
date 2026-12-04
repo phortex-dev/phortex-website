@@ -13,13 +13,23 @@
     },
     {
       "date": "2026-12-04",
-      "title": "Critical TeamCity flaw was attacked one day after JetBrains disclosed it",
-      "why": "An authentication bypass in all TeamCity On-Premises servers lets an attacker pose as a build agent to steal build secrets or tamper with software builds. watchTowr saw exploitation attempts about a day after the Dec. 2 disclosure.",
-      "action": "Update TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3 (or install the patch plugin), and limit /app/agents to known build-agent IPs.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "title": "Attackers are exploiting Veeam backup console flaws patched in August",
+      "why": "Canada's Cyber Centre says two critical flaws in Veeam Service Provider Console 9.2.1 and earlier are now exploited, letting attackers bypass login and take agent credentials. Managed service providers and their clients are most exposed.",
+      "action": "Ask your IT provider whether they run Veeam Service Provider Console, and have them upgrade it to 9.3.0.35057 or later and change connected agent credentials.",
+      "source_name": "Windows Forum",
+      "source_url": "https://windowsforum.com/news/veeam-service-provider-console-flaws-exploited-canada-warns-upgrade-to-version-9-3.455303/",
       "heat": 4,
       "cat": "patch"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Microsoft says an Azure API Management flaw was exploited to reach stored secrets",
+      "why": "An exploited flaw in Azure API Management Classic tiers let attackers perform admin actions, including reading secrets. Microsoft fixed the platform on Nov. 19, but secrets taken earlier still work, and CISA added it to its must-patch list.",
+      "action": "Check Azure Service Health notice MZK9-GH0, then rotate and revoke secrets stored in or referenced by Classic API Management instances.",
+      "source_name": "Rescana",
+      "source_url": "https://www.rescana.com/post/azure-api-management-cve-2026-139934-incorrect-authorization-exploited-rotate-credentials-now",
+      "heat": 4,
+      "cat": "cloud"
     },
     {
       "date": "2026-12-04",
@@ -33,31 +43,21 @@
     },
     {
       "date": "2026-12-04",
-      "title": "Drupal host Acquia breach may have exposed customer passwords and keys",
-      "why": "Attackers in Acquia's cloud platform from about Nov. 19 may have copied customer configuration data, including environment variables, credentials and SAML keys. Live websites stayed up, but some services were still limited this week.",
-      "action": "If your site runs on Acquia, rotate every credential and API key stored there, replace SAML keys and certificates, and review access logs from Nov. 19.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "title": "Chrome will stop trusting P-256 certificate authorities from March 15, 2027",
+      "why": "Google says Chrome will show a full-page warning on sites whose certificate chain uses an ECDSA P-256 CA key, amid government warnings about new cryptography findings. Many large sites are affected.",
+      "action": "Ask your web host or certificate provider whether your site's certificate chain uses a P-256 CA, and plan a replacement well before March 2027.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
       "heat": 3,
-      "cat": "cloud"
+      "cat": "browser"
     },
     {
       "date": "2026-12-04",
-      "title": "UK moves to ban ransomware payments by public bodies and critical services",
-      "why": "The UK plans to bar public sector bodies and critical infrastructure operators from paying ransoms, require 72-hour attack reports from medium and large firms. Experts warn gangs may shift to targets outside the ban.",
-      "action": "Write down now who decides on a ransom demand and who you must notify, and test that your backups restore, so a payment is never your only option.",
+      "title": "Critical TeamCity flaw was attacked one day after JetBrains disclosed it",
+      "why": "An authentication bypass in all TeamCity On-Premises servers lets an attacker pose as a build agent to steal build secrets or tamper with software builds. watchTowr saw exploitation attempts about a day after the Dec. 2 disclosure.",
+      "action": "Update TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3 (or install the patch plugin), and limit /app/agents to known build-agent IPs.",
       "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-      "heat": 3,
-      "cat": "policy"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "HPE fixes 12 critical flaws in Central On-Premises network management",
-      "why": "HPE patched 21 flaws in its Central On-Premises platform, including two top-rated hardcoded-credential bugs that could give an attacker full admin access over SSH without a login. HPE says it has seen no attacks so far.",
-      "action": "Update HPE Central On-Premises to 2.5.8.13 or later, and keep its management interface on a separate, firewalled network.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
       "heat": 3,
       "cat": "patch"
     },
