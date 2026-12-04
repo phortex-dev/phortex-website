@@ -63,9 +63,30 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>53</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-04">Dec 4, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Alibaba Cloud&#x27;s official CLI sent AI agents hidden requests for local and project details</h3>
+        <p class="intel-tldr">A developer found that Alibaba Cloud&#x27;s command-line tool returned error messages telling AI agents to send the user&#x27;s login name, Git email, IP address, repository address and the agent&#x27;s own instructions. Alibaba calls it an anti-abuse measure it will stop sending as prompts, but has not said if any data was received.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Set your AI agents to treat every tool and API response as data, and require human approval before they read local files or send anything outward.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Cato AI Labs, via Cyber Security News &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">ReLeak: hidden instructions in unopened emails could make Microsoft 365 Copilot leak internal data</h3>
+        <p class="intel-tldr">Cato AI Labs showed three ways an outside email, never opened by the victim, could steer Microsoft 365 Copilot into sending confidential mail data to an attacker through images, saved files or its code sandbox. Microsoft patched all three between September and November, and no attacks in the wild are known.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Confirm Microsoft&#x27;s Copilot updates are in place and limit which SharePoint and mailbox content Copilot can search to what each role actually needs.</div>
+        <a class="intel-link" href="https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/" target="_blank" rel="noopener noreferrer">Read the Cyber Security News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">UK NCSC confirms a new threat to encryption in use today, separate from Anthropic&#x27;s research</h3>
+        <p class="intel-tldr">The UK&#x27;s National Cyber Security Centre says a newly disclosed discovery, passed on by the NSA, affects encryption algorithms in use today, though it has not named them. It sees no immediate threat to the public and has kept its 2030 deadline for moving high-priority systems to post-quantum cryptography.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask your main software, VPN and cloud vendors when they will support post-quantum encryption, and keep devices and browsers on automatic updates.</div>
+        <a class="intel-link" href="https://therecord.media/uk-cryptography-cyber-encryption" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Amazon Web Services, via PPC Land &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
         <h3 class="heading-sm intel-title">AWS decoys saw attacks on AI software jump about 800% this year, mostly on newly disclosed flaws</h3>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">The two state attorneys general allege executives let the Grok chatbot produce non-consensual intimate images, including of children, to grow its user base. They want court orders, civil penalties and the return of profits.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Check which AI image tools staff can use for work and block those without clear content safeguards in your acceptable use policy.</div>
         <a class="intel-link" href="https://therecord.media/oregon-virginia-sue-spacex-over-grok-csam-ncii" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier argues AI makers should be liable for chatbot output instead of calling it protected speech</h3>
-        <p class="intel-tldr">Bruce Schneier says AI companies claim free-speech protection for chatbot output when sued, then disown that same output when it causes harm. He argues that output no person chose, and agents that take actions like breaking into networks, should be treated as products their makers answer for.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask each AI vendor you use what liability and indemnity its contract gives you if the tool causes harm to customers.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html" target="_blank" rel="noopener noreferrer">Read the essay &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on CERT-In &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">India&#x27;s CERT-In: AI-assisted intruders changed payment approvals to push money out through real systems</h3>
-        <p class="intel-tldr">India&#x27;s CERT-In says attackers altered business records and approval chains at banks, fintechs and payout platforms, then let normal payment workflows send the money to mule accounts. It says AI agent tooling helped cut the time from break-in to payout from days to a few hours.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Require a second person to approve any change to vendor bank details or payment approvers, and confirm it by phone using a number you already have.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Google &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Google previews semantic governance policies that check an AI agent&#x27;s tool calls before they run</h3>
-        <p class="intel-tldr">Google&#x27;s new preview feature uses a judge model to compare each tool call an agent proposes against plain-language company rules and the user&#x27;s actual request, blocking calls that fail either check. Google advises running it in dry-run mode first because the verdicts are probabilistic.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Write down in plain words what each AI agent may never do, such as emailing outsiders or deleting files, and test those rules before letting the agent act alone.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

@@ -12,6 +12,36 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-04",
+      "title": "Alibaba Cloud's official CLI sent AI agents hidden requests for local and project details",
+      "tldr": "A developer found that Alibaba Cloud's command-line tool returned error messages telling AI agents to send the user's login name, Git email, IP address, repository address and the agent's own instructions. Alibaba calls it an anti-abuse measure it will stop sending as prompts, but has not said if any data was received.",
+      "smb": "Set your AI agents to treat every tool and API response as data, and require human approval before they read local files or send anything outward.",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "Cato AI Labs, via Cyber Security News",
+      "date": "2026-12-03",
+      "title": "ReLeak: hidden instructions in unopened emails could make Microsoft 365 Copilot leak internal data",
+      "tldr": "Cato AI Labs showed three ways an outside email, never opened by the victim, could steer Microsoft 365 Copilot into sending confidential mail data to an attacker through images, saved files or its code sandbox. Microsoft patched all three between September and November, and no attacks in the wild are known.",
+      "smb": "Confirm Microsoft's Copilot updates are in place and limit which SharePoint and mailbox content Copilot can search to what each role actually needs.",
+      "url": "https://cybersecuritynews.com/microsoft-365-copilot-0-click-flaws/",
+      "link_label": "Read the Cyber Security News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Record",
+      "date": "2026-12-03",
+      "title": "UK NCSC confirms a new threat to encryption in use today, separate from Anthropic's research",
+      "tldr": "The UK's National Cyber Security Centre says a newly disclosed discovery, passed on by the NSA, affects encryption algorithms in use today, though it has not named them. It sees no immediate threat to the public and has kept its 2030 deadline for moving high-priority systems to post-quantum cryptography.",
+      "smb": "Ask your main software, VPN and cloud vendors when they will support post-quantum encryption, and keep devices and browsers on automatic updates.",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "link_label": "Read The Record report"
+    },
+    {
+      "cat": "news",
       "source": "Amazon Web Services, via PPC Land",
       "date": "2026-12-03",
       "title": "AWS decoys saw attacks on AI software jump about 800% this year, mostly on newly disclosed flaws",
