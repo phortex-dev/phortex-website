@@ -3,11 +3,31 @@
   "items": [
     {
       "date": "2026-12-05",
+      "title": "US officials link CIA, FBI and USDA system breaches to China-linked hackers using ARTEX",
+      "why": "The New York Times reports that officials believe China-linked hackers used the open-source ARTEX AI attack tool to breach a CIA analysis system, an FBI crime database and the Agriculture Department. How serious the breaches were is still unclear.",
+      "action": "Assume automated attacks will find any exposed weakness within hours: patch internet-facing systems quickly, require MFA everywhere, and alert on bursts of failed logins.",
+      "source_name": "Fox News via Yahoo",
+      "source_url": "https://www.yahoo.com/news/us/articles/china-linked-hackers-likely-behind-002340607.html",
+      "heat": 4,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-05",
       "title": "CISA confirms attacks on PingIDM and Azure API Management flaws; patch by Dec. 7",
       "why": "CISA added two critical Ping Identity PingIDM flaws and the Azure API Management Classic flaw to its exploited list on Friday. The Azure bug lets an attacker with no login take admin actions, including on stored secrets.",
       "action": "Update PingIDM now, confirm Azure API Management Classic has Microsoft's Nov. 19 fix, and rotate APIM and linked Key Vault secrets, since patching does not revoke exposed ones.",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Attackers hijacked N-able N-central servers that MSPs use to manage client computers",
+      "why": "Researchers counted 21 N-central servers taken over through a public exploit since Nov. 12, mostly to plant crypto miners and hunt for credentials. Most were on a hotfix that did not stop the attack. CISA lists the flaw as exploited.",
+      "action": "Ask your IT provider whether they run N-central, and if so confirm it is on 2026.4 HF3 or later and was checked for compromise since Nov. 12.",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/it-management-servers-hijacked/",
       "heat": 4,
       "cat": "patch"
     },
@@ -23,13 +43,13 @@
     },
     {
       "date": "2026-12-05",
-      "title": "Attackers hijacked N-able N-central servers that MSPs use to manage client computers",
-      "why": "Researchers counted 21 N-central servers taken over through a public exploit since Nov. 12, mostly to plant crypto miners and hunt for credentials. Most were on a hotfix that did not stop the attack. CISA lists the flaw as exploited.",
-      "action": "Ask your IT provider whether they run N-central, and if so confirm it is on 2026.4 HF3 or later and was checked for compromise since Nov. 12.",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/it-management-servers-hijacked/",
-      "heat": 4,
-      "cat": "patch"
+      "title": "G.SKILL website hacked to swap RGB software downloads for malware",
+      "why": "Download links on the memory maker's site were redirected to a look-alike domain serving an unsigned installer for its Trident Z lighting software. It installs a backdoor that lets attackers run commands and add more malware.",
+      "action": "Check whether anyone downloaded G.SKILL software after Nov. 23; treat those PCs as compromised, disconnect and reimage them, and reset passwords from a clean device.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "heat": 3,
+      "cat": "malware"
     },
     {
       "date": "2026-12-05",
@@ -40,26 +60,6 @@
       "source_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
       "heat": 3,
       "cat": "patch"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "American Bar Association website has been down since Nov. 24 after AI-driven attacks",
-      "why": "The ABA blamed a high volume of AI-powered malicious activity and has not said when its site will return or whether data was taken. Membership renewals for its roughly 150,000 members are on hold.",
-      "action": "Write down how your business would take payments, renewals and customer requests if your website went offline for two weeks, and keep that plan where staff can find it.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "heat": 3,
-      "cat": "ai"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Spyware posing as a support app sat in Apple's App Store for six months",
-      "why": "An app called MySupport hid spyware that could turn on the microphone, track location and read WhatsApp chats. It targeted users in Italy and had under 5,000 downloads before Apple removed it.",
-      "action": "Remind staff that store apps can still be malicious: install only apps your business approves and deny microphone, contacts and photo access to apps that do not need it.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "heat": 2,
-      "cat": "malware"
     },
     {
       "date": "2026-12-04",
