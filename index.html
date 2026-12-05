@@ -145,37 +145,37 @@
 <!-- TLDR:START -->
 <section class="compact" id="tldr" aria-labelledby="tldr-heading">
   <div class="container">
-    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-04">December 4, 2026</time></div>
+    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-05">December 5, 2026</time></div>
     <h2 class="heading-md" id="tldr-heading">Today&rsquo;s top security stories, <span class="text-accent-cyan">ranked</span></h2>
     <div class="tl-grid">
+<article class="tl-card tl-feature" data-cat="patch">
+  <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
+  <div class="tl-body">
+    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">CISA confirms attacks on PingIDM and Azure API Management flaws; patch by Dec. 7</h3>
+    <p class="tl-why">CISA added two critical Ping Identity PingIDM flaws and the Azure API Management Classic flaw to its exploited list on Friday. The Azure bug lets an attacker with no login take admin actions, including on stored secrets.</p>
+    <p class="tl-do"><strong>Do this:</strong> Update PingIDM now, confirm Azure API Management Classic has Microsoft&#x27;s Nov. 19 fix, and rotate APIM and linked Key Vault secrets, since patching does not revoke exposed ones.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+  </div>
+</article>
 <article class="tl-card tl-feature" data-cat="breach">
   <div class="tl-art tl-art-md" style="--c:#8B5CF6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v12c0 3 6 5 13 5s13-2 13-5V12"/><path d="M11 24v10c0 3 6 5 13 5"/><path d="M33 31l6 6M39 31l-6 6"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
-    <h3 class="tl-title">DoorDash says hackers used AI tools to take customer and Dasher data</h3>
-    <p class="tl-why">DoorDash disclosed that attackers using automated AI tools were in its systems from Oct. 22 to Nov. 25, taking names, emails, phone numbers and delivery addresses of US, Canadian, Australian and New Zealand users. It says no payment details were taken.</p>
-    <p class="tl-do"><strong>Do this:</strong> Warn staff who use DoorDash for work about follow-up phishing, and make sure delivery and payment accounts use unique passwords with MFA turned on.</p>
-    <a class="tl-src" href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">Acquia breach may have exposed Drupal site credentials, API keys and SAML keys</h3>
+    <p class="tl-why">Drupal hosting provider Acquia says attackers active from Nov. 19 may have copied customer configuration data, including environment variables, stored credentials and SAML keys. Live websites stayed up, but some services were still limited this week.</p>
+    <p class="tl-do"><strong>Do this:</strong> If your site runs on Acquia, revoke and reissue every credential stored there, reset linked third-party service passwords, and replace SAML keys and certificates with new ones.</p>
+    <a class="tl-src" href="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
   </div>
 </article>
 <article class="tl-card tl-feature" data-cat="patch">
   <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Attackers are exploiting Veeam backup console flaws patched in August</h3>
-    <p class="tl-why">Canada&#x27;s Cyber Centre says two critical flaws in Veeam Service Provider Console 9.2.1 and earlier are now exploited, letting attackers bypass login and take agent credentials. Managed service providers and their clients are most exposed.</p>
-    <p class="tl-do"><strong>Do this:</strong> Ask your IT provider whether they run Veeam Service Provider Console, and have them upgrade it to 9.3.0.35057 or later and change connected agent credentials.</p>
-    <a class="tl-src" href="https://windowsforum.com/news/veeam-service-provider-console-flaws-exploited-canada-warns-upgrade-to-version-9-3.455303/" target="_blank" rel="noopener noreferrer">Windows Forum &rarr;</a>
-  </div>
-</article>
-<article class="tl-card tl-feature" data-cat="cloud">
-  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
-  <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Microsoft says an Azure API Management flaw was exploited to reach stored secrets</h3>
-    <p class="tl-why">An exploited flaw in Azure API Management Classic tiers let attackers perform admin actions, including reading secrets. Microsoft fixed the platform on Nov. 19, but secrets taken earlier still work, and CISA added it to its must-patch list.</p>
-    <p class="tl-do"><strong>Do this:</strong> Check Azure Service Health notice MZK9-GH0, then rotate and revoke secrets stored in or referenced by Classic API Management instances.</p>
-    <a class="tl-src" href="https://www.rescana.com/post/azure-api-management-cve-2026-139934-incorrect-authorization-exploited-rotate-credentials-now" target="_blank" rel="noopener noreferrer">Rescana &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">Attackers hijacked N-able N-central servers that MSPs use to manage client computers</h3>
+    <p class="tl-why">Researchers counted 21 N-central servers taken over through a public exploit since Nov. 12, mostly to plant crypto miners and hunt for credentials. Most were on a hotfix that did not stop the attack. CISA lists the flaw as exploited.</p>
+    <p class="tl-do"><strong>Do this:</strong> Ask your IT provider whether they run N-central, and if so confirm it is on 2026.4 HF3 or later and was checked for compromise since Nov. 12.</p>
+    <a class="tl-src" href="https://gbhackers.com/it-management-servers-hijacked/" target="_blank" rel="noopener noreferrer">GBHackers &rarr;</a>
   </div>
 </article>
     </div>

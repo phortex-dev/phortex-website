@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
     {
-      "title": "DoorDash says hackers used AI tools to take customer and Dasher data",
-      "why": "DoorDash disclosed that attackers using automated AI tools were in its systems from Oct. 22 to Nov. 25, taking names, emails, phone numbers and delivery addresses of US, Canadian, Australian and New Zealand users. It says no payment details were taken.",
-      "action": "Warn staff who use DoorDash for work about follow-up phishing, and make sure delivery and payment accounts use unique passwords with MFA turned on.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "heat": 5,
-      "cat": "breach"
-    },
-    {
-      "title": "Attackers are exploiting Veeam backup console flaws patched in August",
-      "why": "Canada's Cyber Centre says two critical flaws in Veeam Service Provider Console 9.2.1 and earlier are now exploited, letting attackers bypass login and take agent credentials. Managed service providers and their clients are most exposed.",
-      "action": "Ask your IT provider whether they run Veeam Service Provider Console, and have them upgrade it to 9.3.0.35057 or later and change connected agent credentials.",
+      "title": "CISA confirms attacks on PingIDM and Azure API Management flaws; patch by Dec. 7",
+      "why": "CISA added two critical Ping Identity PingIDM flaws and the Azure API Management Classic flaw to its exploited list on Friday. The Azure bug lets an attacker with no login take admin actions, including on stored secrets.",
+      "action": "Update PingIDM now, confirm Azure API Management Classic has Microsoft's Nov. 19 fix, and rotate APIM and linked Key Vault secrets, since patching does not revoke exposed ones.",
       "heat": 4,
       "cat": "patch",
-      "source_name": "Windows Forum",
-      "source_url": "https://windowsforum.com/news/veeam-service-provider-console-flaws-exploited-canada-warns-upgrade-to-version-9-3.455303/"
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     },
     {
-      "title": "Microsoft says an Azure API Management flaw was exploited to reach stored secrets",
-      "why": "An exploited flaw in Azure API Management Classic tiers let attackers perform admin actions, including reading secrets. Microsoft fixed the platform on Nov. 19, but secrets taken earlier still work, and CISA added it to its must-patch list.",
-      "action": "Check Azure Service Health notice MZK9-GH0, then rotate and revoke secrets stored in or referenced by Classic API Management instances.",
+      "title": "Acquia breach may have exposed Drupal site credentials, API keys and SAML keys",
+      "why": "Drupal hosting provider Acquia says attackers active from Nov. 19 may have copied customer configuration data, including environment variables, stored credentials and SAML keys. Live websites stayed up, but some services were still limited this week.",
+      "action": "If your site runs on Acquia, revoke and reissue every credential stored there, reset linked third-party service passwords, and replace SAML keys and certificates with new ones.",
       "heat": 4,
-      "cat": "cloud",
-      "source_name": "Rescana",
-      "source_url": "https://www.rescana.com/post/azure-api-management-cve-2026-139934-incorrect-authorization-exploited-rotate-credentials-now"
+      "cat": "breach",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
     },
     {
-      "title": "Acronis Backup plugin for cPanel and Plesk is under attack; CISA sets Dec. 17 deadline",
-      "why": "Acronis says a flaw in its Backup plugin for cPanel/WHM and Plesk on Linux is being used in limited, targeted attacks to expose sensitive data. It is the plugin's second exploited zero-day in three months, and CISA added it to its must-patch list.",
-      "action": "Ask your web host or admin to move the plugin to build 1.9.3.1031 (Plesk: 1.8.12.659), downgrading from 1.9.4, and check backup plans for unknown commands.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "title": "Attackers hijacked N-able N-central servers that MSPs use to manage client computers",
+      "why": "Researchers counted 21 N-central servers taken over through a public exploit since Nov. 12, mostly to plant crypto miners and hunt for credentials. Most were on a hotfix that did not stop the attack. CISA lists the flaw as exploited.",
+      "action": "Ask your IT provider whether they run N-central, and if so confirm it is on 2026.4 HF3 or later and was checked for compromise since Nov. 12.",
       "heat": 4,
-      "cat": "patch"
+      "cat": "patch",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/it-management-servers-hijacked/"
     },
     {
-      "title": "Chrome will stop trusting P-256 certificate authorities from March 15, 2027",
-      "why": "Google says Chrome will show a full-page warning on sites whose certificate chain uses an ECDSA P-256 CA key, amid government warnings about new cryptography findings. Many large sites are affected.",
-      "action": "Ask your web host or certificate provider whether your site's certificate chain uses a P-256 CA, and plan a replacement well before March 2027.",
+      "title": "Five Zimbra email flaws have no fix yet, including one that survives password resets",
+      "why": "Rapid7 disclosed nine Zimbra flaws with public proof-of-concept code. Five are unpatched, including a delegation bypass that keeps mailbox access after a password change. No attacks using them have been reported so far.",
+      "action": "Update Zimbra to the latest 10.1 release and review each mailbox for loginAs grants nobody set up on purpose; remove any you find.",
       "heat": 3,
-      "cat": "browser",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+      "cat": "patch",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
     },
     {
-      "title": "Critical TeamCity flaw was attacked one day after JetBrains disclosed it",
-      "why": "An authentication bypass in all TeamCity On-Premises servers lets an attacker pose as a build agent to steal build secrets or tamper with software builds. watchTowr saw exploitation attempts about a day after the Dec. 2 disclosure.",
-      "action": "Update TeamCity On-Premises to 2026.1.7, 2026.2.3 or 2026.3 (or install the patch plugin), and limit /app/agents to known build-agent IPs.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "title": "American Bar Association website has been down since Nov. 24 after AI-driven attacks",
+      "why": "The ABA blamed a high volume of AI-powered malicious activity and has not said when its site will return or whether data was taken. Membership renewals for its roughly 150,000 members are on hold.",
+      "action": "Write down how your business would take payments, renewals and customer requests if your website went offline for two weeks, and keep that plan where staff can find it.",
       "heat": 3,
-      "cat": "patch"
+      "cat": "ai",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+    },
+    {
+      "title": "Spyware posing as a support app sat in Apple's App Store for six months",
+      "why": "An app called MySupport hid spyware that could turn on the microphone, track location and read WhatsApp chats. It targeted users in Italy and had under 5,000 downloads before Apple removed it.",
+      "action": "Remind staff that store apps can still be malicious: install only apps your business approves and deny microphone, contacts and photo access to apps that do not need it.",
+      "heat": 2,
+      "cat": "malware",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
     }
   ]
 }

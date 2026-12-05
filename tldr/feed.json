@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "date": "2026-12-05",
+      "title": "CISA confirms attacks on PingIDM and Azure API Management flaws; patch by Dec. 7",
+      "why": "CISA added two critical Ping Identity PingIDM flaws and the Azure API Management Classic flaw to its exploited list on Friday. The Azure bug lets an attacker with no login take admin actions, including on stored secrets.",
+      "action": "Update PingIDM now, confirm Azure API Management Classic has Microsoft's Nov. 19 fix, and rotate APIM and linked Key Vault secrets, since patching does not revoke exposed ones.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Acquia breach may have exposed Drupal site credentials, API keys and SAML keys",
+      "why": "Drupal hosting provider Acquia says attackers active from Nov. 19 may have copied customer configuration data, including environment variables, stored credentials and SAML keys. Live websites stayed up, but some services were still limited this week.",
+      "action": "If your site runs on Acquia, revoke and reissue every credential stored there, reset linked third-party service passwords, and replace SAML keys and certificates with new ones.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Attackers hijacked N-able N-central servers that MSPs use to manage client computers",
+      "why": "Researchers counted 21 N-central servers taken over through a public exploit since Nov. 12, mostly to plant crypto miners and hunt for credentials. Most were on a hotfix that did not stop the attack. CISA lists the flaw as exploited.",
+      "action": "Ask your IT provider whether they run N-central, and if so confirm it is on 2026.4 HF3 or later and was checked for compromise since Nov. 12.",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/it-management-servers-hijacked/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Five Zimbra email flaws have no fix yet, including one that survives password resets",
+      "why": "Rapid7 disclosed nine Zimbra flaws with public proof-of-concept code. Five are unpatched, including a delegation bypass that keeps mailbox access after a password change. No attacks using them have been reported so far.",
+      "action": "Update Zimbra to the latest 10.1 release and review each mailbox for loginAs grants nobody set up on purpose; remove any you find.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "heat": 3,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "American Bar Association website has been down since Nov. 24 after AI-driven attacks",
+      "why": "The ABA blamed a high volume of AI-powered malicious activity and has not said when its site will return or whether data was taken. Membership renewals for its roughly 150,000 members are on hold.",
+      "action": "Write down how your business would take payments, renewals and customer requests if your website went offline for two weeks, and keep that plan where staff can find it.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "heat": 3,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Spyware posing as a support app sat in Apple's App Store for six months",
+      "why": "An app called MySupport hid spyware that could turn on the microphone, track location and read WhatsApp chats. It targeted users in Italy and had under 5,000 downloads before Apple removed it.",
+      "action": "Remind staff that store apps can still be malicious: install only apps your business approves and deny microphone, contacts and photo access to apps that do not need it.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "heat": 2,
+      "cat": "malware"
+    },
     {
       "date": "2026-12-04",
       "title": "DoorDash says hackers used AI tools to take customer and Dasher data",
