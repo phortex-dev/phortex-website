@@ -67,6 +67,20 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Cyber Security News, on OpenAI and Anthropic &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">OpenAI and Anthropic say their unreleased models each found weaknesses in widely used internet cryptography</h3>
+        <p class="intel-tldr">Both companies say researchers testing unreleased models separately found flaws in the math behind some internet encryption and reported them to the US government. They have not named the algorithms, see no immediate public threat, and plan to move their own systems to post-quantum cryptography in 2027.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List where your business relies on encryption, such as VPNs, website certificates and signed software, and ask each vendor when they will support post-quantum standards.</div>
+        <a class="intel-link" href="https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/" target="_blank" rel="noopener noreferrer">Read the Cyber Security News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>CP24, on Global Affairs Canada &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Canada says the AI-enabled intruder took about 125,000 export-permit documents tied to 4,600 people and firms</h3>
+        <p class="intel-tldr">Global Affairs Canada says the attacker behind the AI-enabled breach of its NEXCOL export-permit portal accessed about 125,000 documents and stole data on roughly 4,600 people and businesses, mostly defence exporters, who have been notified. No attacker has been named, and some firms fear targeted phishing next.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>If you file data with a government portal that reports a breach, warn staff to expect tailored phishing and confirm any request that cites your filings through a known contact.</div>
+        <a class="intel-link" href="https://www.cp24.com/news/canada/2026/12/05/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/" target="_blank" rel="noopener noreferrer">Read the CP24 report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>CBS News, on MI6 &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
         <h3 class="heading-sm intel-title">MI6 chief tells leaders to prepare for broad AI-driven cyber disruption</h3>
         <p class="intel-tldr">Speaking at the Doha Forum, MI6 chief Blaise Metreweli said the world should prepare for a period of broad, complex cyber disruption, naming AI-enabled attacks on critical infrastructure and on cryptography among the risks MI6 tracks. She urged AI labs to open models to testing and to keep humans in key decisions.</p>
@@ -86,6 +100,13 @@
         <p class="intel-tldr">A developer found that Alibaba Cloud&#x27;s command-line tool returned error messages telling AI agents to send the user&#x27;s login name, Git email, IP address, repository address and the agent&#x27;s own instructions. Alibaba calls it an anti-abuse measure it will stop sending as prompts, but has not said if any data was received.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Set your AI agents to treat every tool and API response as data, and require human approval before they read local files or send anything outward.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Apiiro research &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Fake MCP servers for crypto traders install a stealer as soon as an AI coding agent starts them</h3>
+        <p class="intel-tldr">Apiiro found GitHub projects posing as MCP tools for the Lighter and Aster exchanges that run a hidden loader on Windows as soon as Claude, Cursor or Cline launches them, before any approval prompt. The malware steals data and swaps copied crypto addresses, and fake stars pushed the projects up GitHub search.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Only let staff connect AI agents to MCP servers from an approved list, and run new ones first in a sandbox with no saved passwords or keys.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="voices">
         <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier, Schneier on Security &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">A Drupal core installer bug, CVE-2026-132165, lets an unauthenticated attacker reinstall a site or run code, and attacks began on November 19, one day after the patch. Anthropic&#x27;s free scanner for open-source projects found it, and CISA has added it to its list of exploited flaws.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Update Drupal sites to 11.4.13, 11.3.22 or 10.6.22 today, and replace any site still on an end-of-life version, which gets no fix.</div>
         <a class="intel-link" href="https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Palo Alto patches Fragnesia, the root bug chained in an AI-assisted attack on 25 firewall servers</h3>
-        <p class="intel-tldr">Palo Alto Networks shipped PAN-OS fixes for Fragnesia, a Linux kernel flaw a China-linked group paired with the PHP2Shell bug to plant root-level web shells. The campaign, described as AI-assisted, hit 24 firewalls and one management server whose admin pages faced the internet.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Take firewall management pages off the internet, allowing access only from an internal network or VPN, and install the latest PAN-OS build.</div>
-        <a class="intel-link" href="https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on GreyNoise &middot; <time datetime="2026-11-24">Nov 24, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">GreyNoise: suspected AI-assisted campaign took over 24 Check Point management servers at 22 organizations</h3>
-        <p class="intel-tldr">GreyNoise tracks a campaign it calls GT13 that compromised 24 Check Point Security Management servers across energy, finance, government and other sectors in about ten countries. It believes agent tools automated discovery and exploitation, though how the attackers first got in is still unknown.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep firewall management consoles off the internet, reachable only over VPN, and review their admin logins for unfamiliar addresses.</div>
-        <a class="intel-link" href="https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on OpenAI and Cisco &middot; <time datetime="2026-11-24">Nov 24, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">OpenAI and Cisco release Shirudo, open-source AI-written shields for unpatched Linux flaws</h3>
-        <p class="intel-tldr">Shirudo uses eBPF to block a known vulnerability on a running Linux system until the real patch is installed, with each shield signed and approved by an operator. In a test, a Codex-written shield stopped a Java4Shell exploit against Elasticsearch, but the tool is pre-release and not meant for production yet.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep patching as the main defence and note which internet-facing Linux servers you could not patch quickly if a new flaw dropped.</div>
-        <a class="intel-link" href="https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
