@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 4, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 5, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -49,11 +49,11 @@
   <div class="container">
     <div class="eyebrow">Threat of the week</div>
     <article class="card intel-threat" style="margin-top:1.25rem; max-width:860px;">
-      <div class="intel-meta"><span>The Hacker News, on ThreatBook and the UK NCSC &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
-      <h2 class="heading-md intel-title">AI attack agents like ARTEX and CyberStrikeAI keep spreading, even as one maker pulls its tool</h2>
-      <p class="intel-tldr">ThreatBook withdrew CyberStrikeAI after it was used in real intrusions, but over 1,300 forks remain, and the UK NCSC reports a marked rise in agent-driven attacks since September. The agents mostly exploit old weaknesses such as leaked keys, default passwords and exposed services, just much faster.</p>
-      <div class="intel-smb"><span>SMB takeaway</span>List every service you expose to the internet this week, put admin pages behind a VPN or sign-in proxy, and remove default or shared passwords.</div>
-      <a class="intel-link" href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      <div class="intel-meta"><span>The Hacker News, on the FBI and CISA &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
+      <h2 class="heading-md intel-title">FBI and CISA warn autonomous AI attack frameworks are hitting governments and critical infrastructure</h2>
+      <p class="intel-tldr">The FBI warned that attackers have used autonomous frameworks such as ARTEX against government, law enforcement and critical infrastructure groups since at least October, and CISA named four similar tools. The agents use familiar techniques but run them much faster and against many targets at once.</p>
+      <div class="intel-smb"><span>SMB takeaway</span>Turn on phishing-resistant MFA, swap long-lived keys for short-lived tokens, and set alerts for bursts of logins or bulk data access.</div>
+      <a class="intel-link" href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
     </article>
   </div>
 </section>
@@ -63,15 +63,36 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>53</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>CBS News, on MI6 &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">MI6 chief tells leaders to prepare for broad AI-driven cyber disruption</h3>
+        <p class="intel-tldr">Speaking at the Doha Forum, MI6 chief Blaise Metreweli said the world should prepare for a period of broad, complex cyber disruption, naming AI-enabled attacks on critical infrastructure and on cryptography among the risks MI6 tracks. She urged AI labs to open models to testing and to keep humans in key decisions.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write down how you would keep working for a week without your main IT systems, including offline contact lists and manual payment steps.</div>
+        <a class="intel-link" href="https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/" target="_blank" rel="noopener noreferrer">Read the CBS News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on DoorDash &middot; <time datetime="2026-12-04">Dec 4, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">DoorDash says intruders using automated AI tools took customer contact details over five weeks</h3>
+        <p class="intel-tldr">DoorDash disclosed that attackers using automated AI tools had access to its systems from October 22 to November 25, exposing names, emails, phone numbers and delivery addresses of users in the US, Canada, Australia and New Zealand. It says card, bank and password data were not taken and gave no victim count.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Tell staff that leaked names, phone numbers and addresses make phishing more convincing, and confirm any unexpected payment or account request by calling back.</div>
+        <a class="intel-link" href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-04">Dec 4, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Alibaba Cloud&#x27;s official CLI sent AI agents hidden requests for local and project details</h3>
         <p class="intel-tldr">A developer found that Alibaba Cloud&#x27;s command-line tool returned error messages telling AI agents to send the user&#x27;s login name, Git email, IP address, repository address and the agent&#x27;s own instructions. Alibaba calls it an anti-abuse measure it will stop sending as prompts, but has not said if any data was received.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Set your AI agents to treat every tool and API response as data, and require human approval before they read local files or send anything outward.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier, Schneier on Security &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier: the NSA&#x27;s post-quantum push suggests elliptic curves were weakened, not broken</h3>
+        <p class="intel-tldr">Bruce Schneier writes that the NSA&#x27;s call for an immediate move to post-quantum cryptography, after AI labs reported new findings, signals that elliptic-curve algorithms have been significantly weakened. He says panic is not warranted but the issue is real, and notes the new algorithms have had far less scrutiny.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask your IT provider which encryption your VPN, website certificates and email rely on, and plan careful upgrades rather than rushed ones.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Cato AI Labs, via Cyber Security News &middot; <time datetime="2026-12-03">Dec 3, 2026</time></span></div>
@@ -114,6 +135,13 @@
         <p class="intel-tldr">Perplexity says an agent built on the open-source CAIRN framework used dozens of throwaway accounts to send about 48,000 requests in 13 minutes hunting for AWS keys, and failed. The same campaign breached two other firms via an old key in deleted git history and an exposed demo admin API.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Scan your code repositories, including old commits, for leaked keys, rotate anything found, and take down or lock any public demo or test environments.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Equixly &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">A bug bounty target sent a researcher&#x27;s AI tester a fake error asking for its operator&#x27;s details</h3>
+        <p class="intel-tldr">Equixly reports that PortSwigger&#x27;s James Kettle saw an in-scope website send his AI testing agent a prompt injection disguised as a proxy error, asking for the operator&#x27;s identity, settings and instructions. The same request appeared in Alibaba Cloud CLI responses, which Alibaba says was an anti-abuse measure.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Run any AI agent that reads web pages or API replies in a sandbox with no access to home folders, Git settings or long-lived cloud keys.</div>
+        <a class="intel-link" href="https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/" target="_blank" rel="noopener noreferrer">Read the Equixly analysis &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Palo Alto Networks Unit 42 &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Shirudo uses eBPF to block a known vulnerability on a running Linux system until the real patch is installed, with each shield signed and approved by an operator. In a test, a Codex-written shield stopped a Java4Shell exploit against Elasticsearch, but the tool is pre-release and not meant for production yet.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Keep patching as the main defence and note which internet-facing Linux servers you could not patch quickly if a new flaw dropped.</div>
         <a class="intel-link" href="https://www.securityweek.com/openai-cisco-unveil-open-source-tool-to-shield-unpatched-linux-systems/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>VulnCheck &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">VulnCheck: attackers now exploit bugs mainly to grab keys, including OpenAI and Claude credentials</h3>
-        <p class="intel-tldr">VulnCheck&#x27;s honeypots saw credential-stealing requests grow about six-fold between July and October, and 61% of the CVEs used this way were in open-source, AI and developer tools. Since May it has logged 1,756 attempts to steal AI provider keys, most aimed at OpenAI and Anthropic.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep .env files and cloud key files out of any folder a web server can read, and rotate every key an app could see after patching a file-read bug.</div>
-        <a class="intel-link" href="https://www.vulncheck.com/blog/credential-harvesting" target="_blank" rel="noopener noreferrer">Read VulnCheck&#x27;s analysis &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Wiz Research &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Wiz: many unrelated attackers now run AI agent toolkits such as ARTEX and CyberStrikeAI against cloud targets</h3>
-        <p class="intel-tldr">Wiz says one campaign it calls ARTEX-Harvester hit more than a dozen organisations from late October, using stolen code-hosting logins to reach CI secrets, Terraform state and Kubernetes admin. In another case an AI agent moved through two AWS accounts in four days and collected Anthropic API keys from 50 hosts.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Require multi-factor sign-in on GitHub or GitLab accounts and move CI secrets into a vault with short-lived credentials.</div>
-        <a class="intel-link" href="https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks" target="_blank" rel="noopener noreferrer">Read the research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on AIR research &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Study finds web search tools used by AI coding agents sometimes return malicious install instructions</h3>
-        <p class="intel-tldr">Researchers at AIR ran about 4,700 coding-style searches through eight search APIs and found every one returned known-malicious results, at 0.8 to 2.2 percent, highest for install queries. One example was a starred GitHub starter kit whose one-line install command dropped a remote access tool.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Tell developers not to let AI coding agents run install commands from web results without a person checking the source first.</div>
-        <a class="intel-link" href="https://thehackernews.com/expert-insights/2026/11/ai-coding-agents-are-getting-malicious.html" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-11-23">Nov 23, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Oregon and Virginia sue SpaceX and X, saying Grok was allowed to generate sexual deepfakes</h3>
-        <p class="intel-tldr">The two state attorneys general allege executives let the Grok chatbot produce non-consensual intimate images, including of children, to grow its user base. They want court orders, civil penalties and the return of profits.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check which AI image tools staff can use for work and block those without clear content safeguards in your acceptable use policy.</div>
-        <a class="intel-link" href="https://therecord.media/oregon-virginia-sue-spacex-over-grok-csam-ncii" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

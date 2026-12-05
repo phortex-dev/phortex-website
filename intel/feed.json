@@ -1,15 +1,55 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "threat_of_the_week": {
-    "source": "The Hacker News, on ThreatBook and the UK NCSC",
-    "date": "2026-11-30",
-    "title": "AI attack agents like ARTEX and CyberStrikeAI keep spreading, even as one maker pulls its tool",
-    "tldr": "ThreatBook withdrew CyberStrikeAI after it was used in real intrusions, but over 1,300 forks remain, and the UK NCSC reports a marked rise in agent-driven attacks since September. The agents mostly exploit old weaknesses such as leaked keys, default passwords and exposed services, just much faster.",
-    "smb": "List every service you expose to the internet this week, put admin pages behind a VPN or sign-in proxy, and remove default or shared passwords.",
-    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+    "source": "The Hacker News, on the FBI and CISA",
+    "date": "2026-12-05",
+    "title": "FBI and CISA warn autonomous AI attack frameworks are hitting governments and critical infrastructure",
+    "tldr": "The FBI warned that attackers have used autonomous frameworks such as ARTEX against government, law enforcement and critical infrastructure groups since at least October, and CISA named four similar tools. The agents use familiar techniques but run them much faster and against many targets at once.",
+    "smb": "Turn on phishing-resistant MFA, swap long-lived keys for short-lived tokens, and set alerts for bursts of logins or bulk data access.",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "SecurityWeek, on DoorDash",
+      "date": "2026-12-04",
+      "title": "DoorDash says intruders using automated AI tools took customer contact details over five weeks",
+      "tldr": "DoorDash disclosed that attackers using automated AI tools had access to its systems from October 22 to November 25, exposing names, emails, phone numbers and delivery addresses of users in the US, Canada, Australia and New Zealand. It says card, bank and password data were not taken and gave no victim count.",
+      "smb": "Tell staff that leaked names, phone numbers and addresses make phishing more convincing, and confirm any unexpected payment or account request by calling back.",
+      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "CBS News, on MI6",
+      "date": "2026-12-05",
+      "title": "MI6 chief tells leaders to prepare for broad AI-driven cyber disruption",
+      "tldr": "Speaking at the Doha Forum, MI6 chief Blaise Metreweli said the world should prepare for a period of broad, complex cyber disruption, naming AI-enabled attacks on critical infrastructure and on cryptography among the risks MI6 tracks. She urged AI labs to open models to testing and to keep humans in key decisions.",
+      "smb": "Write down how you would keep working for a week without your main IT systems, including offline contact lists and manual payment steps.",
+      "url": "https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/",
+      "link_label": "Read the CBS News report"
+    },
+    {
+      "cat": "voices",
+      "source": "Bruce Schneier, Schneier on Security",
+      "date": "2026-12-03",
+      "title": "Schneier: the NSA's post-quantum push suggests elliptic curves were weakened, not broken",
+      "tldr": "Bruce Schneier writes that the NSA's call for an immediate move to post-quantum cryptography, after AI labs reported new findings, signals that elliptic-curve algorithms have been significantly weakened. He says panic is not warranted but the issue is real, and notes the new algorithms have had far less scrutiny.",
+      "smb": "Ask your IT provider which encryption your VPN, website certificates and email rely on, and plan careful upgrades rather than rushed ones.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "link_label": "Read Schneier's post"
+    },
+    {
+      "cat": "news",
+      "source": "Equixly",
+      "date": "2026-12-02",
+      "title": "A bug bounty target sent a researcher's AI tester a fake error asking for its operator's details",
+      "tldr": "Equixly reports that PortSwigger's James Kettle saw an in-scope website send his AI testing agent a prompt injection disguised as a proxy error, asking for the operator's identity, settings and instructions. The same request appeared in Alibaba Cloud CLI responses, which Alibaba says was an anti-abuse measure.",
+      "smb": "Run any AI agent that reads web pages or API replies in a sandbox with no access to home folders, Git settings or long-lived cloud keys.",
+      "url": "https://equixly.com/blog/2026/12/02/when-the-target-talks-back-prompt-injection-aimed-at-ai-agents/",
+      "link_label": "Read the Equixly analysis"
+    },
     {
       "cat": "news",
       "source": "The Hacker News",
