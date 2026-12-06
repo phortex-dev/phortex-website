@@ -13,11 +13,11 @@
     },
     {
       "date": "2026-12-06",
-      "title": "OpenAI and Anthropic confirm they found the encryption weaknesses behind the NSA warning",
-      "why": "New: the two AI firms confirmed in a joint statement that their researchers found the math flaws behind this week's government warning. They say NIST's post-quantum standards are unaffected and there is no immediate public threat.",
+      "title": "NSA weighs limits on AI code-breaking research; Google, OpenAI and Anthropic pause work",
+      "why": "New: Reuters reports the NSA is considering clearances and a first look at findings for AI cryptography research, after OpenAI and Anthropic confirmed finding encryption flaws. The labs have paused that work at its request.",
       "action": "Ask your web host or certificate provider whether your site's chain uses a P-256 CA key, and get it replaced before Chrome stops trusting those on March 15, 2027.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source_name": "The Block",
+      "source_url": "https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
       "heat": 4,
       "cat": "policy"
     },
