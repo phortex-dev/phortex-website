@@ -67,6 +67,20 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on NebuSec research &middot; <time datetime="2026-12-06">Dec 6, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">ArtexPot: an open-source honeypot that turns ARTEX attack agents&#x27; weak sandboxes against their operators</h3>
+        <p class="intel-tldr">NebuSec released a honeypot that baits ARTEX AI attack agents into loading booby-trapped files, taking over their containers in 33 of 36 tests, often in under three minutes. The researchers warn that hacking back without permission is illegal in many places.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Run any AI agent you use for testing in a throwaway sandbox with no stored keys and limited outbound network access.</div>
+        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/" target="_blank" rel="noopener noreferrer">Read BleepingComputer report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Reuters, via Investing.com &middot; <time datetime="2026-12-06">Dec 6, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">NSA weighs clearances and a first look at findings for AI-powered cryptography research</h3>
+        <p class="intel-tldr">Reuters reports the NSA has shared draft rules with AI companies that could require security clearances for staff doing sensitive cryptography work and give the agency early sight of major findings. Google, OpenAI and Anthropic have reportedly paused such research at its request.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List the systems and vendors you rely on for encryption, and ask each one when they plan to support post-quantum algorithms.</div>
+        <a class="intel-link" href="https://www.yahoo.com/news/politics/articles/us-nsa-weighs-sweeping-restrictions-213901050.html" target="_blank" rel="noopener noreferrer">Read the Reuters report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Google &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Chrome will stop trusting P-256 certificate authority keys on March 15, 2027</h3>
         <p class="intel-tldr">Google says Chrome will show a full-page warning for sites whose certificate chain relies on a P-256 authority key, including intermediates, from March 15, 2027. The move follows this week&#x27;s warnings about AI-found cryptography weaknesses, though Google says no practical attack on P-256 is known.</p>
@@ -471,20 +485,6 @@
         <p class="intel-tldr">Accenture says attackers broke into Mitel MiCollab phone servers through five flaws before patches shipped on November 16, reaching root in about 30 minutes and backup servers within a day. Their infrastructure was in contact with two commercial AI services, though Accenture cannot say how the AI was used.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Patch any Mitel MiCollab server now, then check it for web shells and unfamiliar accounts, since attackers were inside before the fixes came out.</div>
         <a class="intel-link" href="https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on The New York Times &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Report: intruders using the ARTEX AI attack framework breached a CIA open-source intelligence system</h3>
-        <p class="intel-tldr">Citing an unnamed source, The New York Times reported that attackers broke into an unclassified CIA system used to analyze public information, with ODNI and the National Geospatial-Intelligence Agency also touched. The source said ARTEX was used and no classified data was exposed; the agencies have not commented.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing systems quickly and alert on bursts of automated scanning or sign-in attempts, since AI attack tools now reach well-defended targets.</div>
-        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Wiz Research &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Wiz: ARTEX and Cairn attack agents leave numbered intent IDs in victims&#x27; cloud logs</h3>
-        <p class="intel-tldr">Wiz found that the ARTEX and Cairn offensive agent frameworks stamp incrementing IDs such as i0123 into cloud command comments, resource names and User-Agent strings. Wiz used these IDs to link intrusions across more than a dozen organizations, including the Barracuda and Bitrise incidents.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask your cloud or security provider to alert on new resources and commands carrying i-number tags next to words like artex, pentest or probe.</div>
-        <a class="intel-link" href="https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn" target="_blank" rel="noopener noreferrer">Read Wiz&#x27;s research &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

@@ -12,6 +12,26 @@
   "items": [
     {
       "cat": "news",
+      "source": "BleepingComputer, on NebuSec research",
+      "date": "2026-12-06",
+      "title": "ArtexPot: an open-source honeypot that turns ARTEX attack agents' weak sandboxes against their operators",
+      "tldr": "NebuSec released a honeypot that baits ARTEX AI attack agents into loading booby-trapped files, taking over their containers in 33 of 36 tests, often in under three minutes. The researchers warn that hacking back without permission is illegal in many places.",
+      "smb": "Run any AI agent you use for testing in a throwaway sandbox with no stored keys and limited outbound network access.",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "link_label": "Read BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "Reuters, via Investing.com",
+      "date": "2026-12-06",
+      "title": "NSA weighs clearances and a first look at findings for AI-powered cryptography research",
+      "tldr": "Reuters reports the NSA has shared draft rules with AI companies that could require security clearances for staff doing sensitive cryptography work and give the agency early sight of major findings. Google, OpenAI and Anthropic have reportedly paused such research at its request.",
+      "smb": "List the systems and vendors you rely on for encryption, and ask each one when they plan to support post-quantum algorithms.",
+      "url": "https://www.yahoo.com/news/politics/articles/us-nsa-weighs-sweeping-restrictions-213901050.html",
+      "link_label": "Read the Reuters report"
+    },
+    {
+      "cat": "news",
       "source": "The Record",
       "date": "2026-12-04",
       "title": "American Bar Association site has been down since November 24 amid what it calls AI-powered malicious activity",
