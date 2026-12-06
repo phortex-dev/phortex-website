@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
     {
-      "title": "US officials link CIA, FBI and USDA system breaches to China-linked hackers using ARTEX",
-      "why": "The New York Times reports that officials believe China-linked hackers used the open-source ARTEX AI attack tool to breach a CIA analysis system, an FBI crime database and the Agriculture Department. How serious the breaches were is still unclear.",
-      "action": "Assume automated attacks will find any exposed weakness within hours: patch internet-facing systems quickly, require MFA everywhere, and alert on bursts of failed logins.",
-      "source_name": "Fox News via Yahoo",
-      "source_url": "https://www.yahoo.com/news/us/articles/china-linked-hackers-likely-behind-002340607.html",
+      "title": "FBI warns attackers are using autonomous AI hacking tools against US organizations",
+      "why": "An updated FBI advisory says largely automated intrusions using tools like ARTEX have run since October against government, critical infrastructure and now law enforcement. CISA names five such frameworks.",
+      "action": "Inventory internet-facing systems, lock admin panels behind VPN or zero trust, require phishing-resistant MFA, and alert on bulk data access or sudden bursts of activity.",
       "heat": 4,
-      "cat": "ai"
-    },
-    {
-      "title": "CISA confirms attacks on PingIDM and Azure API Management flaws; patch by Dec. 7",
-      "why": "CISA added two critical Ping Identity PingIDM flaws and the Azure API Management Classic flaw to its exploited list on Friday. The Azure bug lets an attacker with no login take admin actions, including on stored secrets.",
-      "action": "Update PingIDM now, confirm Azure API Management Classic has Microsoft's Nov. 19 fix, and rotate APIM and linked Key Vault secrets, since patching does not revoke exposed ones.",
+      "cat": "ai",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "heat": 4,
-      "cat": "patch"
+      "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
     },
     {
-      "title": "Attackers hijacked N-able N-central servers that MSPs use to manage client computers",
-      "why": "Researchers counted 21 N-central servers taken over through a public exploit since Nov. 12, mostly to plant crypto miners and hunt for credentials. Most were on a hotfix that did not stop the attack. CISA lists the flaw as exploited.",
-      "action": "Ask your IT provider whether they run N-central, and if so confirm it is on 2026.4 HF3 or later and was checked for compromise since Nov. 12.",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/it-management-servers-hijacked/",
+      "title": "OpenAI and Anthropic confirm they found the encryption weaknesses behind the NSA warning",
+      "why": "New: the two AI firms confirmed in a joint statement that their researchers found the math flaws behind this week's government warning. They say NIST's post-quantum standards are unaffected and there is no immediate public threat.",
+      "action": "Ask your web host or certificate provider whether your site's chain uses a P-256 CA key, and get it replaced before Chrome stops trusting those on March 15, 2027.",
       "heat": 4,
-      "cat": "patch"
+      "cat": "policy",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     },
     {
-      "title": "Acquia breach may have exposed Drupal site credentials, API keys and SAML keys",
-      "why": "Drupal hosting provider Acquia says attackers active from Nov. 19 may have copied customer configuration data, including environment variables, stored credentials and SAML keys. Live websites stayed up, but some services were still limited this week.",
-      "action": "If your site runs on Acquia, revoke and reissue every credential stored there, reset linked third-party service passwords, and replace SAML keys and certificates with new ones.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "title": "Attackers are exploiting eight OpenEMR flaws to plant web shells on clinic systems",
+      "why": "VulnCheck recorded more than 1,000 attacks since Nov. 9 on the open-source medical records software, stealing database credentials and installing backdoors within minutes. Small practices that self-host OpenEMR are exposed.",
+      "action": "Update OpenEMR to 8.5.0, take it off the open internet if you can't patch today, and check public servers for web shells and unknown SSH keys.",
       "heat": 4,
-      "cat": "breach"
+      "cat": "patch",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
     },
     {
-      "title": "G.SKILL website hacked to swap RGB software downloads for malware",
-      "why": "Download links on the memory maker's site were redirected to a look-alike domain serving an unsigned installer for its Trident Z lighting software. It installs a backdoor that lets attackers run commands and add more malware.",
-      "action": "Check whether anyone downloaded G.SKILL software after Nov. 23; treat those PCs as compromised, disconnect and reimage them, and reset passwords from a clean device.",
+      "title": "Recent Windows 11 updates can stop PCs with an old disc-burning driver from booting",
+      "why": "Microsoft confirmed that updates since Oct. 28 can cause boot loops on Windows 11 24H2 PCs with security virtualization on and an old PxHlpa64.sys driver from legacy Roxio, Corel, Sonic or Photoshop Elements software.",
+      "action": "Check the PxHlpa64.sys version in the Windows drivers folder on office PCs, and update or uninstall the old disc software if it is 3.1.16 or earlier before the next reboot.",
+      "heat": 3,
+      "cat": "patch",
       "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "heat": 3,
-      "cat": "malware"
+      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
     },
     {
-      "title": "Five Zimbra email flaws have no fix yet, including one that survives password resets",
-      "why": "Rapid7 disclosed nine Zimbra flaws with public proof-of-concept code. Five are unpatched, including a delegation bypass that keeps mailbox access after a password change. No attacks using them have been reported so far.",
-      "action": "Update Zimbra to the latest 10.1 release and review each mailbox for loginAs grants nobody set up on purpose; remove any you find.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "title": "Critical vBulletin flaw lets anyone run commands on a forum server; exploit is public",
+      "why": "A single unauthenticated request can run code on self-hosted vBulletin forums and reach their database. A public proof of concept is out, though no attacks have been confirmed yet.",
+      "action": "Install the Patch Level 1 release for your vBulletin branch (6.2.2, 6.2.3 or 6.2.4) now; there is no official workaround.",
       "heat": 3,
-      "cat": "patch"
+      "cat": "patch",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    },
+    {
+      "title": "American Bar Association website has been down for 10 days after AI-driven attack traffic",
+      "why": "The ABA blames a high volume of AI-powered malicious activity and has no date to return; member renewals are on hold. It has not said whether data was taken.",
+      "action": "Put bot and rate-limit protection in front of your website and keep an offline way to take payments or renewals if the site has to come down.",
+      "heat": 3,
+      "cat": "ai",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
     }
   ]
 }

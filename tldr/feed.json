@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-06",
+      "title": "FBI warns attackers are using autonomous AI hacking tools against US organizations",
+      "why": "An updated FBI advisory says largely automated intrusions using tools like ARTEX have run since October against government, critical infrastructure and now law enforcement. CISA names five such frameworks.",
+      "action": "Inventory internet-facing systems, lock admin panels behind VPN or zero trust, require phishing-resistant MFA, and alert on bulk data access or sudden bursts of activity.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "heat": 4,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "OpenAI and Anthropic confirm they found the encryption weaknesses behind the NSA warning",
+      "why": "New: the two AI firms confirmed in a joint statement that their researchers found the math flaws behind this week's government warning. They say NIST's post-quantum standards are unaffected and there is no immediate public threat.",
+      "action": "Ask your web host or certificate provider whether your site's chain uses a P-256 CA key, and get it replaced before Chrome stops trusting those on March 15, 2027.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "heat": 4,
+      "cat": "policy"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Attackers are exploiting eight OpenEMR flaws to plant web shells on clinic systems",
+      "why": "VulnCheck recorded more than 1,000 attacks since Nov. 9 on the open-source medical records software, stealing database credentials and installing backdoors within minutes. Small practices that self-host OpenEMR are exposed.",
+      "action": "Update OpenEMR to 8.5.0, take it off the open internet if you can't patch today, and check public servers for web shells and unknown SSH keys.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Recent Windows 11 updates can stop PCs with an old disc-burning driver from booting",
+      "why": "Microsoft confirmed that updates since Oct. 28 can cause boot loops on Windows 11 24H2 PCs with security virtualization on and an old PxHlpa64.sys driver from legacy Roxio, Corel, Sonic or Photoshop Elements software.",
+      "action": "Check the PxHlpa64.sys version in the Windows drivers folder on office PCs, and update or uninstall the old disc software if it is 3.1.16 or earlier before the next reboot.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "heat": 3,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Critical vBulletin flaw lets anyone run commands on a forum server; exploit is public",
+      "why": "A single unauthenticated request can run code on self-hosted vBulletin forums and reach their database. A public proof of concept is out, though no attacks have been confirmed yet.",
+      "action": "Install the Patch Level 1 release for your vBulletin branch (6.2.2, 6.2.3 or 6.2.4) now; there is no official workaround.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "heat": 3,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "American Bar Association website has been down for 10 days after AI-driven attack traffic",
+      "why": "The ABA blames a high volume of AI-powered malicious activity and has no date to return; member renewals are on hold. It has not said whether data was taken.",
+      "action": "Put bot and rate-limit protection in front of your website and keep an offline way to take payments or renewals if the site has to come down.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "heat": 3,
+      "cat": "ai"
+    },
     {
       "date": "2026-12-05",
       "title": "US officials link CIA, FBI and USDA system breaches to China-linked hackers using ARTEX",

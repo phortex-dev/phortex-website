@@ -145,37 +145,37 @@
 <!-- TLDR:START -->
 <section class="compact" id="tldr" aria-labelledby="tldr-heading">
   <div class="container">
-    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-05">December 5, 2026</time></div>
+    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-06">December 6, 2026</time></div>
     <h2 class="heading-md" id="tldr-heading">Today&rsquo;s top security stories, <span class="text-accent-cyan">ranked</span></h2>
     <div class="tl-grid">
 <article class="tl-card tl-feature" data-cat="ai">
   <div class="tl-art tl-art-md" style="--c:#C084FC" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="13" width="22" height="22" rx="4"/><path d="M19 8v5M29 8v5M19 35v5M29 35v5M8 19h5M8 29h5M35 19h5M35 29h5"/><path d="M20 28l4-9 4 9M21.5 25h5"/></svg></div>
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#C084FC">AI</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">US officials link CIA, FBI and USDA system breaches to China-linked hackers using ARTEX</h3>
-    <p class="tl-why">The New York Times reports that officials believe China-linked hackers used the open-source ARTEX AI attack tool to breach a CIA analysis system, an FBI crime database and the Agriculture Department. How serious the breaches were is still unclear.</p>
-    <p class="tl-do"><strong>Do this:</strong> Assume automated attacks will find any exposed weakness within hours: patch internet-facing systems quickly, require MFA everywhere, and alert on bursts of failed logins.</p>
-    <a class="tl-src" href="https://www.yahoo.com/news/us/articles/china-linked-hackers-likely-behind-002340607.html" target="_blank" rel="noopener noreferrer">Fox News via Yahoo &rarr;</a>
+    <h3 class="tl-title">FBI warns attackers are using autonomous AI hacking tools against US organizations</h3>
+    <p class="tl-why">An updated FBI advisory says largely automated intrusions using tools like ARTEX have run since October against government, critical infrastructure and now law enforcement. CISA names five such frameworks.</p>
+    <p class="tl-do"><strong>Do this:</strong> Inventory internet-facing systems, lock admin panels behind VPN or zero trust, require phishing-resistant MFA, and alert on bulk data access or sudden bursts of activity.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
 </article>
-<article class="tl-card tl-feature" data-cat="patch">
-  <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
+<article class="tl-card tl-feature" data-cat="policy">
+  <div class="tl-art tl-art-md" style="--c:#9AA8C7" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8v32M14 40h20M10 14h28"/><path d="M10 14l-5 12a5 5 0 0 0 10 0zM38 14l-5 12a5 5 0 0 0 10 0z"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">CISA confirms attacks on PingIDM and Azure API Management flaws; patch by Dec. 7</h3>
-    <p class="tl-why">CISA added two critical Ping Identity PingIDM flaws and the Azure API Management Classic flaw to its exploited list on Friday. The Azure bug lets an attacker with no login take admin actions, including on stored secrets.</p>
-    <p class="tl-do"><strong>Do this:</strong> Update PingIDM now, confirm Azure API Management Classic has Microsoft&#x27;s Nov. 19 fix, and rotate APIM and linked Key Vault secrets, since patching does not revoke exposed ones.</p>
-    <a class="tl-src" href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#9AA8C7">Policy &amp; law</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">OpenAI and Anthropic confirm they found the encryption weaknesses behind the NSA warning</h3>
+    <p class="tl-why">New: the two AI firms confirmed in a joint statement that their researchers found the math flaws behind this week&#x27;s government warning. They say NIST&#x27;s post-quantum standards are unaffected and there is no immediate public threat.</p>
+    <p class="tl-do"><strong>Do this:</strong> Ask your web host or certificate provider whether your site&#x27;s chain uses a P-256 CA key, and get it replaced before Chrome stops trusting those on March 15, 2027.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
 </article>
 <article class="tl-card tl-feature" data-cat="patch">
   <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Attackers hijacked N-able N-central servers that MSPs use to manage client computers</h3>
-    <p class="tl-why">Researchers counted 21 N-central servers taken over through a public exploit since Nov. 12, mostly to plant crypto miners and hunt for credentials. Most were on a hotfix that did not stop the attack. CISA lists the flaw as exploited.</p>
-    <p class="tl-do"><strong>Do this:</strong> Ask your IT provider whether they run N-central, and if so confirm it is on 2026.4 HF3 or later and was checked for compromise since Nov. 12.</p>
-    <a class="tl-src" href="https://gbhackers.com/it-management-servers-hijacked/" target="_blank" rel="noopener noreferrer">GBHackers &rarr;</a>
+    <h3 class="tl-title">Attackers are exploiting eight OpenEMR flaws to plant web shells on clinic systems</h3>
+    <p class="tl-why">VulnCheck recorded more than 1,000 attacks since Nov. 9 on the open-source medical records software, stealing database credentials and installing backdoors within minutes. Small practices that self-host OpenEMR are exposed.</p>
+    <p class="tl-do"><strong>Do this:</strong> Update OpenEMR to 8.5.0, take it off the open internet if you can&#x27;t patch today, and check public servers for web shells and unknown SSH keys.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
 </article>
     </div>
