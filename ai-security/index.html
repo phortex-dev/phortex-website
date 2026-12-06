@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 5, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 6, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,16 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>53</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Google &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Chrome will stop trusting P-256 certificate authority keys on March 15, 2027</h3>
+        <p class="intel-tldr">Google says Chrome will show a full-page warning for sites whose certificate chain relies on a P-256 authority key, including intermediates, from March 15, 2027. The move follows this week&#x27;s warnings about AI-found cryptography weaknesses, though Google says no practical attack on P-256 is known.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check every certificate in your sites&#x27; chains for a P-256 authority key and ask your provider for a replacement chain before March.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Cyber Security News, on OpenAI and Anthropic &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
         <h3 class="heading-sm intel-title">OpenAI and Anthropic say their unreleased models each found weaknesses in widely used internet cryptography</h3>
@@ -86,6 +93,27 @@
         <p class="intel-tldr">Speaking at the Doha Forum, MI6 chief Blaise Metreweli said the world should prepare for a period of broad, complex cyber disruption, naming AI-enabled attacks on critical infrastructure and on cryptography among the risks MI6 tracks. She urged AI labs to open models to testing and to keep humans in key decisions.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Write down how you would keep working for a week without your main IT systems, including offline contact lists and manual payment steps.</div>
         <a class="intel-link" href="https://www.cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks/" target="_blank" rel="noopener noreferrer">Read the CBS News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-12-04">Dec 4, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">American Bar Association site has been down since November 24 amid what it calls AI-powered malicious activity</h3>
+        <p class="intel-tldr">The ABA took its website offline on November 24 and says it is dealing with a high volume of AI-powered malicious activity, with no date for its return. Members cannot renew online meanwhile, and the group has not said whether any data was taken or a ransom demanded.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write down how customers will pay, renew or reach you if your website is offline for two weeks, and test that fallback once.</div>
+        <a class="intel-link" href="https://therecord.media/american-bar-extended-website-outage-ai-attacks" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Record, on the US Justice Department &middot; <time datetime="2026-12-04">Dec 4, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">DOJ memo: companies will be judged on how they control and monitor their AI, not on telling it to obey the law</h3>
+        <p class="intel-tldr">A nine-page Justice Department memo says it will not act as a general AI regulator, but prosecutors will look at whether firms keep real controls on what their AI is allowed to do. Fast detection, fixes and self-reporting count in a company&#x27;s favour, while simple instructions to follow the law do not.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List each AI tool you use, what it is allowed to access or do, and who reviews its activity, and keep that list current.</div>
+        <a class="intel-link" href="https://therecord.media/artificial-intelligence-doj-regulation" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Intezer research &middot; <time datetime="2026-12-04">Dec 4, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">ARTEX AI attack consoles multiplied after the project was pulled from GitHub, with 7,596 new ones found</h3>
+        <p class="intel-tldr">Intezer counted 8,427 exposed consoles for the ARTEX AI attack tool since June, and 7,596 of them appeared after the developer removed it from GitHub in October. Copies and renamed forks keep it in wide use, and because it runs on the attacker&#x27;s server, victims find no tool on their own machines.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask your IT provider to alert on sign-in attempts at machine-like intervals and on apps that grant themselves new credentials.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on DoorDash &middot; <time datetime="2026-12-04">Dec 4, 2026</time></span></div>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Wiz found that the ARTEX and Cairn offensive agent frameworks stamp incrementing IDs such as i0123 into cloud command comments, resource names and User-Agent strings. Wiz used these IDs to link intrusions across more than a dozen organizations, including the Barracuda and Bitrise incidents.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Ask your cloud or security provider to alert on new resources and commands carrying i-number tags next to words like artex, pentest or probe.</div>
         <a class="intel-link" href="https://www.wiz.io/blog/agentic-offensive-frameworks-intent-ids-artex-cairn" target="_blank" rel="noopener noreferrer">Read Wiz&#x27;s research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Microsoft Threat Intelligence &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Microsoft: Chinese and North Korean state groups, including Salt Typhoon, now run ARTEX AI agents</h3>
-        <p class="intel-tldr">Microsoft says six groups, among them Salt Typhoon, Crystal Typhoon and North Korea&#x27;s Onyx Sleet, use the ARTEX agent framework for scanning, password attacks and web app exploits. In one case a password spray hit more than 151,000 failed sign-ins, and some intrusions reached admin access in under three hours.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Require phishing-resistant multi-factor sign-in for admins, block legacy sign-in methods, and rotate any app secret or key that has ever sat in code.</div>
-        <a class="intel-link" href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/" target="_blank" rel="noopener noreferrer">Read Microsoft&#x27;s analysis &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on Swiss NCSC and CSIRT Italia &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Switzerland and Italy confirm AI agents have broken into critical infrastructure operators</h3>
-        <p class="intel-tldr">Switzerland&#x27;s NCSC reported its first confirmed AI-assisted intrusions, at critical infrastructure firms in at least two sectors, and said every known attempt succeeded. CSIRT Italia described agents working in parallel through weak passwords, known flaws and exposed endpoints, compromising many systems within hours.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing systems within a day for flaws known to be exploited, and switch off remote management pages you do not use.</div>
-        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier points readers to Daniel Miessler&#x27;s running list of AI-assisted hacking incidents</h3>
-        <p class="intel-tldr">Bruce Schneier recommends Daniel Miessler&#x27;s tracker of real incidents where attackers used AI, along with the attack toolkits behind them. The post treats the list as a useful way to follow how fast these attacks are spreading.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Pick one trusted incident tracker and review it monthly to check whether your own exposed systems match the targets attackers favor.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-11-25">Nov 25, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Drupal installer flaw found by Anthropic&#x27;s AI scanner was exploited a day after the fix</h3>
-        <p class="intel-tldr">A Drupal core installer bug, CVE-2026-132165, lets an unauthenticated attacker reinstall a site or run code, and attacks began on November 19, one day after the patch. Anthropic&#x27;s free scanner for open-source projects found it, and CISA has added it to its list of exploited flaws.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Update Drupal sites to 11.4.13, 11.3.22 or 10.6.22 today, and replace any site still on an end-of-life version, which gets no fix.</div>
-        <a class="intel-link" href="https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "threat_of_the_week": {
     "source": "The Hacker News, on the FBI and CISA",
     "date": "2026-12-05",
@@ -10,6 +10,46 @@
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Record",
+      "date": "2026-12-04",
+      "title": "American Bar Association site has been down since November 24 amid what it calls AI-powered malicious activity",
+      "tldr": "The ABA took its website offline on November 24 and says it is dealing with a high volume of AI-powered malicious activity, with no date for its return. Members cannot renew online meanwhile, and the group has not said whether any data was taken or a ransom demanded.",
+      "smb": "Write down how customers will pay, renew or reach you if your website is offline for two weeks, and test that fallback once.",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "link_label": "Read The Record report"
+    },
+    {
+      "cat": "news",
+      "source": "The Record, on the US Justice Department",
+      "date": "2026-12-04",
+      "title": "DOJ memo: companies will be judged on how they control and monitor their AI, not on telling it to obey the law",
+      "tldr": "A nine-page Justice Department memo says it will not act as a general AI regulator, but prosecutors will look at whether firms keep real controls on what their AI is allowed to do. Fast detection, fixes and self-reporting count in a company's favour, while simple instructions to follow the law do not.",
+      "smb": "List each AI tool you use, what it is allowed to access or do, and who reviews its activity, and keep that list current.",
+      "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "link_label": "Read The Record report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Intezer research",
+      "date": "2026-12-04",
+      "title": "ARTEX AI attack consoles multiplied after the project was pulled from GitHub, with 7,596 new ones found",
+      "tldr": "Intezer counted 8,427 exposed consoles for the ARTEX AI attack tool since June, and 7,596 of them appeared after the developer removed it from GitHub in October. Copies and renamed forks keep it in wide use, and because it runs on the attacker's server, victims find no tool on their own machines.",
+      "smb": "Ask your IT provider to alert on sign-in attempts at machine-like intervals and on apps that grant themselves new credentials.",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Google",
+      "date": "2026-12-05",
+      "title": "Chrome will stop trusting P-256 certificate authority keys on March 15, 2027",
+      "tldr": "Google says Chrome will show a full-page warning for sites whose certificate chain relies on a P-256 authority key, including intermediates, from March 15, 2027. The move follows this week's warnings about AI-found cryptography weaknesses, though Google says no practical attack on P-256 is known.",
+      "smb": "Check every certificate in your sites' chains for a P-256 authority key and ask your provider for a replacement chain before March.",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "link_label": "Read The Hacker News report"
+    },
     {
       "cat": "news",
       "source": "Cyber Security News, on OpenAI and Anthropic",
