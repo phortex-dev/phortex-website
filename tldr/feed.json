@@ -13,8 +13,28 @@
     },
     {
       "date": "2026-12-07",
+      "title": "TeamViewer fixes a 10.0-rated flaw that lets attackers run code without signing in",
+      "why": "TeamViewer released updates on Dec. 7 for a flaw chain in TeamViewer Remote, Tensor and ONE clients that can be used over a network with no user action. No attacks have been seen yet.",
+      "action": "Update every TeamViewer install, including unattended hosts, to the latest version (15.84.7 or later on desktops), and stop TeamViewer on any device you cannot update today.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Attackers reportedly stole HashiCorp release keys for Terraform, Vault and Packer",
+      "why": "Researchers say hijacked HashiCorp bot accounts on GitHub leaked release-signing and publishing credentials on Dec. 5. No malicious release has been found, and HashiCorp has not yet commented.",
+      "action": "Pin Terraform providers, Vault and Packer to current versions and pause automatic upgrades until HashiCorp confirms it has rotated its keys.",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/steal-hashicorp-release-keys/",
+      "heat": 4,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-07",
       "title": "Cyberattack halts production at all 15 LG Energy Solution battery plants",
-      "why": "The battery maker shut its network and stopped all plants worldwide, including sites in the US, after detecting an attack on Dec. 6. Seven plants had restarted by Monday; Korean media suspect ransomware.",
+      "why": "The battery maker shut its network and stopped all plants worldwide after detecting an attack on Dec. 6. Its seven US plants restarted Monday; the rest will follow after safety checks. Korean officials are checking for ransomware.",
       "action": "Confirm you could isolate your network quickly and keep running on manual processes for a few days, and test that your offline backups restore.",
       "source_name": "Cyber Security News",
       "source_url": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
@@ -23,43 +43,23 @@
     },
     {
       "date": "2026-12-07",
-      "title": "Malware forces South Africa's Transnet to declare force majeure at its container ports",
-      "why": "Transnet Port Terminals isolated its terminal operating system after finding malware on Dec. 4, disrupting all five of its container terminals. Shippers with goods moving through South Africa should expect delays.",
-      "action": "Ask key suppliers and logistics partners how they would keep shipping during an outage, and note which single systems your own operations depend on.",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
-      "heat": 3,
-      "cat": "malware"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Woolworths confirms customer data was taken from a 14-million-record database",
-      "why": "The Australian retailer says names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. Payment details and passwords were not. Expect targeted phishing that uses these details.",
-      "action": "Remind staff that a message using their name or account number is not proof it is genuine, and to verify requests through the company's own website or phone line.",
-      "source_name": "Cyber Security News",
-      "source_url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+      "title": "Principal Financial took all systems offline for days after a cyberattack",
+      "why": "The insurer and retirement provider shut its website, portals, app and call centers after spotting suspicious activity on Dec. 2. It says no customer data was affected so far and is restoring service.",
+      "action": "If your 401(k) or benefits run through Principal, confirm payroll contributions went through and warn staff about calls or emails claiming to be Principal.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "heat": 3,
       "cat": "breach"
     },
     {
       "date": "2026-12-07",
-      "title": "Fake Roblox Chrome extensions pushed through 1,075 YouTube videos steal logins",
-      "why": "Check Point found extensions posing as Roblox tools that steal browser cookies, saved form data, card details and crypto phrases. Some also drop Windows malware. The videos drew about 3.6 million views.",
-      "action": "Limit Chrome extensions on work and family devices to an approved list, and sign out of all sessions and change passwords on any machine that had one installed.",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/",
-      "heat": 2,
-      "cat": "browser"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Critical flaw in retired Apache Submarine ML platform will never be patched",
-      "why": "A 9.8-rated flaw lets attackers bypass login rules in every version of Apache Submarine. The project was retired in 2024, so no fix is coming.",
-      "action": "Inventory any retired or unmaintained software you still run, take it off the internet, and plan a replacement.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "heat": 1,
-      "cat": "patch"
+      "title": "Fake Adobe update emails install remote control tools on work PCs",
+      "why": "Cofense says lures about shared documents or tax notices lead to a fake Adobe update page that installs ScreenConnect, giving attackers full control of the computer. Reports of this tactic rose sharply in 2026.",
+      "action": "Allow only your approved remote access tool, alert on any new one, and tell staff to close surprise update prompts and get updates through IT.",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/fake-adobe-update-emails/",
+      "heat": 3,
+      "cat": "phishing"
     },
     {
       "date": "2026-12-06",
