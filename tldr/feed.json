@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "date": "2026-12-07",
+      "title": "Microsoft Exchange zero-day is under attack, and there is no patch yet",
+      "why": "Microsoft says a booby-trapped email can run code in Outlook on the web for on-premises Exchange Subscription Edition, letting attackers read or send mail. Exchange Online is not affected; Exchange 2016 and 2019 will not get a fix.",
+      "action": "Check every on-premises Exchange server shows Microsoft's emergency mitigation as applied, apply it manually on disconnected servers, and plan to move off Exchange 2016 and 2019.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "heat": 5,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Cyberattack halts production at all 15 LG Energy Solution battery plants",
+      "why": "The battery maker shut its network and stopped all plants worldwide, including sites in the US, after detecting an attack on Dec. 6. Seven plants had restarted by Monday; Korean media suspect ransomware.",
+      "action": "Confirm you could isolate your network quickly and keep running on manual processes for a few days, and test that your offline backups restore.",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Malware forces South Africa's Transnet to declare force majeure at its container ports",
+      "why": "Transnet Port Terminals isolated its terminal operating system after finding malware on Dec. 4, disrupting all five of its container terminals. Shippers with goods moving through South Africa should expect delays.",
+      "action": "Ask key suppliers and logistics partners how they would keep shipping during an outage, and note which single systems your own operations depend on.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
+      "heat": 3,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Woolworths confirms customer data was taken from a 14-million-record database",
+      "why": "The Australian retailer says names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. Payment details and passwords were not. Expect targeted phishing that uses these details.",
+      "action": "Remind staff that a message using their name or account number is not proof it is genuine, and to verify requests through the company's own website or phone line.",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/woolworths-data-breach-2/",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Fake Roblox Chrome extensions pushed through 1,075 YouTube videos steal logins",
+      "why": "Check Point found extensions posing as Roblox tools that steal browser cookies, saved form data, card details and crypto phrases. Some also drop Windows malware. The videos drew about 3.6 million views.",
+      "action": "Limit Chrome extensions on work and family devices to an approved list, and sign out of all sessions and change passwords on any machine that had one installed.",
+      "source_name": "GBHackers",
+      "source_url": "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/",
+      "heat": 2,
+      "cat": "browser"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Critical flaw in retired Apache Submarine ML platform will never be patched",
+      "why": "A 9.8-rated flaw lets attackers bypass login rules in every version of Apache Submarine. The project was retired in 2024, so no fix is coming.",
+      "action": "Inventory any retired or unmaintained software you still run, take it off the internet, and plan a replacement.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "heat": 1,
+      "cat": "patch"
+    },
     {
       "date": "2026-12-06",
       "title": "FBI warns attackers are using autonomous AI hacking tools against US organizations",

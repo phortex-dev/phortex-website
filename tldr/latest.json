@@ -1,59 +1,35 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
-    {
-      "title": "FBI warns attackers are using autonomous AI hacking tools against US organizations",
-      "why": "An updated FBI advisory says largely automated intrusions using tools like ARTEX have run since October against government, critical infrastructure and now law enforcement. CISA names five such frameworks.",
-      "action": "Inventory internet-facing systems, lock admin panels behind VPN or zero trust, require phishing-resistant MFA, and alert on bulk data access or sudden bursts of activity.",
-      "heat": 4,
-      "cat": "ai",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-    },
-    {
-      "title": "NSA weighs limits on AI code-breaking research; Google, OpenAI and Anthropic pause work",
-      "why": "New: Reuters reports the NSA is considering clearances and a first look at findings for AI cryptography research, after OpenAI and Anthropic confirmed finding encryption flaws. The labs have paused that work at its request.",
-      "action": "Ask your web host or certificate provider whether your site's chain uses a P-256 CA key, and get it replaced before Chrome stops trusting those on March 15, 2027.",
-      "heat": 4,
-      "cat": "policy",
-      "source_name": "The Block",
-      "source_url": "https://theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
-    },
-    {
-      "title": "Attackers are exploiting eight OpenEMR flaws to plant web shells on clinic systems",
-      "why": "VulnCheck recorded more than 1,000 attacks since Nov. 9 on the open-source medical records software, stealing database credentials and installing backdoors within minutes. Small practices that self-host OpenEMR are exposed.",
-      "action": "Update OpenEMR to 8.5.0, take it off the open internet if you can't patch today, and check public servers for web shells and unknown SSH keys.",
-      "heat": 4,
-      "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-    },
-    {
-      "title": "Recent Windows 11 updates can stop PCs with an old disc-burning driver from booting",
-      "why": "Microsoft confirmed that updates since Oct. 28 can cause boot loops on Windows 11 24H2 PCs with security virtualization on and an old PxHlpa64.sys driver from legacy Roxio, Corel, Sonic or Photoshop Elements software.",
-      "action": "Check the PxHlpa64.sys version in the Windows drivers folder on office PCs, and update or uninstall the old disc software if it is 3.1.16 or earlier before the next reboot.",
-      "heat": 3,
-      "cat": "patch",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
-    },
-    {
-      "title": "Critical vBulletin flaw lets anyone run commands on a forum server; exploit is public",
-      "why": "A single unauthenticated request can run code on self-hosted vBulletin forums and reach their database. A public proof of concept is out, though no attacks have been confirmed yet.",
-      "action": "Install the Patch Level 1 release for your vBulletin branch (6.2.2, 6.2.3 or 6.2.4) now; there is no official workaround.",
-      "heat": 3,
-      "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-    },
-    {
-      "title": "American Bar Association website has been down for 10 days after AI-driven attack traffic",
-      "why": "The ABA blames a high volume of AI-powered malicious activity and has no date to return; member renewals are on hold. It has not said whether data was taken.",
-      "action": "Put bot and rate-limit protection in front of your website and keep an offline way to take payments or renewals if the site has to come down.",
-      "heat": 3,
-      "cat": "ai",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-    }
+    {"title": "Microsoft Exchange zero-day is under attack, and there is no patch yet",
+     "why": "Microsoft says a booby-trapped email can run code in Outlook on the web for on-premises Exchange Subscription Edition, letting attackers read or send mail. Exchange Online is not affected; Exchange 2016 and 2019 will not get a fix.",
+     "action": "Check every on-premises Exchange server shows Microsoft's emergency mitigation as applied, apply it manually on disconnected servers, and plan to move off Exchange 2016 and 2019.",
+     "heat": 5, "cat": "patch", "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"},
+    {"title": "Cyberattack halts production at all 15 LG Energy Solution battery plants",
+     "why": "The battery maker shut its network and stopped all plants worldwide, including sites in the US, after detecting an attack on Dec. 6. Seven plants had restarted by Monday; Korean media suspect ransomware.",
+     "action": "Confirm you could isolate your network quickly and keep running on manual processes for a few days, and test that your offline backups restore.",
+     "heat": 4, "cat": "malware", "source_name": "Cyber Security News",
+     "source_url": "https://cybersecuritynews.com/lg-energy-solution-cyberattack/"},
+    {"title": "Malware forces South Africa's Transnet to declare force majeure at its container ports",
+     "why": "Transnet Port Terminals isolated its terminal operating system after finding malware on Dec. 4, disrupting all five of its container terminals. Shippers with goods moving through South Africa should expect delays.",
+     "action": "Ask key suppliers and logistics partners how they would keep shipping during an outage, and note which single systems your own operations depend on.",
+     "heat": 3, "cat": "malware", "source_name": "Security Affairs",
+     "source_url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html"},
+    {"title": "Woolworths confirms customer data was taken from a 14-million-record database",
+     "why": "The Australian retailer says names, birth dates, addresses, emails, phone numbers and rewards card numbers were exposed. Payment details and passwords were not. Expect targeted phishing that uses these details.",
+     "action": "Remind staff that a message using their name or account number is not proof it is genuine, and to verify requests through the company's own website or phone line.",
+     "heat": 3, "cat": "breach", "source_name": "Cyber Security News",
+     "source_url": "https://cybersecuritynews.com/woolworths-data-breach-2/"},
+    {"title": "Fake Roblox Chrome extensions pushed through 1,075 YouTube videos steal logins",
+     "why": "Check Point found extensions posing as Roblox tools that steal browser cookies, saved form data, card details and crypto phrases. Some also drop Windows malware. The videos drew about 3.6 million views.",
+     "action": "Limit Chrome extensions on work and family devices to an approved list, and sign out of all sessions and change passwords on any machine that had one installed.",
+     "heat": 2, "cat": "browser", "source_name": "GBHackers",
+     "source_url": "https://gbhackers.com/1075-youtube-videos-malicious-chrome-extensions/"},
+    {"title": "Critical flaw in retired Apache Submarine ML platform will never be patched",
+     "why": "A 9.8-rated flaw lets attackers bypass login rules in every version of Apache Submarine. The project was retired in 2024, so no fix is coming.",
+     "action": "Inventory any retired or unmaintained software you still run, take it off the internet, and plan a replacement.",
+     "heat": 1, "cat": "patch", "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"}
   ]
 }
