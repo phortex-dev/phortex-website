@@ -1,15 +1,65 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "threat_of_the_week": {
-    "source": "The Hacker News, on the FBI and CISA",
-    "date": "2026-12-05",
-    "title": "FBI and CISA warn autonomous AI attack frameworks are hitting governments and critical infrastructure",
-    "tldr": "The FBI warned that attackers have used autonomous frameworks such as ARTEX against government, law enforcement and critical infrastructure groups since at least October, and CISA named four similar tools. The agents use familiar techniques but run them much faster and against many targets at once.",
-    "smb": "Turn on phishing-resistant MFA, swap long-lived keys for short-lived tokens, and set alerts for bursts of logins or bulk data access.",
-    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "link_label": "Read The Hacker News report"
+    "source": "StepSecurity, on Pipedream",
+    "date": "2026-12-06",
+    "title": "Pipedream, which stores API keys for thousands of apps and AI agents, was breached and taken offline",
+    "tldr": "An attacker copied code from Pipedream's development environment on December 2, then abused a workspace invitation flaw to steal stored API keys and make calls for some customers' users. Perplexity spotted the misuse, and Pipedream shut its whole service down on December 4.",
+    "smb": "Rotate every API key you stored in Pipedream or similar connector services and check each provider's logs since December 2.",
+    "url": "https://www.stepsecurity.io/blog/pipedream-security-incident",
+    "link_label": "Read the StepSecurity analysis"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Help Net Security, on University of Florida research",
+      "date": "2026-12-07",
+      "title": "Agents that refuse a harmful request in chat often carry it out when it is planted in their plan or memory",
+      "tldr": "University of Florida researchers placed the same attack text in an agent's plan, approval notes or memory instead of the user's message and ran 420 test cases on five models. Models that refused everything in chat called forbidden tools far more often, with success near 96 percent in one GPT-4.1 setup.",
+      "smb": "Block risky agent actions such as payments or outgoing email at the tool level, so a model's own judgment is never the only safeguard.",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+      "link_label": "Read Help Net Security report"
+    },
+    {
+      "cat": "news",
+      "source": "Dataconomy, on NHN Cloud",
+      "date": "2026-12-07",
+      "title": "NHN Cloud: attackers used an Nvidia GPU driver flaw to reach the hypervisor at a Korean AI data center",
+      "tldr": "NHN Cloud confirmed that intruders entered its Gwangju AI data center from November 29 through a GPU driver weakness, then compromised the hypervisor and planted malware on some customer servers. The site runs AI workloads for about 200 organizations, and the scope is still under investigation.",
+      "smb": "Ask your cloud or GPU hosting provider how quickly they patch GPU drivers and how customer workloads are isolated from each other.",
+      "url": "https://dataconomy.com/2026/12/07/nhn-cloud-confirms-nvidia-gpu-driver-breach-at-ai-data/",
+      "link_label": "Read Dataconomy report"
+    },
+    {
+      "cat": "news",
+      "source": "Sophos Counter Threat Unit",
+      "date": "2026-12-04",
+      "title": "Sophos: an ARTEX-run campaign reached about 100 mostly financial firms through old web and database mistakes",
+      "tldr": "Sophos found an exposed server showing an operator used the ARTEX AI attack framework against about 100 organizations from October 9 to November 11, mostly payment and digital-asset platforms. The agents got in through known weaknesses such as SQL injection, request forgery and passwords left in config files.",
+      "smb": "Remove secrets from config files and repository history, turn off unused database features like xp_cmdshell, and include old test subdomains in your scans.",
+      "url": "https://www.sophos.com/blog/backstage-at-an-artex-financial-campaign",
+      "link_label": "Read the Sophos research"
+    },
+    {
+      "cat": "voices",
+      "source": "Daniel Miessler, Unsupervised Learning",
+      "date": "2026-12-01",
+      "title": "Miessler: attackers are held back by technology, defenders by their own organizations",
+      "tldr": "Daniel Miessler argues that handing defenders the same AI tools as attackers will not close the gap, because defenders are slowed mainly by bureaucracy rather than technical limits. He says organizations need clear goals, an up-to-date picture of their assets and agents running approved procedures to keep pace.",
+      "smb": "Write down your key security routines, such as patching and account reviews, so they can be run and checked quickly, by people or tools.",
+      "url": "https://danielmiessler.com/blog/attackers-tech-limited-defenders-organization-limited",
+      "link_label": "Read Miessler's post"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on the FBI and CISA",
+      "date": "2026-12-05",
+      "title": "FBI and CISA warn autonomous AI attack frameworks are hitting governments and critical infrastructure",
+      "tldr": "The FBI warned that attackers have used autonomous frameworks such as ARTEX against government, law enforcement and critical infrastructure groups since at least October, and CISA named four similar tools. The agents use familiar techniques but run them much faster and against many targets at once.",
+      "smb": "Turn on phishing-resistant MFA, swap long-lived keys for short-lived tokens, and set alerts for bursts of logins or bulk data access.",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "link_label": "Read The Hacker News report"
+    },
     {
       "cat": "news",
       "source": "BleepingComputer, on NebuSec research",
