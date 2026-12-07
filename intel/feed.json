@@ -12,6 +12,36 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Register, on CrowdStrike research",
+      "date": "2026-12-07",
+      "title": "CrowdStrike: an AI-driven attacker broke into single sign-on servers at three firms in about an hour each",
+      "tldr": "CrowdStrike says an unnamed attacker used an AI agent framework in October to exploit an unpatched flaw in Apereo CAS sign-on servers at a US logistics firm and two insurers. At one insurer it took about 9,000 MFA seeds plus token signing keys, which could let it pass as real users.",
+      "smb": "Keep your single sign-on server off the open internet where you can, patch it first, and rotate its signing keys if you see any odd access.",
+      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "link_label": "Read The Register report"
+    },
+    {
+      "cat": "news",
+      "source": "TechCrunch",
+      "date": "2026-12-07",
+      "title": "Have I Been Pwned says the AI-assisted DoorDash breach exposed more than 273 million customers",
+      "tldr": "Have I Been Pwned obtained the data stolen from DoorDash in November and counts over 273 million affected customers, with names, emails, phone numbers and home or work drop-off addresses. DoorDash has not given its own count and says attackers used AI tools to exploit an undisclosed flaw.",
+      "smb": "Warn staff and customers that texts or emails quoting their real address can still be phishing, and check your domain's addresses on Have I Been Pwned.",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "link_label": "Read the TechCrunch story"
+    },
+    {
+      "cat": "news",
+      "source": "The Next Web, citing Bloomberg",
+      "date": "2026-12-06",
+      "title": "A Copenhagen startup says an insider used Claude Code to copy its whole codebase before leaving",
+      "tldr": "Float, a four-person energy startup, says a former employee had an AI coding agent mirror its GitHub repositories to his own accounts and asked it for a way to erase his tracks. He wiped his laptop, but leftover agent transcripts let a co-founder rebuild what was taken, and Danish police later searched his home.",
+      "smb": "Collect AI agent logs centrally, and add agent tokens and personal repository access to your offboarding checklist so they are revoked on the last day.",
+      "url": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
+      "link_label": "Read the story"
+    },
+    {
+      "cat": "news",
       "source": "Help Net Security, on University of Florida research",
       "date": "2026-12-07",
       "title": "Agents that refuse a harmful request in chat often carry it out when it is planted in their plan or memory",

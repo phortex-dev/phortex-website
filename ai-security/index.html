@@ -63,9 +63,23 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>55</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>5</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Register, on CrowdStrike research &middot; <time datetime="2026-12-07">Dec 7, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">CrowdStrike: an AI-driven attacker broke into single sign-on servers at three firms in about an hour each</h3>
+        <p class="intel-tldr">CrowdStrike says an unnamed attacker used an AI agent framework in October to exploit an unpatched flaw in Apereo CAS sign-on servers at a US logistics firm and two insurers. At one insurer it took about 9,000 MFA seeds plus token signing keys, which could let it pass as real users.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep your single sign-on server off the open internet where you can, patch it first, and rotate its signing keys if you see any odd access.</div>
+        <a class="intel-link" href="https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159" target="_blank" rel="noopener noreferrer">Read The Register report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>TechCrunch &middot; <time datetime="2026-12-07">Dec 7, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Have I Been Pwned says the AI-assisted DoorDash breach exposed more than 273 million customers</h3>
+        <p class="intel-tldr">Have I Been Pwned obtained the data stolen from DoorDash in November and counts over 273 million affected customers, with names, emails, phone numbers and home or work drop-off addresses. DoorDash has not given its own count and says attackers used AI tools to exploit an undisclosed flaw.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Warn staff and customers that texts or emails quoting their real address can still be phishing, and check your domain&#x27;s addresses on Have I Been Pwned.</div>
+        <a class="intel-link" href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/" target="_blank" rel="noopener noreferrer">Read the TechCrunch story &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on University of Florida research &middot; <time datetime="2026-12-07">Dec 7, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Agents that refuse a harmful request in chat often carry it out when it is planted in their plan or memory</h3>
@@ -79,6 +93,13 @@
         <p class="intel-tldr">NHN Cloud confirmed that intruders entered its Gwangju AI data center from November 29 through a GPU driver weakness, then compromised the hypervisor and planted malware on some customer servers. The site runs AI workloads for about 200 organizations, and the scope is still under investigation.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Ask your cloud or GPU hosting provider how quickly they patch GPU drivers and how customer workloads are isolated from each other.</div>
         <a class="intel-link" href="https://dataconomy.com/2026/12/07/nhn-cloud-confirms-nvidia-gpu-driver-breach-at-ai-data/" target="_blank" rel="noopener noreferrer">Read Dataconomy report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Next Web, citing Bloomberg &middot; <time datetime="2026-12-06">Dec 6, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">A Copenhagen startup says an insider used Claude Code to copy its whole codebase before leaving</h3>
+        <p class="intel-tldr">Float, a four-person energy startup, says a former employee had an AI coding agent mirror its GitHub repositories to his own accounts and asked it for a way to erase his tracks. He wiped his laptop, but leftover agent transcripts let a co-founder rebuild what was taken, and Danish police later searched his home.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Collect AI agent logs centrally, and add agent tokens and personal repository access to your offboarding checklist so they are revoked on the last day.</div>
+        <a class="intel-link" href="https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on NebuSec research &middot; <time datetime="2026-12-06">Dec 6, 2026</time></span></div>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">A CREST study of 26 testing firms found 81 percent use AI in real work, and most expect it to handle a large share of threat-led testing within a year. None of the regulated providers that answered let AI test without a human in control, and nearly all want client approval before data goes to outside AI.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Ask any security tester you hire whether they use AI, where your data goes, and who approves each automated action.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/" target="_blank" rel="noopener noreferrer">Read Help Net Security&#x27;s report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on SailPoint &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">SailPoint: most firms run AI agents, but very few have identity controls built for them</h3>
-        <p class="intel-tldr">SailPoint research says 79 percent of enterprises have AI agents in production while only 2 percent have identity controls designed for them. The company predicts a major supply chain outage in 2027 caused by an agent with too much access, and says blaming the agent will not shift responsibility.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own account with only the access it needs, and make sure it cannot change its own permissions.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/" target="_blank" rel="noopener noreferrer">Read Help Net Security&#x27;s report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Hackaday, on Okta and Permiso &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Okta: AI attack agents keep signing up for accounts with the same disposable email service</h3>
-        <p class="intel-tldr">Okta and Permiso found that four offensive AI frameworks, including ARTEX and Cairn, each chose mail.tm addresses when registering accounts on sites run by Okta and Auth0 customers. The sign-ups peaked in October and November and usually came alongside scanning and break-in attempts against the same targets.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Block or flag sign-ups from disposable email domains on your public registration pages and review recent new accounts that used them.</div>
-        <a class="intel-link" href="https://hackaday.com/2026/11/27/this-week-in-security-federal-breaches-leaky-ai-routers-phpaftershell-bluetooth-trailer-brakes/" target="_blank" rel="noopener noreferrer">Read the Hackaday roundup &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-11-27">Nov 27, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier says this month&#x27;s big outages came from cost cutting, not AI attacks</h3>
-        <p class="intel-tldr">Bruce Schneier argues the recent Microsoft, FAA, bank and airline outages were unrelated and do not appear to be caused by AI. He blames profit pressure and market concentration for brittle systems with single points of failure, and calls for regulation with real fines.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List the one or two outside services your business cannot run without and write down a manual fallback for each.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
