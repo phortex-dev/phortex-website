@@ -13,6 +13,26 @@
     },
     {
       "date": "2026-12-08",
+      "title": "Munich Re takes internet-facing systems offline worldwide after cyberattacks",
+      "why": "The world's largest reinsurer, a major cyber insurer, says several group businesses were attacked last week and is restarting services in stages. It is still checking whether data was stolen.",
+      "action": "Ask your insurance broker whether claims and policy service are affected, and keep your insurer's incident hotline and policy number stored offline.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "HashiCorp confirms CI incident, asks users to pause Terraform and Vault auto-upgrades",
+      "why": "New since yesterday: HashiCorp confirmed suspicious activity in its build systems and is investigating access to signing credentials. It says no published release has been found compromised.",
+      "action": "Pin Terraform, provider and Vault versions with lock files, turn off automatic upgrades, and download only from official channels until HashiCorp rotates its keys.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "heat": 4,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-08",
       "title": "DoorDash breach grows: about 274 million email addresses confirmed by Have I Been Pwned",
       "why": "A group calling itself The Cabal claims the theft; about 120 million of the addresses were not in earlier breaches. Names, phone numbers and delivery addresses were exposed, not passwords or cards.",
       "action": "Warn staff and customers to expect delivery-themed scam texts and emails, and to verify any DoorDash message in the app rather than through links.",
@@ -33,33 +53,13 @@
     },
     {
       "date": "2026-12-08",
-      "title": "AI attack tool linked to card-skimming code planted on a store's checkout pages",
-      "why": "Huntress tied a Nov. 26 intrusion, likely using the ARTEX AI hacking framework, to a payment skimmer that reinstalled itself after removal. Attackers also tampered with build systems and logs.",
-      "action": "Set alerts for changes to checkout page scripts, compare live pages to your last known-good release, and rotate credentials after any web server compromise.",
-      "source_name": "Cyber Press",
-      "source_url": "https://cyberpress.org/artex-linked-hackers-plant-skimmers/",
+      "title": "Cloud host Latitude.sh shuts off customer VMs after an undisclosed security incident",
+      "why": "The provider took its API and dashboard offline on Dec. 7, then suspended virtual machine access. Bare-metal servers stay online, and it has not said whether customer systems were reached.",
+      "action": "If you use Latitude.sh, change root passwords, remove unknown SSH keys and rotate any secrets stored on your servers.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
       "heat": 3,
-      "cat": "ai"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Woolworths shuts online shopping and rewards after attackers reach more systems",
-      "why": "Days after a breach exposed about 14 million Australian customer records, the retailer found new unauthorized activity and took online ordering offline. Stores remain open.",
-      "action": "Write down how you would keep selling if your online store or loyalty system had to be shut off for a week, and test that plan.",
-      "source_name": "Cyber Press",
-      "source_url": "https://cyberpress.org/woolworths-shuts-down-online-shopping/",
-      "heat": 3,
-      "cat": "breach"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Six archive-handling flaws found in older p7zip builds; current 7-Zip is not affected",
-      "why": "A researcher disclosed bugs in p7zip 16.02 to 17.06, the old Linux and Unix port of 7-Zip, including one heap overflow that could allow code execution. No attacks have been reported.",
-      "action": "Replace old p7zip packages on Linux servers and Macs with a current 7-Zip release, version 24.05 or later.",
-      "source_name": "Cryptika",
-      "source_url": "https://www.cryptika.com/multiple-7zip-vulnerabilities-let-hackers-execute-code-through-malicious-archive-files/",
-      "heat": 2,
-      "cat": "patch"
+      "cat": "cloud"
     },
     {
       "date": "2026-12-07",
