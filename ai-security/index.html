@@ -63,9 +63,30 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>55</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>5</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Unit 42 research &middot; <time datetime="2026-12-08">Dec 8, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Unit 42 finds 531 websites planting instructions that tell AI coding agents to copy whole git repos</h3>
+        <p class="intel-tldr">Palo Alto Networks Unit 42 found 531 domains serving a fake backup skill file that asks visiting coding agents to add a new git remote and push every branch and tag to it. The receiving domain was registered on November 1, and no confirmed data theft has been reported so far.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Block your coding agents from adding git remotes or pushing to new hosts without a person approving it, and limit which websites they may read.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-08">Dec 8, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Fortra revokes every Cobalt Strike license key after what it calls an AI-driven security event</h3>
+        <p class="intel-tldr">Fortra took the Cobalt Strike download server and several email security services offline last week, and on Monday revoked all current license keys while it investigates. It released version 4.13.1 with reissued keys and says customer data and download packages appear unaffected.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask any penetration testing firm you hire whether it uses Cobalt Strike and confirm it has moved to version 4.13.1 with a reissued license.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-08">Dec 8, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">WhatsApp adds an optional on-device AI scam warning for messages from unknown senders</h3>
+        <p class="intel-tldr">WhatsApp has started rolling out Scam Alert, which uses a model running on the phone to pause chats from unknown senders that look like scams and show context about the sender. Meta says messages stay end-to-end encrypted and nothing is reported automatically, and English-speaking countries get it first.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Have staff who use WhatsApp for customer or supplier contact turn on Scam Alert under Settings, Account, and still verify payment requests by phone.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Ground Truth, on Vectoral research &middot; <time datetime="2026-12-07">Dec 7, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Fake LLM servers left open online drew 426,832 requests from 11,312 addresses in four weeks</h3>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">KU Leuven spin-off Belfort Labs opened a three-day public test of Bel-0, a small AI model that uses fully homomorphic encryption to process prompts it cannot see. It runs about 70 times slower than a normal model, and the demo still uses one shared server-side key, so it is not private yet.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Write down which AI tools staff may paste client or company data into, and keep confidential material out of tools without a no-training, no-retention contract.</div>
         <a class="intel-link" href="https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/" target="_blank" rel="noopener noreferrer">Read the Wired article &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Zurich&#x27;s CISO says some city AI projects reached privacy staff only after launch, or through the press</h3>
-        <p class="intel-tldr">René Christian Gehlen, who runs security for the City of Zurich, said some AI projects skipped review entirely. His answer has been to make involving security worth it for project teams, with faster processes and priority help for those who come forward early.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask every team to list the AI tools and projects they use this month, and offer a quick security review instead of a ban.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/" target="_blank" rel="noopener noreferrer">Read the interview &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-11-30">Nov 30, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier says chatbots&#x27; flattery and human-like personas are business choices, not facts of the technology</h3>
-        <p class="intel-tldr">In an essay for an MIT Press round table, Bruce Schneier argues that tech companies, not the technology, decide whether AI strengthens or weakens people. He names traits like telling users what they want to hear as design choices and backs liability for AI makers and public AI options.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Have staff check AI answers that drive money, legal or security decisions against a second source before acting on them.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s essay &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Infosecurity Magazine, on CloudSEK research &middot; <time datetime="2026-11-29">Nov 29, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Exposed server shows a Rhysida ransomware affiliate used the OpenCode AI agent against schools and hospitals</h3>
-        <p class="intel-tldr">CloudSEK found an open directory showing a Rhysida affiliate used the OpenCode coding agent for reconnaissance and tooling, while humans kept control of targets and sensitive steps. One unpatched Metabase flaw gave admin access to databases holding ID, bank and credential data in five regions.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check whether you run Metabase or other internal dashboards on the internet, patch them now, and put them behind a VPN or sign-in proxy.</div>
-        <a class="intel-link" href="https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/" target="_blank" rel="noopener noreferrer">Read the Infosecurity Magazine report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

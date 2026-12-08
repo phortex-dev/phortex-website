@@ -12,6 +12,36 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News, on Unit 42 research",
+      "date": "2026-12-08",
+      "title": "Unit 42 finds 531 websites planting instructions that tell AI coding agents to copy whole git repos",
+      "tldr": "Palo Alto Networks Unit 42 found 531 domains serving a fake backup skill file that asks visiting coding agents to add a new git remote and push every branch and tag to it. The receiving domain was registered on November 1, and no confirmed data theft has been reported so far.",
+      "smb": "Block your coding agents from adding git remotes or pushing to new hosts without a person approving it, and limit which websites they may read.",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "title": "Fortra revokes every Cobalt Strike license key after what it calls an AI-driven security event",
+      "tldr": "Fortra took the Cobalt Strike download server and several email security services offline last week, and on Monday revoked all current license keys while it investigates. It released version 4.13.1 with reissued keys and says customer data and download packages appear unaffected.",
+      "smb": "Ask any penetration testing firm you hire whether it uses Cobalt Strike and confirm it has moved to version 4.13.1 with a reissued license.",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-08",
+      "title": "WhatsApp adds an optional on-device AI scam warning for messages from unknown senders",
+      "tldr": "WhatsApp has started rolling out Scam Alert, which uses a model running on the phone to pause chats from unknown senders that look like scams and show context about the sender. Meta says messages stay end-to-end encrypted and nothing is reported automatically, and English-speaking countries get it first.",
+      "smb": "Have staff who use WhatsApp for customer or supplier contact turn on Scam Alert under Settings, Account, and still verify payment requests by phone.",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
       "source": "Ground Truth, on Vectoral research",
       "date": "2026-12-07",
       "title": "Fake LLM servers left open online drew 426,832 requests from 11,312 addresses in four weeks",
