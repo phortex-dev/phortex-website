@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "threat_of_the_week": {
     "source": "StepSecurity, on Pipedream",
     "date": "2026-12-06",
@@ -10,6 +10,36 @@
     "link_label": "Read the StepSecurity analysis"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Ground Truth, on Vectoral research",
+      "date": "2026-12-07",
+      "title": "Fake LLM servers left open online drew 426,832 requests from 11,312 addresses in four weeks",
+      "tldr": "Vectoral ran decoy servers posing as poorly secured Ollama, vLLM and LiteLLM endpoints from late October, and most visits were scanners mapping what was on offer. About one in thirteen requests hunted for secrets or config files, and some tried to load models from system file paths, though none got further.",
+      "smb": "Check that any Ollama, vLLM or LiteLLM server your team runs is not reachable from the internet and requires a key for every request.",
+      "url": "https://groundtruth.day/news/vectoral-honeypot-records-probing-of-public-llm-service-endpoints.html",
+      "link_label": "Read the Ground Truth report"
+    },
+    {
+      "cat": "voices",
+      "source": "Bruce Schneier, Schneier on Security",
+      "date": "2026-12-07",
+      "title": "Schneier highlights a study that tracked two million planted prompts through AI providers",
+      "tldr": "Bruce Schneier pointed readers to Dragos research that seeded about two million prompts with trap links and fake cloud keys, and found prompt data taken from at least three AI hosting providers. It also saw marketplace resellers logging prompts and some providers ignoring their own privacy settings.",
+      "smb": "List which AI providers and resellers your staff send prompts to, and keep passwords, keys and customer data out of those prompts.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "link_label": "Read Schneier's post"
+    },
+    {
+      "cat": "news",
+      "source": "Palo Alto Networks Unit 42",
+      "date": "2026-12-07",
+      "title": "Unit 42 papers at NeurIPS show small, ordinary-looking inputs can flip AI safety and AI judge decisions",
+      "tldr": "Palo Alto Networks will present two papers at NeurIPS 2026 in Sydney: one measures how close a model is to switching from refusing to complying, and one finds plain formatting tokens that flip an AI judge's verdict. Earlier Unit 42 work reported such judge bypasses working about 99% of the time.",
+      "smb": "Do not let a single AI model act as the only check on content or code; keep a rule-based check or a person in the loop for decisions that matter.",
+      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "link_label": "Read the Unit 42 post"
+    },
     {
       "cat": "news",
       "source": "The Register, on CrowdStrike research",
