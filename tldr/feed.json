@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "title": "Exchange zero-day joins CISA exploited list; no patch yet, about 212,000 OWA sites exposed",
+      "why": "CISA set a Dec. 10 deadline for the Outlook on the web flaw in on-premises Exchange Server SE. Microsoft has only a temporary mitigation, and older builds or servers that blocked mitigations do not get it automatically.",
+      "action": "Run Get-ExchangeServer or the Health Checker to confirm the mitigation is applied; apply it with the EOMT script if not, and avoid OWA in Edge IE mode.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+      "heat": 5,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "DoorDash breach grows: about 274 million email addresses confirmed by Have I Been Pwned",
+      "why": "A group calling itself The Cabal claims the theft; about 120 million of the addresses were not in earlier breaches. Names, phone numbers and delivery addresses were exposed, not passwords or cards.",
+      "action": "Warn staff and customers to expect delivery-themed scam texts and emails, and to verify any DoorDash message in the app rather than through links.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Hacked notice feed in Kubio and other WordPress plugins adds hidden admin accounts",
+      "why": "Attackers poisoned a vendor notice feed so script ran in admins' browsers, creating rogue administrators hidden from the Users screen. WordPress.org closed eight ExtendThemes plugins on Dec. 6.",
+      "action": "If you run Kubio or Colibri, check the wp_users table for unknown admins, look for a wp-object-cache-ext folder and mu-plugins files, and update to Kubio 2.9.5.1.",
+      "source_name": "Cyber Press",
+      "source_url": "https://cyberpress.org/wordpress-plugin-exploit-uncovered/",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "AI attack tool linked to card-skimming code planted on a store's checkout pages",
+      "why": "Huntress tied a Nov. 26 intrusion, likely using the ARTEX AI hacking framework, to a payment skimmer that reinstalled itself after removal. Attackers also tampered with build systems and logs.",
+      "action": "Set alerts for changes to checkout page scripts, compare live pages to your last known-good release, and rotate credentials after any web server compromise.",
+      "source_name": "Cyber Press",
+      "source_url": "https://cyberpress.org/artex-linked-hackers-plant-skimmers/",
+      "heat": 3,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Woolworths shuts online shopping and rewards after attackers reach more systems",
+      "why": "Days after a breach exposed about 14 million Australian customer records, the retailer found new unauthorized activity and took online ordering offline. Stores remain open.",
+      "action": "Write down how you would keep selling if your online store or loyalty system had to be shut off for a week, and test that plan.",
+      "source_name": "Cyber Press",
+      "source_url": "https://cyberpress.org/woolworths-shuts-down-online-shopping/",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Six archive-handling flaws found in older p7zip builds; current 7-Zip is not affected",
+      "why": "A researcher disclosed bugs in p7zip 16.02 to 17.06, the old Linux and Unix port of 7-Zip, including one heap overflow that could allow code execution. No attacks have been reported.",
+      "action": "Replace old p7zip packages on Linux servers and Macs with a current 7-Zip release, version 24.05 or later.",
+      "source_name": "Cryptika",
+      "source_url": "https://www.cryptika.com/multiple-7zip-vulnerabilities-let-hackers-execute-code-through-malicious-archive-files/",
+      "heat": 2,
+      "cat": "patch"
+    },
     {
       "date": "2026-12-07",
       "title": "Microsoft Exchange zero-day is under attack, and there is no patch yet",
