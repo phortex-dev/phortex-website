@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "threat_of_the_week": {
     "source": "StepSecurity, on Pipedream",
     "date": "2026-12-06",
@@ -10,6 +10,46 @@
     "link_label": "Read the StepSecurity analysis"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-11",
+      "title": "GitLab has been serving hidden instructions to AI coding agents on issue pages since release 19.2",
+      "tldr": "A researcher found that GitLab work-item pages carry a block of agent instructions that people cannot see, including a link to a file GitLab can change at any time, and it cannot be switched off. GitLab has merged softer wording, but self-managed servers will only get it in a later release, and no abuse has been seen.",
+      "smb": "Run your coding agents with read-only access by default and require a person to approve any write, push or command they suggest after reading web or issue pages.",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "NIST",
+      "date": "2026-12-09",
+      "title": "NIST opens comments on a 2.0 draft of its AI risk management framework, due February 8",
+      "tldr": "NIST published an initial public draft of the framework's second version, SP 2400-101, which keeps the four core functions and 72 subcategories and adds more on agentic and generative systems. Comments are due February 8, 2027, and NIST holds an explainer webinar on December 15.",
+      "smb": "Use the draft's four functions as a checklist for the AI tools you already use, and note who owns each tool and what data it can reach.",
+      "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "link_label": "Read the NIST announcement"
+    },
+    {
+      "cat": "news",
+      "source": "Microsoft Threat Intelligence",
+      "date": "2026-12-08",
+      "title": "Fake CAPTCHA pages install the OpenCode AI agent and use plain-language prompts to steal browser cookies",
+      "tldr": "Microsoft found a campaign aimed at cryptocurrency users that tricks them into pasting a command, which installs a fake PDF Viewer browser extension and the real OpenCode agent. The attackers then prompt the agent to collect Chrome and Edge cookie files and upload them, and an hourly task reinstalls everything.",
+      "smb": "Tell staff never to paste commands from a verification page, block unapproved browser extensions, and allow AI agent tools only on machines you approved.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "link_label": "Read the Microsoft research"
+    },
+    {
+      "cat": "voices",
+      "source": "Bruce Schneier, Schneier on Security",
+      "date": "2026-12-10",
+      "title": "Schneier flags Character.ai's plan to sell millions of chat transcripts in bankruptcy",
+      "tldr": "Bruce Schneier noted that Character.ai, now in bankruptcy, wants to sell millions of user chat transcripts, and a group of state attorneys general is suing to stop it. He points out that personal data being treated as a sellable asset in bankruptcy has happened before.",
+      "smb": "Read the data and bankruptcy terms of every AI chat tool your staff use, and keep customer details out of tools that could sell or transfer transcripts.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "link_label": "Read Schneier's post"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on Unit 42 research",
