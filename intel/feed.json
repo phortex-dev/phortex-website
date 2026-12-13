@@ -1,15 +1,45 @@
 {
   "updated": "2026-12-13",
   "threat_of_the_week": {
-    "source": "StepSecurity, on Pipedream",
-    "date": "2026-12-06",
-    "title": "Pipedream, which stores API keys for thousands of apps and AI agents, was breached and taken offline",
-    "tldr": "An attacker copied code from Pipedream's development environment on December 2, then abused a workspace invitation flaw to steal stored API keys and make calls for some customers' users. Perplexity spotted the misuse, and Pipedream shut its whole service down on December 4.",
-    "smb": "Rotate every API key you stored in Pipedream or similar connector services and check each provider's logs since December 2.",
-    "url": "https://www.stepsecurity.io/blog/pipedream-security-incident",
-    "link_label": "Read the StepSecurity analysis"
+    "source": "CNN, via Yahoo News",
+    "date": "2026-12-12",
+    "title": "Suspected AI-assisted attacks knock several states' unemployment sites offline; Maryland declares an emergency",
+    "tldr": "At least 17 states were reportedly targeted, and unemployment sites in nine, including Maryland, Texas and New Jersey, went down or were restricted. Maryland declared a state of emergency after its BEACON system was hit through a new Windows server flaw, and a federal criminal investigation is under way.",
+    "smb": "Patch internet-facing Windows servers quickly and set an alert for any change to payroll or bank details in your HR and payment systems.",
+    "url": "https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html",
+    "link_label": "Read the CNN report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Help Net Security, on Tracebit research",
+      "date": "2026-12-11",
+      "title": "Tracebit: planting decoy games in a cloud account slowed AI attack agents and exposed them",
+      "tldr": "Tracebit gave seven AI attack agents two hours in a deliberately weak AWS account that also held retro games offering a decoy credential as the prize. With the games present the agents finished 21% fewer objectives, took 2.7 times longer, and many still used the decoy, which raised an alert.",
+      "smb": "Place a few decoy credentials in your cloud accounts and file shares that alert you the moment anyone tries to use them.",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "voices",
+      "source": "Bruce Schneier, Schneier on Security",
+      "date": "2026-12-09",
+      "title": "Schneier: AI cryptography breaks are a reason to make encryption easy to swap, not to panic",
+      "tldr": "In an essay first run by The Guardian, Bruce Schneier argues that the recent AI-found attacks on encryption are still theoretical, and that the real weakness is how slowly organisations replace old algorithms. He adds that AI-assisted hacking of ordinary software and people is the bigger near-term risk.",
+      "smb": "List where your business relies on encryption, such as VPNs, certificates and backups, and ask each vendor how quickly they can switch algorithms.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "link_label": "Read the essay"
+    },
+    {
+      "cat": "news",
+      "source": "StepSecurity, on Pipedream",
+      "date": "2026-12-06",
+      "title": "Pipedream, which stores API keys for thousands of apps and AI agents, was breached and taken offline",
+      "tldr": "An attacker copied code from Pipedream's development environment on December 2, then abused a workspace invitation flaw to steal stored API keys and make calls for some customers' users. Perplexity spotted the misuse, and Pipedream shut its whole service down on December 4.",
+      "smb": "Rotate every API key you stored in Pipedream or similar connector services and check each provider's logs since December 2.",
+      "url": "https://www.stepsecurity.io/blog/pipedream-security-incident",
+      "link_label": "Read the StepSecurity analysis"
+    },
     {
       "cat": "news",
       "source": "The Hacker News",
