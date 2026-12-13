@@ -13,6 +13,16 @@
     },
     {
       "date": "2026-12-13",
+      "title": "Attackers are targeting a newly patched Palo Alto firewall SAML flaw",
+      "why": "Palo Alto Networks says attackers are trying to exploit an 8.3-rated flaw in PAN-OS firewalls and Panorama that use SAML sign-in. It can crash firewalls into maintenance mode. CISA added it to its exploited list.",
+      "action": "Install the December PAN-OS fix for your version. Until then, remove SAML from GlobalProtect and admin sign-in, and limit the management interface to trusted IPs.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "heat": 4,
+      "cat": "vpn"
+    },
+    {
+      "date": "2026-12-13",
       "title": "Attackers are exploiting a 9.6-rated FortiManager and FortiAnalyzer flaw",
       "why": "Fortinet says an authentication flaw in the admin interface of FortiManager and FortiAnalyzer, including Cloud versions, lets attackers run commands without signing in. CISA added it to its exploited list.",
       "action": "Upgrade FortiManager and FortiAnalyzer to 7.6.9 or 8.0.3, limit the admin interface to trusted IPs, and check for the file /tmp/a_auth_keys.bak.",
@@ -43,23 +53,13 @@
     },
     {
       "date": "2026-12-13",
-      "title": "Citrix fixes six critical NetScaler flaws that could allow remote code execution",
-      "why": "Citrix patched six flaws rated 9.3 to 9.4 in NetScaler ADC, Gateway, SVM and Console. It reports no attacks yet, but NetScaler devices are a frequent target.",
-      "action": "Upgrade NetScaler ADC and Gateway to 14.1-73.64 or 13.1-64.43 or later, and NetScaler Console to 14.1-74.36 or later.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "title": "Exposed ransomware server shows 238 FortiGate firewalls with hidden admin accounts",
+      "why": "Researchers found a ransomware crew's server holding configs and passwords from 238 hacked FortiGate firewalls in 27 countries. Many had backdoor admins such as \"forticloud-sync\" that daily automations restored.",
+      "action": "Check FortiGate admin accounts and Automation Stitches for unknown entries. If you find any, rebuild the device and change admin, VPN and LDAP passwords.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
       "heat": 3,
-      "cat": "vpn"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "Hidden Chrome extension rewrites bank transfers to send money to criminals",
-      "why": "A malware kit called WalletLink installs a fake browser extension on Windows that swaps the payee during online banking and hides the change. It targets personal and business accounts at 14 banks in Italy and Germany.",
-      "action": "Confirm new or changed payee details by phone before paying, show file extensions in Windows, and treat invoice emails with script attachments as suspect.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "heat": 3,
-      "cat": "malware"
+      "cat": "ransomware"
     },
     {
       "date": "2026-12-08",
