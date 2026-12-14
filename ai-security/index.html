@@ -63,9 +63,44 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>55</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>5</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Attackers exploit a Vite dev server flaw to steal AI provider keys and Claude and Codex logins</h3>
+        <p class="intel-tldr">Attackers are exploiting CVE-2026-140097, a critical flaw in the Vite web development server, from more than 700 addresses, and CISA added it to its exploited list on December 11. Researchers say they hunt for AI provider keys, Claude and Codex credential files and cloud tokens, then plant a backdoor.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Update Vite to a fixed release, keep dev servers off the internet, and rotate AI and cloud keys on any machine that ran an exposed one.</div>
+        <a class="intel-link" href="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Dark Reading, on Air Security research &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">AI Hulud worm hides a credential stealer in Claude Code, Gemini CLI and Cursor config files</h3>
+        <p class="intel-tldr">Air Security found a Shai-Hulud-style worm that planted poisoned agent settings in more than 400 GitHub repositories across about 50 hijacked accounts, 345 of them in one 44-minute burst. Opening a poisoned folder in an AI coding tool can start a loader that steals secrets and spreads to more repositories.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Turn off auto-run hooks and tasks in AI coding tools, and require approval before an agent runs anything from a repository your team has not reviewed.</div>
+        <a class="intel-link" href="https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents" target="_blank" rel="noopener noreferrer">Read the Dark Reading story &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">An AI attack framework backdoored about 80 US government servers through NemesIIS in under 13 hours</h3>
+        <p class="intel-tldr">Infrawatch says a likely Chinese-speaking actor used the Artex AI pentest framework to plant web shells on servers at 65 federal, state and local bodies via the NemesIIS flaw. Huntress counts more than 3,000 affected organizations, and ransomware gangs are now using the same bug.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Find every internet-facing IIS or ASP.NET server, patch and restart it, then check it for web shells, because patching does not remove an intruder.</div>
+        <a class="intel-link" href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on an AP report &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">White House orders a federal cyber review as AI-fueled attacks hit state systems</h3>
+        <p class="intel-tldr">After attacks took down payroll and unemployment systems in more than a dozen states, President Trump signed a memo ordering a review of civilian agencies and basic security rules for states that get some federal grants. It also tells agencies to use advanced AI for defense and urges firms to share threat information.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Expect stricter security terms in government grants and contracts, and check now that you have MFA, tested backups and a patch plan.</div>
+        <a class="intel-link" href="https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Daniel Miessler, Unsupervised Learning &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Miessler hears that some breached companies are being turned away by incident responders</h3>
+        <p class="intel-tldr">In his weekly newsletter, Daniel Miessler says the wave of AI-driven intrusions is real and passes on Dave Kennedy&#x27;s report that some victims cannot get incident response help because responders are full. He also doubts that the Artex framework is behind every attack it is blamed for.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Sign an incident response retainer or agree a call-out plan with your IT provider now, before you need one.</div>
+        <a class="intel-link" href="https://newsletter.danielmiessler.com/p/unsupervised-learning-no-553-10ff29f2b7c7a3bf" target="_blank" rel="noopener noreferrer">Read the newsletter &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Security Affairs, on Anthropic &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Anthropic raises its risk rating for AI that helps build the next AI and delays its next training run</h3>
@@ -79,6 +114,13 @@
         <p class="intel-tldr">At least 17 states were reportedly targeted, and unemployment sites in nine, including Maryland, Texas and New Jersey, went down or were restricted. Maryland declared a state of emergency after its BEACON system was hit through a new Windows server flaw, and a federal criminal investigation is under way.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing Windows servers quickly and set an alert for any change to payroll or bank details in your HR and payment systems.</div>
         <a class="intel-link" href="https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html" target="_blank" rel="noopener noreferrer">Read the CNN report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>PostHog &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">PostHog: an MCP server bug opened the door to 329 stolen AI provider keys</h3>
+        <p class="intel-tldr">Analytics company PostHog says an attacker chained a bug in its MCP server with an old SQL injection flaw to reach internal systems between December 6 and 8. The attacker took 329 OpenAI, Anthropic, Google and other AI keys, many of them pasted by customers into prompts, queries and AI traces.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep API keys out of prompts, logs and AI traces, and rotate any key that has ever been pasted into an analytics or observability tool.</div>
+        <a class="intel-link" href="https://posthog.com/blog/posthog-attack-dec-2026" target="_blank" rel="noopener noreferrer">Read PostHog&#x27;s write-up &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Tracebit research &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></div>
@@ -443,48 +485,6 @@
         <p class="intel-tldr">Unit 42 found four Microsoft Store apps, three authenticators and an AI image upscaler, that worked as advertised while installing a backdoor that tried to switch off Defender scanning. They were listed from September to November and pushed through ads and search results; Microsoft has removed them.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Check staff laptops for Velora Auth, Vespera Auth, 2FA Code Engine or Ascalora, and re-enroll any accounts they held in a trusted authenticator.</div>
         <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>CyberScoop, on the FBI &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">FBI starts Countershift, a 90-day campaign on containing fast AI-assisted break-ins</h3>
-        <p class="intel-tldr">The FBI launched Countershift after warning that attackers using the ARTEX AI tool went from first contact to admin access in under three hours. The campaign covers stolen credentials, tampered updates, impersonation, AI tools wired into sensitive systems and outages that knock out recovery.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Decide now who in your company may disconnect a hacked account or system without waiting for approval, and give them the access to do it.</div>
-        <a class="intel-link" href="https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/" target="_blank" rel="noopener noreferrer">Read the CyberScoop report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Endor Labs research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">ARTEX AI pentest agent could be hijacked by the site it scans, exposing other clients&#x27; credentials</h3>
-        <p class="intel-tldr">Endor Labs showed that one hidden sentence on a target web page made the ARTEX penetration-testing agent run shell commands, read another client&#x27;s stored credentials and plant code for later scans. BaaRai fixed it in version 0.7.1; users should also clear the shared work folder and rotate credentials.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask any security firm that tests your systems with AI agents how it isolates each client&#x27;s data and credentials between engagements.</div>
-        <a class="intel-link" href="https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58" target="_blank" rel="noopener noreferrer">Read the Endor Labs analysis &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Anthropic research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Claude helped find a theoretical quantum attack on the math behind ML-KEM and ML-DSA</h3>
-        <p class="intel-tldr">Anthropic&#x27;s unreleased Claude models helped produce a quantum algorithm against some lattice problems that underpin the new post-quantum standards. Independent cryptographers say it is far from practical and does not weaken systems in use today, but they urge hybrid designs that can swap algorithms quickly.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep your post-quantum plans on track and ask your VPN, TLS and software vendors whether they support hybrid key exchange that can be updated without a rebuild.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Google and Anthropic research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Google and Anthropic AI tools both found an 18-year-old network boot flaw that can bypass Secure Boot</h3>
-        <p class="intel-tldr">AI review tools at Google and Anthropic separately found CVE-2026-97631, a critical bug in the EDK II code that many PC and server makers use for UEFI firmware. An attacker on the same network can crash or take over a machine while it boots over the network, and firmware fixes are still rolling out slowly.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Disable network boot (PXE) on any PC or server that does not need it, and install the latest BIOS update from your hardware maker.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on JFrog research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Over 3,500 Hugging Face Spaces push fake game cheats that install a password stealer</h3>
-        <p class="intel-tldr">JFrog found thousands of Hugging Face Spaces and GitHub projects, boosted with traded stars, that lure people to fake download pages for game cheats. The pages trick visitors into pasting a command into Windows Run, which installs malware that steals browser passwords, cookies and game sessions.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Tell staff never to paste a command from a website into Windows Run or PowerShell, and block that path with application control on company PCs.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on NebuSec, Baldur and Café research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Researchers show the ARTEX AI attack tool can be taken over by the very systems it scans</h3>
-        <p class="intel-tldr">Three research groups found that decoy services can make the ARTEX attack agent run planted code inside its own container, where the operator&#x27;s model keys and passwords sit. NebuSec&#x27;s decoys reached code execution in 33 of 36 lab runs, though none of the teams escaped to the host machine.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Run any AI agent you use for testing or automation in a throwaway container with no saved keys, and set its scope limits outside the model.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

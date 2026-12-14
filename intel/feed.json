@@ -12,6 +12,66 @@
   "items": [
     {
       "cat": "news",
+      "source": "SecurityWeek",
+      "date": "2026-12-14",
+      "title": "Attackers exploit a Vite dev server flaw to steal AI provider keys and Claude and Codex logins",
+      "tldr": "Attackers are exploiting CVE-2026-140097, a critical flaw in the Vite web development server, from more than 700 addresses, and CISA added it to its exploited list on December 11. Researchers say they hunt for AI provider keys, Claude and Codex credential files and cloud tokens, then plant a backdoor.",
+      "smb": "Update Vite to a fixed release, keep dev servers off the internet, and rotate AI and cloud keys on any machine that ran an exposed one.",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "Dark Reading, on Air Security research",
+      "date": "2026-12-14",
+      "title": "AI Hulud worm hides a credential stealer in Claude Code, Gemini CLI and Cursor config files",
+      "tldr": "Air Security found a Shai-Hulud-style worm that planted poisoned agent settings in more than 400 GitHub repositories across about 50 hijacked accounts, 345 of them in one 44-minute burst. Opening a poisoned folder in an AI coding tool can start a loader that steals secrets and spreads to more repositories.",
+      "smb": "Turn off auto-run hooks and tasks in AI coding tools, and require approval before an agent runs anything from a repository your team has not reviewed.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "link_label": "Read the Dark Reading story"
+    },
+    {
+      "cat": "news",
+      "source": "PostHog",
+      "date": "2026-12-11",
+      "title": "PostHog: an MCP server bug opened the door to 329 stolen AI provider keys",
+      "tldr": "Analytics company PostHog says an attacker chained a bug in its MCP server with an old SQL injection flaw to reach internal systems between December 6 and 8. The attacker took 329 OpenAI, Anthropic, Google and other AI keys, many of them pasted by customers into prompts, queries and AI traces.",
+      "smb": "Keep API keys out of prompts, logs and AI traces, and rotate any key that has ever been pasted into an analytics or observability tool.",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "link_label": "Read PostHog's write-up"
+    },
+    {
+      "cat": "news",
+      "source": "SecurityWeek",
+      "date": "2026-12-14",
+      "title": "An AI attack framework backdoored about 80 US government servers through NemesIIS in under 13 hours",
+      "tldr": "Infrawatch says a likely Chinese-speaking actor used the Artex AI pentest framework to plant web shells on servers at 65 federal, state and local bodies via the NemesIIS flaw. Huntress counts more than 3,000 affected organizations, and ransomware gangs are now using the same bug.",
+      "smb": "Find every internet-facing IIS or ASP.NET server, patch and restart it, then check it for web shells, because patching does not remove an intruder.",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "SecurityWeek, on an AP report",
+      "date": "2026-12-14",
+      "title": "White House orders a federal cyber review as AI-fueled attacks hit state systems",
+      "tldr": "After attacks took down payroll and unemployment systems in more than a dozen states, President Trump signed a memo ordering a review of civilian agencies and basic security rules for states that get some federal grants. It also tells agencies to use advanced AI for defense and urges firms to share threat information.",
+      "smb": "Expect stricter security terms in government grants and contracts, and check now that you have MFA, tested backups and a patch plan.",
+      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "link_label": "Read the story"
+    },
+    {
+      "cat": "voices",
+      "source": "Daniel Miessler, Unsupervised Learning",
+      "date": "2026-12-12",
+      "title": "Miessler hears that some breached companies are being turned away by incident responders",
+      "tldr": "In his weekly newsletter, Daniel Miessler says the wave of AI-driven intrusions is real and passes on Dave Kennedy's report that some victims cannot get incident response help because responders are full. He also doubts that the Artex framework is behind every attack it is blamed for.",
+      "smb": "Sign an incident response retainer or agree a call-out plan with your IT provider now, before you need one.",
+      "url": "https://newsletter.danielmiessler.com/p/unsupervised-learning-no-553-10ff29f2b7c7a3bf",
+      "link_label": "Read the newsletter"
+    },
+    {
+      "cat": "news",
       "source": "Bitdefender",
       "date": "2026-12-10",
       "title": "Bitdefender: AI attack agents took over hacked IIS servers within hours of the first NemesIIS exploits",
