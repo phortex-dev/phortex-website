@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 13, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 14, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -49,11 +49,11 @@
   <div class="container">
     <div class="eyebrow">Threat of the week</div>
     <article class="card intel-threat" style="margin-top:1.25rem; max-width:860px;">
-      <div class="intel-meta"><span>CNN, via Yahoo News &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
-      <h2 class="heading-md intel-title">Suspected AI-assisted attacks knock several states&#x27; unemployment sites offline; Maryland declares an emergency</h2>
-      <p class="intel-tldr">At least 17 states were reportedly targeted, and unemployment sites in nine, including Maryland, Texas and New Jersey, went down or were restricted. Maryland declared a state of emergency after its BEACON system was hit through a new Windows server flaw, and a federal criminal investigation is under way.</p>
-      <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing Windows servers quickly and set an alert for any change to payroll or bank details in your HR and payment systems.</div>
-      <a class="intel-link" href="https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html" target="_blank" rel="noopener noreferrer">Read the CNN report &rarr;</a>
+      <div class="intel-meta"><span>Help Net Security, on Socket research &middot; <time datetime="2026-12-09">Dec 9, 2026</time></span></div>
+      <h2 class="heading-md intel-title">Fake GitHub projects spread a stealer that takes whole Claude, Codex and Gemini settings folders</h2>
+      <p class="intel-tldr">Socket found more than 3,500 malicious GitHub repositories across 350-plus accounts, most posted in a 22-hour burst after months of staging. Posing as cracked tools, game cheats and AI apps, they install a Windows stealer that takes browser and wallet data plus whole AI coding tool folders, which can hold API keys.</p>
+      <div class="intel-smb"><span>SMB takeaway</span>Block cracked software and game tools on work PCs, and rotate AI tool API keys and tokens on any machine that ran an unknown download.</div>
+      <a class="intel-link" href="https://helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
     </article>
   </div>
 </section>
@@ -63,9 +63,23 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>55</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>5</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Security Affairs, on Anthropic &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Anthropic raises its risk rating for AI that helps build the next AI and delays its next training run</h3>
+        <p class="intel-tldr">Anthropic now rates the catastrophic risk from using its models to build their successors as uncertain, up from low in August, and says its newest model is harder to predict. It delayed training its next model to January to tighten security and barred customers from using its models to build code-breaking methods.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask each AI vendor you rely on for its latest risk report and record any limits it puts on how your team may use its models.</div>
+        <a class="intel-link" href="https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html" target="_blank" rel="noopener noreferrer">Read the Security Affairs report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>CNN, via Yahoo News &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Suspected AI-assisted attacks knock several states&#x27; unemployment sites offline; Maryland declares an emergency</h3>
+        <p class="intel-tldr">At least 17 states were reportedly targeted, and unemployment sites in nine, including Maryland, Texas and New Jersey, went down or were restricted. Maryland declared a state of emergency after its BEACON system was hit through a new Windows server flaw, and a federal criminal investigation is under way.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing Windows servers quickly and set an alert for any change to payroll or bank details in your HR and payment systems.</div>
+        <a class="intel-link" href="https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html" target="_blank" rel="noopener noreferrer">Read the CNN report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Tracebit research &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Tracebit: planting decoy games in a cloud account slowed AI attack agents and exposed them</h3>
@@ -79,6 +93,20 @@
         <p class="intel-tldr">A researcher found that GitLab work-item pages carry a block of agent instructions that people cannot see, including a link to a file GitLab can change at any time, and it cannot be switched off. GitLab has merged softer wording, but self-managed servers will only get it in a later release, and no abuse has been seen.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Run your coding agents with read-only access by default and require a person to approve any write, push or command they suggest after reading web or issue pages.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Bitdefender &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Bitdefender: AI attack agents took over hacked IIS servers within hours of the first NemesIIS exploits</h3>
+        <p class="intel-tldr">Bitdefender studied 655 organizations hit through the critical NemesIIS flaw in Microsoft&#x27;s IIS web server and saw suspected AI-agent activity at about one in seven, most of them in Europe. The agents set up remote access and persistence within hours, but they also repeated steps and made mistakes.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch IIS servers now, then rotate ASP.NET machine keys and check exposed servers for new scheduled tasks and startup entries.</div>
+        <a class="intel-link" href="https://www.bitdefender.com/en-au/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours" target="_blank" rel="noopener noreferrer">Read Bitdefender&#x27;s analysis &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on F5 &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">F5 says attackers are exploiting a flaw in its AI Guardrails product to reach internal services</h3>
+        <p class="intel-tldr">F5 patched CVE-2026-144435, a server-side request forgery flaw in AI Guardrails that lets someone with admin access to the appliance reach internal web services, and says it is being exploited. It works only when private-network requests are enabled, and CISA has added it to its exploited-flaws list.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>If you run F5 AI Guardrails, apply the fix, keep private-network requests switched off, and limit who can sign in to its admin interface.</div>
+        <a class="intel-link" href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="voices">
         <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier, Schneier on Security &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
@@ -205,6 +233,13 @@
         <p class="intel-tldr">Reuters reports the NSA has shared draft rules with AI companies that could require security clearances for staff doing sensitive cryptography work and give the agency early sight of major findings. Google, OpenAI and Anthropic have reportedly paused such research at its request.</p>
         <div class="intel-smb"><span>SMB takeaway</span>List the systems and vendors you rely on for encryption, and ask each one when they plan to support post-quantum algorithms.</div>
         <a class="intel-link" href="https://www.yahoo.com/news/politics/articles/us-nsa-weighs-sweeping-restrictions-213901050.html" target="_blank" rel="noopener noreferrer">Read the Reuters report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>ComplexDiscovery &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">A Kansas court ruled that letting a desktop AI agent read a confidential folder counted as sharing it</h3>
+        <p class="intel-tldr">In Airbnb v. Tillman, a federal magistrate judge found a defendant broke a protective order by pointing a Codex desktop workspace at a local folder holding Airbnb&#x27;s confidential files, even though nothing was uploaded. He is barred from using AI tools on that material and must cover Airbnb&#x27;s costs for the motion.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep confidential client and legal files out of folders your AI desktop agents can open, and state in NDAs whether agent access counts as sharing.</div>
+        <a class="intel-link" href="https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/" target="_blank" rel="noopener noreferrer">Read the ComplexDiscovery article &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on the FBI and CISA &middot; <time datetime="2026-12-05">Dec 5, 2026</time></span></div>
@@ -450,41 +485,6 @@
         <p class="intel-tldr">Three research groups found that decoy services can make the ARTEX attack agent run planted code inside its own container, where the operator&#x27;s model keys and passwords sit. NebuSec&#x27;s decoys reached code execution in 33 of 36 lab runs, though none of the teams escaped to the host machine.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Run any AI agent you use for testing or automation in a throwaway container with no saved keys, and set its scope limits outside the model.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Endor Labs research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Docker Sandboxes flaw let an updated AI agent kit send developers&#x27; real API keys to an attacker</h3>
-        <p class="intel-tldr">Endor Labs found that once a developer approved a third-party agent kit in Docker Sandboxes, a later kit update could ship their Anthropic, OpenAI or GitHub key to any server without asking again (CVE-2026-136998). Docker fixed it in version 0.55.0; no attacks have been reported.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Update Docker Sandboxes to 0.55.0 or later, remove third-party kit bindings you don&#x27;t need, and rotate keys behind any kit that changed after you approved it.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier and Sanders propose a three-part plan for AI rules: curb big tech, build public AI, give people a say</h3>
-        <p class="intel-tldr">Bruce Schneier and Nathan Sanders set out a plan that limits single companies from owning the whole AI stack, funds publicly overseen AI models, and gives voters and workers a say. It also calls for disclosure of AI use and for holding companies liable when AI causes harm.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List where your business uses AI in decisions about customers or staff, and tell those people plainly when and how it is used.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on a CISA alert &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">CISA says AI attack agents such as ARTEX and Cairn are now hitting US agencies and infrastructure</h3>
-        <p class="intel-tldr">CISA warned that attackers are using LLM-driven attack frameworks, including ARTEX, Cairn, PentAGI and HexStrike, against federal, state and local governments and critical infrastructure. It says the tools bring no new tricks but let attackers move faster and reach more targets.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Patch or unplug your riskiest internet-facing devices first, then move staff to phishing-resistant MFA and trim admin rights to what each role needs.</div>
-        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Associated Press, via The Hill &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Canada finds suspected AI-assisted intrusions on government networks and may take services offline</h3>
-        <p class="intel-tldr">The Government of Canada said it found weeks of unauthorized activity on its networks that appears to involve AI tools, including a breach of an export-permit system that was shut down and later restored. Some public sites may go offline briefly while patches are installed.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Prepare a short plan for taking a breached web service offline quickly, including who decides, how customers are told and how it is restored.</div>
-        <a class="intel-link" href="https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/" target="_blank" rel="noopener noreferrer">Read the AP report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>IT-Connect, on CloudSEK research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">React2Keys: automated campaign used an old Next.js flaw to steal over 50,000 secrets, including AI keys</h3>
-        <p class="intel-tldr">CloudSEK says a ten-day campaign in November exploited the React2Shell flaw in unpatched Next.js servers and took cloud, database, payment and AI service keys from about 400 organizations. Stolen AI logins were then used to run requests billed to the victims.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Update React and Next.js, then rotate every key stored on any server that was unpatched, since stolen keys keep working after the patch.</div>
-        <a class="intel-link" href="https://www.it-connect.tech/react2keys-ai-powered-campaign-exploits-react2shell-to-steal-50000-secrets/" target="_blank" rel="noopener noreferrer">Read the IT-Connect report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

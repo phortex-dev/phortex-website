@@ -1,15 +1,65 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "threat_of_the_week": {
-    "source": "CNN, via Yahoo News",
-    "date": "2026-12-12",
-    "title": "Suspected AI-assisted attacks knock several states' unemployment sites offline; Maryland declares an emergency",
-    "tldr": "At least 17 states were reportedly targeted, and unemployment sites in nine, including Maryland, Texas and New Jersey, went down or were restricted. Maryland declared a state of emergency after its BEACON system was hit through a new Windows server flaw, and a federal criminal investigation is under way.",
-    "smb": "Patch internet-facing Windows servers quickly and set an alert for any change to payroll or bank details in your HR and payment systems.",
-    "url": "https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html",
-    "link_label": "Read the CNN report"
+    "source": "Help Net Security, on Socket research",
+    "date": "2026-12-09",
+    "title": "Fake GitHub projects spread a stealer that takes whole Claude, Codex and Gemini settings folders",
+    "tldr": "Socket found more than 3,500 malicious GitHub repositories across 350-plus accounts, most posted in a 22-hour burst after months of staging. Posing as cracked tools, game cheats and AI apps, they install a Windows stealer that takes browser and wallet data plus whole AI coding tool folders, which can hold API keys.",
+    "smb": "Block cracked software and game tools on work PCs, and rotate AI tool API keys and tokens on any machine that ran an unknown download.",
+    "url": "https://helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer",
+    "link_label": "Read the Help Net Security report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Bitdefender",
+      "date": "2026-12-10",
+      "title": "Bitdefender: AI attack agents took over hacked IIS servers within hours of the first NemesIIS exploits",
+      "tldr": "Bitdefender studied 655 organizations hit through the critical NemesIIS flaw in Microsoft's IIS web server and saw suspected AI-agent activity at about one in seven, most of them in Europe. The agents set up remote access and persistence within hours, but they also repeated steps and made mistakes.",
+      "smb": "Patch IIS servers now, then rotate ASP.NET machine keys and check exposed servers for new scheduled tasks and startup entries.",
+      "url": "https://www.bitdefender.com/en-au/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours",
+      "link_label": "Read Bitdefender's analysis"
+    },
+    {
+      "cat": "news",
+      "source": "SecurityWeek, on F5",
+      "date": "2026-12-10",
+      "title": "F5 says attackers are exploiting a flaw in its AI Guardrails product to reach internal services",
+      "tldr": "F5 patched CVE-2026-144435, a server-side request forgery flaw in AI Guardrails that lets someone with admin access to the appliance reach internal web services, and says it is being exploited. It works only when private-network requests are enabled, and CISA has added it to its exploited-flaws list.",
+      "smb": "If you run F5 AI Guardrails, apply the fix, keep private-network requests switched off, and limit who can sign in to its admin interface.",
+      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "ComplexDiscovery",
+      "date": "2026-12-05",
+      "title": "A Kansas court ruled that letting a desktop AI agent read a confidential folder counted as sharing it",
+      "tldr": "In Airbnb v. Tillman, a federal magistrate judge found a defendant broke a protective order by pointing a Codex desktop workspace at a local folder holding Airbnb's confidential files, even though nothing was uploaded. He is barred from using AI tools on that material and must cover Airbnb's costs for the motion.",
+      "smb": "Keep confidential client and legal files out of folders your AI desktop agents can open, and state in NDAs whether agent access counts as sharing.",
+      "url": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/",
+      "link_label": "Read the ComplexDiscovery article"
+    },
+    {
+      "cat": "news",
+      "source": "Security Affairs, on Anthropic",
+      "date": "2026-12-12",
+      "title": "Anthropic raises its risk rating for AI that helps build the next AI and delays its next training run",
+      "tldr": "Anthropic now rates the catastrophic risk from using its models to build their successors as uncertain, up from low in August, and says its newest model is harder to predict. It delayed training its next model to January to tighten security and barred customers from using its models to build code-breaking methods.",
+      "smb": "Ask each AI vendor you rely on for its latest risk report and record any limits it puts on how your team may use its models.",
+      "url": "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html",
+      "link_label": "Read the Security Affairs report"
+    },
+    {
+      "cat": "news",
+      "source": "CNN, via Yahoo News",
+      "date": "2026-12-12",
+      "title": "Suspected AI-assisted attacks knock several states' unemployment sites offline; Maryland declares an emergency",
+      "tldr": "At least 17 states were reportedly targeted, and unemployment sites in nine, including Maryland, Texas and New Jersey, went down or were restricted. Maryland declared a state of emergency after its BEACON system was hit through a new Windows server flaw, and a federal criminal investigation is under way.",
+      "smb": "Patch internet-facing Windows servers quickly and set an alert for any change to payroll or bank details in your HR and payment systems.",
+      "url": "https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html",
+      "link_label": "Read the CNN report"
+    },
     {
       "cat": "news",
       "source": "Help Net Security, on Tracebit research",
