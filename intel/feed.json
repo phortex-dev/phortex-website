@@ -11,6 +11,56 @@
   },
   "items": [
     {
+      "cat": "news",
+      "source": "Symantec Threat Hunter Team",
+      "date": "2026-12-15",
+      "title": "Symantec: AI-written scripts now show up in ransomware, card theft and stock exchange intrusions",
+      "tldr": "Symantec describes 2026 break-ins at two US retailers, a US web services provider, an African stock exchange and others where command speed and style point to AI help. The methods were mostly familiar, and in most cases a person still appeared to be directing the work.",
+      "smb": "Set alerts for web servers that launch PowerShell or command shells, and decide now who can take a server offline after hours.",
+      "url": "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
+      "link_label": "Read the Symantec research"
+    },
+    {
+      "cat": "news",
+      "source": "OpenSourceMalware",
+      "date": "2026-12-15",
+      "title": "MIOU malware loader found in 1,381 GitHub projects, some posing as MCP servers for AI assistants",
+      "tldr": "OpenSourceMalware found the loader in fake crypto tools and in MCP servers aimed at Claude Desktop, Cursor and Cline users. On Windows it runs a stealer for browser, wallet and password manager files, and 98% of the projects were still online on December 14.",
+      "smb": "Keep a short approved list of MCP servers, and have someone check the publisher and code before anyone adds a new one.",
+      "url": "https://opensourcemalware.com/blog/miou-malware-fake-tools",
+      "link_label": "Read the research"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security, on CERT-EU",
+      "date": "2026-12-15",
+      "title": "CERT-EU releases Vigilo, a free AI tool that tests web apps and shows proof for what it finds",
+      "tldr": "The EU institutions' security team published an open-source tool whose AI agents review source code or probe a running web app, then back each finding with evidence. It is labelled experimental, has no published detection rate, and can still change data through ordinary form submissions.",
+      "smb": "Try it only on a non-production copy of an app you own, using test accounts, and have a person review each finding before acting.",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security, on Hack The Box",
+      "date": "2026-12-15",
+      "title": "Half of the most popular new hacking projects on GitHub now use AI or target it",
+      "tldr": "Hack The Box, a security training company, found that 50.8% of the top new offensive projects on GitHub in January to October 2026 used or targeted AI, up from 21.9% a year earlier. In a separate review of 6,055 security research publications, about 8% covered attacks on AI agents.",
+      "smb": "List every AI agent your team uses, with the tools and permissions each one has, and remove any access it does not need.",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "news",
+      "source": "NorForge",
+      "date": "2026-12-14",
+      "title": "Leaked backup shows an AI attack operation hunting for AI API keys and gift cards",
+      "tldr": "NorForge examined an exposed backup from an ARTEX attack server hidden behind what looked like an ordinary web shop. About a third of its 70 logged tasks sought AI model access or API keys and the rest sought gift cards and digital goods; the report names no victims.",
+      "smb": "Set a spending cap and usage alerts on every AI API key, and replace any key stored in website code or shared files.",
+      "url": "https://norforge.com/blog/camouflaged-artex",
+      "link_label": "Read the NorForge research"
+    },
+    {
       "cat": "voices",
       "source": "Bruce Schneier",
       "date": "2026-12-15",
