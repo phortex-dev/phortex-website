@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "Self-spreading worm is now breaking into Windows web servers through the NemesIIS flaw",
+      "why": "New since yesterday: ESET found a worm that scans for internet-facing IIS servers, breaks in through NemesIIS without a login and installs more malware. The US is among its preferred targets. The December Windows updates close the hole.",
+      "action": "Install the December updates on every IIS server and restart it, check for web shells, since patching does not remove them, and change credentials if you suspect a break-in.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html",
+      "heat": 5,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Phishing kit takes over Microsoft 365 accounts despite MFA and survives password resets",
+      "why": "Huntress tied the Hostile Harbor kit to over 2,890 logins at 265 organizations. It relays a real Microsoft sign-in, then adds its own authenticator about 18 seconds later. Lures often come from a trusted contact whose account was already hijacked.",
+      "action": "Check Microsoft 365 users for an authenticator named NO_DEVICE. If found, remove it, revoke sessions and reset the password. Move admins and finance staff to passkeys first.",
+      "source_name": "Huntress",
+      "source_url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+      "heat": 4,
+      "cat": "phishing"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Microsoft 365 flaw let scammers send emails as 100+ brands that passed security checks",
+      "why": "Guardio says a campaign that began in October abused Microsoft 365 mail routing to send what it estimates were tens of millions of fake emails posing as brands such as GitHub and Cisco. Microsoft deployed a fix on its side on December 6.",
+      "action": "Tell staff that a familiar sender address is not proof. Confirm payment, login and account requests by going to the company's site or calling a number you already have.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "heat": 4,
+      "cat": "phishing"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Microsoft confirms December's Windows 11 security update fails to install on some PCs",
+      "why": "Some Windows 11 PCs stop with error 0x800f081f while installing KB5135566, sometimes at 99%, which leaves them without December's security fixes. Microsoft is investigating and lists no workaround yet.",
+      "action": "Check update history on each Windows 11 PC for KB5135566. List any that failed, keep them off risky sites and public networks, and retry when Microsoft posts a fix.",
+      "source_name": "Microsoft Support",
+      "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+      "heat": 3,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Deloitte tells US employees their payroll data may have been exposed",
+      "why": "Deloitte found unauthorized access to payroll records in September and notified US staff on December 10. The data includes Social Security and bank account numbers. It has not said how many people are affected, and reports no client data involved.",
+      "action": "Limit payroll records to the few people who need them, require MFA on payroll systems, and delete old exports. Anyone who got a notice should freeze their credit.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Breach at payment firm APEXX exposes data on over 575,000 airline customers",
+      "why": "One supplier's breach reached customers of Ryanair, Jet2 and Virgin Atlantic. Ryanair's share, about 500,000 people, covers names, contact details and booking references, not payment data. APEXX has not said how attackers got in.",
+      "action": "List the vendors that hold your customer data, ask each how fast it would tell you about a breach, and stop sending any data they do not need.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "heat": 3,
+      "cat": "breach"
+    },
     {
       "date": "2026-12-14",
       "title": "NemesIIS attacks widen: Etherscan and 81 US government servers hacked via unpatched IIS",
