@@ -11,6 +11,15 @@
       "cat": "malware"
     },
     {
+      "title": "Second VMware vCenter login bypass is under attack; CISA gives agencies until Friday",
+      "why": "CISA confirmed attacks Tuesday on a vCenter flaw that Broadcom patched November 24, separate from the one exploited last month. In one case an attacker added an admin account and copied the key that signs logins, which patching does not undo.",
+      "action": "Update vCenter to 8.0 U3m, 9.0.2.0300 or 9.1.2, take it off the internet, and remove unknown admin accounts. If it was exposed before patching, replace its signing key.",
+      "source_name": "Hive Pro",
+      "source_url": "https://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
       "title": "Phishing kit takes over Microsoft 365 accounts despite MFA and survives password resets",
       "why": "Huntress tied the Hostile Harbor kit to over 2,890 logins at 265 organizations. It relays a real Microsoft sign-in, then adds its own authenticator about 18 seconds later. Lures often come from a trusted contact whose account was already hijacked.",
       "action": "Check Microsoft 365 users for an authenticator named NO_DEVICE. If found, remove it, revoke sessions and reset the password. Move admins and finance staff to passkeys first.",
@@ -29,6 +38,15 @@
       "cat": "phishing"
     },
     {
+      "title": "MetLife says a November attack exposed data in its US employee benefits portals",
+      "why": "MetLife told regulators Tuesday that certain data in its US Group Benefits portals was exposed in an incident found November 18. It has not said what data or how many people are affected, and says it knows of no fraudulent misuse so far.",
+      "action": "Ask your broker or MetLife contact whether your group is affected if you offer its benefits, and tell staff to reach MetLife through its website, not links in messages.",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
       "title": "Microsoft confirms December's Windows 11 security update fails to install on some PCs",
       "why": "Some Windows 11 PCs stop with error 0x800f081f while installing KB5135566, sometimes at 99%, which leaves them without December's security fixes. Microsoft is investigating and lists no workaround yet.",
       "action": "Check update history on each Windows 11 PC for KB5135566. List any that failed, keep them off risky sites and public networks, and retry when Microsoft posts a fix.",
@@ -36,24 +54,6 @@
       "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
       "heat": 3,
       "cat": "patch"
-    },
-    {
-      "title": "Deloitte tells US employees their payroll data may have been exposed",
-      "why": "Deloitte found unauthorized access to payroll records in September and notified US staff on December 10. The data includes Social Security and bank account numbers. It has not said how many people are affected, and reports no client data involved.",
-      "action": "Limit payroll records to the few people who need them, require MFA on payroll systems, and delete old exports. Anyone who got a notice should freeze their credit.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-      "heat": 3,
-      "cat": "breach"
-    },
-    {
-      "title": "Breach at payment firm APEXX exposes data on over 575,000 airline customers",
-      "why": "One supplier's breach reached customers of Ryanair, Jet2 and Virgin Atlantic. Ryanair's share, about 500,000 people, covers names, contact details and booking references, not payment data. APEXX has not said how attackers got in.",
-      "action": "List the vendors that hold your customer data, ask each how fast it would tell you about a breach, and stop sending any data they do not need.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
-      "heat": 3,
-      "cat": "breach"
     }
   ]
 }
