@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "threat_of_the_week": {
     "source": "Help Net Security, on Socket research",
     "date": "2026-12-09",
@@ -10,6 +10,66 @@
     "link_label": "Read the Help Net Security report"
   },
   "items": [
+    {
+      "cat": "voices",
+      "source": "Bruce Schneier",
+      "date": "2026-12-15",
+      "title": "Schneier: AI now lets almost anyone recover typing from a recording",
+      "tldr": "Bruce Schneier points to a Reddit post in which someone asked an OpenAI model to work out what was typed in a video. He notes that the technique itself is old, and that the change is how easy and widely available it has become.",
+      "smb": "Mute your microphone before typing passwords on calls, and use a password manager or passkeys so there is less to type.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "link_label": "Read the post"
+    },
+    {
+      "cat": "news",
+      "source": "Microsoft Security",
+      "date": "2026-12-14",
+      "title": "Hijacked DEUTZ engine software updates pushed password stealers to over 1,000 devices",
+      "tldr": "Attackers breached the update service for SerDia, an engine diagnostic tool from DEUTZ, and sent credential-stealing scripts to devices at hundreds of companies from December 2. Microsoft thinks an AI attack framework was likely involved, but says its evidence does not prove an agent ran the operation.",
+      "smb": "Block the SerDia updater until DEUTZ confirms a clean release, and reset passwords, keys and sessions on any PC that received the bad update.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "link_label": "Read the Microsoft analysis"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-14",
+      "title": "Official Zotero MCP server release was hijacked to deliver Windows and macOS malware",
+      "tldr": "Attackers used a maintainer's stolen credentials on December 10 to publish a tainted version 0.18.1 of zotero-mcp-server, a package with over 10,000 weekly downloads. The malware runs when an AI app starts the server, not when it is installed, and PyPI has since quarantined that version.",
+      "smb": "Go back to version 0.18.0, and from a clean device change every password and key that a computer running 0.18.1 could reach.",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "link_label": "Read the report"
+    },
+    {
+      "cat": "news",
+      "source": "HOL, on Modat and CERT.PT research",
+      "date": "2026-12-14",
+      "title": "An AI agent used old weaknesses to take 170,328 user records from a Portuguese public body",
+      "tldr": "Modat and Portugal's CERT.PT say a human-directed AI agent attacked four public bodies and a hosting provider between September 25 and October 8. The main victim had an outdated internet-facing server and an admin console with its factory password; some details of the break-in remain unproven.",
+      "smb": "List every system you expose to the internet, retire the ones that no longer get updates, and change any factory-set admin passwords.",
+      "url": "https://hol.org/blog/cyberstrikeai-portugal-public-sector",
+      "link_label": "Read the summary"
+    },
+    {
+      "cat": "news",
+      "source": "JPCERT/CC",
+      "date": "2026-12-14",
+      "title": "JPCERT/CC: servers behind AI-assisted attacks often go quiet within two to three days",
+      "tldr": "Japan's incident response center has tracked servers running AI attack frameworks against organizations worldwide since May. Victims usually notice after a day or two, often too late to study the live server, and since November attackers have hidden behind several VPNs and proxies.",
+      "smb": "Set up alerts that reach a person the same day, and do not rely on blocking known bad IP addresses as your main defense.",
+      "url": "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html",
+      "link_label": "Read the JPCERT/CC report"
+    },
+    {
+      "cat": "talk",
+      "source": "AI Magazine, on Black Hat Europe",
+      "date": "2026-12-10",
+      "title": "Black Hat Europe keynote recap: a well-behaved AI model is not the same as a secure one",
+      "tldr": "In her London keynote, Heidy Khlaaf of the AI Now Institute argued that training a model to behave well cannot guarantee security, because models still cannot reliably tell instructions from untrusted data. She called for fixed, proven controls around agents and for mapping how they could fail first.",
+      "smb": "Write down what each AI agent could break or leak, then remove open-ended command access before you rely on it.",
+      "url": "https://aimagazine.com/responsible-ai/articles/black-hat-europe-alignment-is-no-substitute-for-security",
+      "link_label": "Read the keynote recap"
+    },
     {
       "cat": "news",
       "source": "SecurityWeek",

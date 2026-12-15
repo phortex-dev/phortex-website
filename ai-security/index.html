@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 14, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 15, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,44 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>54</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>53</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>6</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier: AI now lets almost anyone recover typing from a recording</h3>
+        <p class="intel-tldr">Bruce Schneier points to a Reddit post in which someone asked an OpenAI model to work out what was typed in a video. He notes that the technique itself is old, and that the change is how easy and widely available it has become.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Mute your microphone before typing passwords on calls, and use a password manager or passkeys so there is less to type.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Microsoft Security &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Hijacked DEUTZ engine software updates pushed password stealers to over 1,000 devices</h3>
+        <p class="intel-tldr">Attackers breached the update service for SerDia, an engine diagnostic tool from DEUTZ, and sent credential-stealing scripts to devices at hundreds of companies from December 2. Microsoft thinks an AI attack framework was likely involved, but says its evidence does not prove an agent ran the operation.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Block the SerDia updater until DEUTZ confirms a clean release, and reset passwords, keys and sessions on any PC that received the bad update.</div>
+        <a class="intel-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" target="_blank" rel="noopener noreferrer">Read the Microsoft analysis &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Official Zotero MCP server release was hijacked to deliver Windows and macOS malware</h3>
+        <p class="intel-tldr">Attackers used a maintainer&#x27;s stolen credentials on December 10 to publish a tainted version 0.18.1 of zotero-mcp-server, a package with over 10,000 weekly downloads. The malware runs when an AI app starts the server, not when it is installed, and PyPI has since quarantined that version.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Go back to version 0.18.0, and from a clean device change every password and key that a computer running 0.18.1 could reach.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>HOL, on Modat and CERT.PT research &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">An AI agent used old weaknesses to take 170,328 user records from a Portuguese public body</h3>
+        <p class="intel-tldr">Modat and Portugal&#x27;s CERT.PT say a human-directed AI agent attacked four public bodies and a hosting provider between September 25 and October 8. The main victim had an outdated internet-facing server and an admin console with its factory password; some details of the break-in remain unproven.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List every system you expose to the internet, retire the ones that no longer get updates, and change any factory-set admin passwords.</div>
+        <a class="intel-link" href="https://hol.org/blog/cyberstrikeai-portugal-public-sector" target="_blank" rel="noopener noreferrer">Read the summary &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>JPCERT/CC &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">JPCERT/CC: servers behind AI-assisted attacks often go quiet within two to three days</h3>
+        <p class="intel-tldr">Japan&#x27;s incident response center has tracked servers running AI attack frameworks against organizations worldwide since May. Victims usually notice after a day or two, often too late to study the live server, and since November attackers have hidden behind several VPNs and proxies.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Set up alerts that reach a person the same day, and do not rely on blocking known bad IP addresses as your main defense.</div>
+        <a class="intel-link" href="https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html" target="_blank" rel="noopener noreferrer">Read the JPCERT/CC report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Attackers exploit a Vite dev server flaw to steal AI provider keys and Claude and Codex logins</h3>
@@ -135,6 +170,13 @@
         <p class="intel-tldr">A researcher found that GitLab work-item pages carry a block of agent instructions that people cannot see, including a link to a file GitLab can change at any time, and it cannot be switched off. GitLab has merged softer wording, but self-managed servers will only get it in a later release, and no abuse has been seen.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Run your coding agents with read-only access by default and require a person to approve any write, push or command they suggest after reading web or issue pages.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="talk">
+        <div class="intel-meta"><span class="tag">Talks</span><span>AI Magazine, on Black Hat Europe &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Black Hat Europe keynote recap: a well-behaved AI model is not the same as a secure one</h3>
+        <p class="intel-tldr">In her London keynote, Heidy Khlaaf of the AI Now Institute argued that training a model to behave well cannot guarantee security, because models still cannot reliably tell instructions from untrusted data. She called for fixed, proven controls around agents and for mapping how they could fail first.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write down what each AI agent could break or leak, then remove open-ended command access before you rely on it.</div>
+        <a class="intel-link" href="https://aimagazine.com/responsible-ai/articles/black-hat-europe-alignment-is-no-substitute-for-security" target="_blank" rel="noopener noreferrer">Read the keynote recap &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Bitdefender &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
@@ -443,48 +485,6 @@
         <p class="intel-tldr">SOCRadar found an exposed attacker server showing that the Strix and likely Cairn agent tools breached payment processors in Spain, the UK and a Russia-facing aggregator in late November. Entry came through an unpatched checkout widget, stolen logins with SQL injection, and leaked partner API keys.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Patch your checkout and payment plugins this week, turn on MFA for every admin login, and rotate any partner or payment API keys older than a year.</div>
         <a class="intel-link" href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/" target="_blank" rel="noopener noreferrer">Read the SOCRadar research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Microsoft research &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Microsoft: CyberStrikeAI-linked intruders spread through an ISP in 13 minutes using config-file passwords</h3>
-        <p class="intel-tldr">Microsoft traced a break-in at an unnamed internet provider to a CyberStrikeAI console; the intruders read subscriber records within minutes and reached three more servers in 13. They used database passwords from the web app&#x27;s config, and Microsoft says AI assisted but found no proof the attack ran on its own.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Move database passwords and API keys out of web app config files into a secrets manager, and rotate any that have sat in plain text.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Cyber Security News, on Salt Labs research &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Salt Labs: weak OAuth checks on three big platforms&#x27; AI connectors allowed one-click account takeover</h3>
-        <p class="intel-tldr">Salt Labs found that the MCP connectors of an unnamed collaboration platform, an ad platform and a payments provider let any app register itself and then obtain a token for a user&#x27;s account after a single click. The flaws were reported privately, and no exploitation in the wild has been reported.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Review the connected apps and AI integrations on your key business accounts and revoke any you do not recognise or no longer use.</div>
-        <a class="intel-link" href="https://cybersecuritynews.com/mcp-oauth-flaws/" target="_blank" rel="noopener noreferrer">Read the Cyber Security News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on the UK AI Security Institute &middot; <time datetime="2026-12-02">Dec 2, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">OpenAI&#x27;s Astra models beat the UK&#x27;s hardest AI hacking range, Zero Energy, on its first use</h3>
-        <p class="intel-tldr">The UK AI Security Institute said GPT-6.2 Astra reached admin credentials in all 12 runs on a realistic simulated company network, its fastest run taking about five hours and costing about $50. The range had no planted path and no defenders watching, and the NCSC expects similar skills in open models within months.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Turn on phishing-resistant sign-in for every admin account and make sure someone actually reviews security alerts, because AI attackers now find their own way in.</div>
-        <a class="intel-link" href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Daniel Miessler, Unsupervised Learning &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Miessler: attackers are held back by technology, defenders by their own organizations</h3>
-        <p class="intel-tldr">Daniel Miessler argues that handing defenders the same AI tools as attackers will not close the gap, because defenders are slowed mainly by bureaucracy rather than technical limits. He says organizations need clear goals, an up-to-date picture of their assets and agents running approved procedures to keep pace.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Write down your key security routines, such as patching and account reviews, so they can be run and checked quickly, by people or tools.</div>
-        <a class="intel-link" href="https://danielmiessler.com/blog/attackers-tech-limited-defenders-organization-limited" target="_blank" rel="noopener noreferrer">Read Miessler&#x27;s post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Investing.com, citing Bloomberg, on the Bank of Ghana &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Ghana&#x27;s central bank says AI agent swarm attacks on its banks are largely contained</h3>
-        <p class="intel-tldr">Coordinated attacks that Ghanaian authorities attribute to swarms of AI agents knocked out mobile banking, online payments and mobile money for days. The Bank of Ghana says no customer accounts were compromised, but it set temporary daily transaction limits and rebuked banks that first blamed maintenance.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Write down how you would take payments and pay staff for three days if your bank app and card terminals went offline, and test it once.</div>
-        <a class="intel-link" href="https://www.investing.com/news/world-news/bank-of-ghana-says-ai-bank-cyberattacks-largely-contained-bloomberg-reports-5058837" target="_blank" rel="noopener noreferrer">Read the Investing.com report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on Unit 42 research &middot; <time datetime="2026-12-01">Dec 1, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Fake authenticator and AI image apps on the Microsoft Store hid a backdoor for months</h3>
-        <p class="intel-tldr">Unit 42 found four Microsoft Store apps, three authenticators and an AI image upscaler, that worked as advertised while installing a backdoor that tried to switch off Defender scanning. They were listed from September to November and pushed through ads and search results; Microsoft has removed them.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check staff laptops for Velora Auth, Vespera Auth, 2FA Code Engine or Ascalora, and re-enroll any accounts they held in a trusted authenticator.</div>
-        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
