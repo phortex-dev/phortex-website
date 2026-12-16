@@ -2,13 +2,40 @@
   "date": "2026-12-16",
   "items": [
     {
+      "title": "Cisco firewall flaw rated 10 out of 10 is being exploited through remote-access VPN",
+      "why": "Cisco says attackers are using a flaw in ASA and FTD firewalls that can give full control without a login. Firewalls with SSL VPN, or IKEv2 VPN with client services, are at risk. The fix was in September's updates, but Cisco only now disclosed the flaw.",
+      "action": "Run Cisco's Software Checker on every ASA and FTD firewall and install the fixed release now; there is no workaround. Check for signs of a break-in too; updating won't undo one.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "heat": 5,
+      "cat": "vpn"
+    },
+    {
       "title": "Attackers went from the NemesIIS web server flaw to ransomware in 57 seconds",
-      "why": "New: ThreatDown saw attackers use the Windows IIS flaw to start encrypting files in under a minute. Sophos counted over 1,600 affected servers at more than 1,200 customers from December 8 to 13. Microsoft fixed the flaw on December 8.",
-      "action": "Install December's Windows updates on every IIS server now, or take it off the internet until you can. Check it for signs of a break-in and replace its ASP.NET machine keys.",
+      "why": "ThreatDown saw attackers use the Windows IIS flaw to start encrypting files in under a minute. Sophos counted over 1,600 affected servers at more than 1,200 customers from December 8 to 13. Microsoft fixed the flaw on December 8.",
+      "action": "Install both December updates, .NET Framework and Windows, on every IIS server, or take it offline. Check for signs of a break-in and replace its ASP.NET machine keys.",
       "source_name": "CSO Online",
       "source_url": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
-      "heat": 5,
+      "heat": 4,
       "cat": "ransomware"
+    },
+    {
+      "title": "Attackers are adding hidden admin accounts to Fortinet FortiWeb firewalls",
+      "why": "A FortiWeb flaw disclosed December 9 lets attackers act as an administrator without a login. Researchers saw one steal a device's settings, stored passwords and certificate keys, then sign in to internal apps. Patching does not remove added accounts.",
+      "action": "Upgrade FortiWeb to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 and take its admin page off the internet. If you find an unknown admin, change all stored passwords and reissue certificates.",
+      "source_name": "Help Net Security",
+      "source_url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+      "heat": 4,
+      "cat": "vpn"
+    },
+    {
+      "title": "CISA adds 22 exploited flaws, including a second Windows web server bug, IIS2Bleed",
+      "why": "CISA's Wednesday list confirms attacks on IIS2Bleed, a Windows flaw separate from NemesIIS that Microsoft fixed December 8. It also covers Claris FileMaker Server, Veeam Service Provider Console, F5 BIG-IP and older Zyxel firewall flaws.",
+      "action": "Compare the 22 entries with the software you run, starting with anything reachable from the internet. Install December's Windows update on web servers and restart them.",
+      "source_name": "Windows Forum",
+      "source_url": "https://windowsforum.com/news/cisa-adds-iis2bleed-and-21-other-exploited-flaws-to-kev-patch-windows-servers.457275/",
+      "heat": 4,
+      "cat": "patch"
     },
     {
       "title": "Allstate and Athene join MetLife in disclosing cyberattacks on US insurers",
@@ -26,33 +53,6 @@
       "source_name": "SecurityWeek",
       "source_url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
       "heat": 4,
-      "cat": "patch"
-    },
-    {
-      "title": "Hacked DEUTZ engine software updater sent password-stealing malware to 1,000+ PCs",
-      "why": "Microsoft says attackers took over the update channel for SerDia, the diagnostic tool for DEUTZ engines, in early December. Hundreds of organizations got scripts built to collect saved passwords, VPN settings and remote access logins.",
-      "action": "Block the SerDia updater until DEUTZ confirms it is safe. Check PCs that run it for C:\\ProgramData\\zz9911probe, isolate any match, and change its passwords from a clean PC.",
-      "source_name": "Microsoft Security Blog",
-      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "heat": 4,
-      "cat": "malware"
-    },
-    {
-      "title": "Trend Micro says partner portal passwords were stolen in the NemesIIS attacks",
-      "why": "The security vendor says names, company names, email addresses, usernames and passwords leaked from one of its IIS servers. It reset the affected passwords, contacted those customers and has not confirmed any misuse. It says its products were not affected.",
-      "action": "Change that password anywhere else it was used if you or your IT provider has a Trend Micro partner login, and be wary of emails claiming to come from Trend Micro.",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
-      "heat": 3,
-      "cat": "breach"
-    },
-    {
-      "title": "Oracle fixes a 24-year-old database flaw that needs no login to exploit",
-      "why": "The flaw, rated 9.8, could let anyone who can reach an Oracle 19c, 21c or 23ai database run commands on its server. Researchers know of no attacks and have not released exploit code, but their write-up is public.",
-      "action": "Ask whoever runs your Oracle databases, including software vendors, to install the December update and limit port 1521 to the systems that need it.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "heat": 3,
       "cat": "patch"
     }
   ]
