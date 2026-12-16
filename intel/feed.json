@@ -12,6 +12,66 @@
   "items": [
     {
       "cat": "news",
+      "source": "CyberScoop",
+      "date": "2026-12-16",
+      "title": "Four states sue major AI companies, alleging weak safeguards against AI hacking",
+      "tldr": "Rhode Island, Kentucky, New Mexico and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX and several Chinese AI firms in federal court. They allege the companies built AI without enough protection against it hacking real victims, and want new model development paused until controls are proven.",
+      "smb": "List which AI providers your business depends on, and note a backup for any tool you could not work without.",
+      "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+      "link_label": "Read the CyberScoop report"
+    },
+    {
+      "cat": "news",
+      "source": "BleepingComputer",
+      "date": "2026-12-16",
+      "title": "Allstate tells regulators that AI-driven cyberattacks were behind its November outages",
+      "tldr": "Allstate says it took some systems offline after spotting suspicious activity on November 18, which disrupted customer service, agent support and new sales. The insurer calls the attacks AI-driven but has not shared evidence for that, or said whether customer data was exposed.",
+      "smb": "Write down how you would serve customers for a week without your main systems, and practice it once.",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "link_label": "Read the BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "SecurityWeek, on Hive Pro research",
+      "date": "2026-12-16",
+      "title": "Attacker described as AI-assisted took over a VMware vCenter server in Japan in just over a minute",
+      "tldr": "Hive Pro says an intruder used a public exploit on an unpatched, internet-facing vCenter server, then added an admin account and copied over 1,500 directory entries within 69 seconds. The AI label is Hive Pro's, with little public detail, but CISA confirms the flaw is being exploited.",
+      "smb": "Ask whoever runs your VMware servers to install the November vCenter fix, take vCenter off the internet and check for unknown admin accounts.",
+      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "Google",
+      "date": "2026-12-16",
+      "title": "Google releases Gemini Titanium, a security-focused AI model, to vetted defenders only",
+      "tldr": "Google introduced an AI model built to find and fix software flaws, limited to approved security firms, governments and critical infrastructure operators. Google reports strong test scores, but those results are its own and have not been independently confirmed.",
+      "smb": "Plan for more frequent software updates, and turn on automatic updates wherever you can.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "link_label": "Read Google's announcement"
+    },
+    {
+      "cat": "news",
+      "source": "CVE record, via THREATINT",
+      "date": "2026-12-15",
+      "title": "Flaw in a Jira and Confluence connector for AI assistants let users read restricted projects",
+      "tldr": "The mcp-atlassian server, which links AI assistants to Jira and Confluence, had a flaw that let its users get around limits on which projects and spaces they could read. Versions from 0.22.0 up to 0.24.1 are affected, and 0.24.1 fixes it.",
+      "smb": "Update mcp-atlassian to 0.24.1 or later, and give its Atlassian account access only to the projects it needs.",
+      "url": "https://cve.threatint.com/CVE/CVE-2026-152976",
+      "link_label": "Read the CVE record"
+    },
+    {
+      "cat": "voices",
+      "source": "Krebs on Security",
+      "date": "2026-12-15",
+      "title": "Krebs: AI attack tools are making old, neglected systems expensive to keep",
+      "tldr": "Brian Krebs reports that AI attack kits such as ARTEX let people with little skill chain together old flaws, weak settings and leaked passwords. He argues that outdated systems which once stayed safe by being overlooked no longer do, and that incident response firms are short on capacity.",
+      "smb": "List every system you have that faces the internet, and retire or disconnect the ones nobody maintains.",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "link_label": "Read the Krebs on Security post"
+    },
+    {
+      "cat": "news",
       "source": "Help Net Security, on Bloom research",
       "date": "2026-12-16",
       "title": "Bloom: unapproved AI commands deleted or overwrote work on about 1 in 14 company computers",
