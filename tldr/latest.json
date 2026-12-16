@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "items": [
     {
-      "title": "Self-spreading worm is now breaking into Windows web servers through the NemesIIS flaw",
-      "why": "New since yesterday: ESET found a worm that scans for internet-facing IIS servers, breaks in through NemesIIS without a login and installs more malware. The US is among its preferred targets. The December Windows updates close the hole.",
-      "action": "Install the December updates on every IIS server and restart it, check for web shells, since patching does not remove them, and change credentials if you suspect a break-in.",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html",
+      "title": "Attackers went from the NemesIIS web server flaw to ransomware in 57 seconds",
+      "why": "New: ThreatDown saw attackers use the Windows IIS flaw to start encrypting files in under a minute. Sophos counted over 1,600 affected servers at more than 1,200 customers from December 8 to 13. Microsoft fixed the flaw on December 8.",
+      "action": "Install December's Windows updates on every IIS server now, or take it off the internet until you can. Check it for signs of a break-in and replace its ASP.NET machine keys.",
+      "source_name": "CSO Online",
+      "source_url": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
       "heat": 5,
-      "cat": "malware"
+      "cat": "ransomware"
     },
     {
-      "title": "Second VMware vCenter login bypass is under attack; CISA gives agencies until Friday",
-      "why": "CISA confirmed attacks Tuesday on a vCenter flaw that Broadcom patched November 24, separate from the one exploited last month. In one case an attacker added an admin account and copied the key that signs logins, which patching does not undo.",
-      "action": "Update vCenter to 8.0 U3m, 9.0.2.0300 or 9.1.2, take it off the internet, and remove unknown admin accounts. If it was exposed before patching, replace its signing key.",
-      "source_name": "Hive Pro",
-      "source_url": "https://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903",
-      "heat": 4,
-      "cat": "patch"
-    },
-    {
-      "title": "Phishing kit takes over Microsoft 365 accounts despite MFA and survives password resets",
-      "why": "Huntress tied the Hostile Harbor kit to over 2,890 logins at 265 organizations. It relays a real Microsoft sign-in, then adds its own authenticator about 18 seconds later. Lures often come from a trusted contact whose account was already hijacked.",
-      "action": "Check Microsoft 365 users for an authenticator named NO_DEVICE. If found, remove it, revoke sessions and reset the password. Move admins and finance staff to passkeys first.",
-      "source_name": "Huntress",
-      "source_url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
-      "heat": 4,
-      "cat": "phishing"
-    },
-    {
-      "title": "Microsoft 365 flaw let scammers send emails as 100+ brands that passed security checks",
-      "why": "Guardio says a campaign that began in October abused Microsoft 365 mail routing to send what it estimates were tens of millions of fake emails posing as brands such as GitHub and Cisco. Microsoft deployed a fix on its side on December 6.",
-      "action": "Tell staff that a familiar sender address is not proof. Confirm payment, login and account requests by going to the company's site or calling a number you already have.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "heat": 4,
-      "cat": "phishing"
-    },
-    {
-      "title": "MetLife says a November attack exposed data in its US employee benefits portals",
-      "why": "MetLife told regulators Tuesday that certain data in its US Group Benefits portals was exposed in an incident found November 18. It has not said what data or how many people are affected, and says it knows of no fraudulent misuse so far.",
-      "action": "Ask your broker or MetLife contact whether your group is affected if you offer its benefits, and tell staff to reach MetLife through its website, not links in messages.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "title": "Allstate and Athene join MetLife in disclosing cyberattacks on US insurers",
+      "why": "Athene suspects hackers reached personal data of a substantial number of people. Allstate, hit by outages since November 23, has not said whether data was taken. No evidence links the attacks, but Principal was also hit this month.",
+      "action": "List your insurance and benefits providers, keep copies of policies and claim contacts offline, and have staff verify any insurer message by calling a number you already have.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
       "heat": 4,
       "cat": "breach"
     },
     {
-      "title": "Microsoft confirms December's Windows 11 security update fails to install on some PCs",
-      "why": "Some Windows 11 PCs stop with error 0x800f081f while installing KB5135566, sometimes at 99%, which leaves them without December's security fixes. Microsoft is investigating and lists no workaround yet.",
-      "action": "Check update history on each Windows 11 PC for KB5135566. List any that failed, keep them off risky sites and public networks, and retry when Microsoft posts a fix.",
-      "source_name": "Microsoft Support",
-      "source_url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update",
+      "title": "Apple updates fix 347 flaws, including one already exploited in Chrome",
+      "why": "Monday's updates cover iPhone, iPad, Mac and other Apple devices. One fix is for a shared component that attackers exploited in Chrome before Google patched it in November. There is no evidence it was used against Apple users.",
+      "action": "Update iPhones and iPads to 27.3 or 26.7.4, and Macs to 27.3, 26.7.4 or 15.8.4. Include personal devices that staff use for work email.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "title": "Hacked DEUTZ engine software updater sent password-stealing malware to 1,000+ PCs",
+      "why": "Microsoft says attackers took over the update channel for SerDia, the diagnostic tool for DEUTZ engines, in early December. Hundreds of organizations got scripts built to collect saved passwords, VPN settings and remote access logins.",
+      "action": "Block the SerDia updater until DEUTZ confirms it is safe. Check PCs that run it for C:\\ProgramData\\zz9911probe, isolate any match, and change its passwords from a clean PC.",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "title": "Trend Micro says partner portal passwords were stolen in the NemesIIS attacks",
+      "why": "The security vendor says names, company names, email addresses, usernames and passwords leaked from one of its IIS servers. It reset the affected passwords, contacted those customers and has not confirmed any misuse. It says its products were not affected.",
+      "action": "Change that password anywhere else it was used if you or your IT provider has a Trend Micro partner login, and be wary of emails claiming to come from Trend Micro.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "title": "Oracle fixes a 24-year-old database flaw that needs no login to exploit",
+      "why": "The flaw, rated 9.8, could let anyone who can reach an Oracle 19c, 21c or 23ai database run commands on its server. Researchers know of no attacks and have not released exploit code, but their write-up is public.",
+      "action": "Ask whoever runs your Oracle databases, including software vendors, to install the December update and limit port 1521 to the systems that need it.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
       "heat": 3,
       "cat": "patch"
     }

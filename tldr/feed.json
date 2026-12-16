@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Attackers went from the NemesIIS web server flaw to ransomware in 57 seconds",
+      "why": "New: ThreatDown saw attackers use the Windows IIS flaw to start encrypting files in under a minute. Sophos counted over 1,600 affected servers at more than 1,200 customers from December 8 to 13. Microsoft fixed the flaw on December 8.",
+      "action": "Install December's Windows updates on every IIS server now, or take it off the internet until you can. Check it for signs of a break-in and replace its ASP.NET machine keys.",
+      "source_name": "CSO Online",
+      "source_url": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
+      "heat": 5,
+      "cat": "ransomware"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Allstate and Athene join MetLife in disclosing cyberattacks on US insurers",
+      "why": "Athene suspects hackers reached personal data of a substantial number of people. Allstate, hit by outages since November 23, has not said whether data was taken. No evidence links the attacks, but Principal was also hit this month.",
+      "action": "List your insurance and benefits providers, keep copies of policies and claim contacts offline, and have staff verify any insurer message by calling a number you already have.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Apple updates fix 347 flaws, including one already exploited in Chrome",
+      "why": "Monday's updates cover iPhone, iPad, Mac and other Apple devices. One fix is for a shared component that attackers exploited in Chrome before Google patched it in November. There is no evidence it was used against Apple users.",
+      "action": "Update iPhones and iPads to 27.3 or 26.7.4, and Macs to 27.3, 26.7.4 or 15.8.4. Include personal devices that staff use for work email.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Hacked DEUTZ engine software updater sent password-stealing malware to 1,000+ PCs",
+      "why": "Microsoft says attackers took over the update channel for SerDia, the diagnostic tool for DEUTZ engines, in early December. Hundreds of organizations got scripts built to collect saved passwords, VPN settings and remote access logins.",
+      "action": "Block the SerDia updater until DEUTZ confirms it is safe. Check PCs that run it for C:\\ProgramData\\zz9911probe, isolate any match, and change its passwords from a clean PC.",
+      "source_name": "Microsoft Security Blog",
+      "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Trend Micro says partner portal passwords were stolen in the NemesIIS attacks",
+      "why": "The security vendor says names, company names, email addresses, usernames and passwords leaked from one of its IIS servers. It reset the affected passwords, contacted those customers and has not confirmed any misuse. It says its products were not affected.",
+      "action": "Change that password anywhere else it was used if you or your IT provider has a Trend Micro partner login, and be wary of emails claiming to come from Trend Micro.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Oracle fixes a 24-year-old database flaw that needs no login to exploit",
+      "why": "The flaw, rated 9.8, could let anyone who can reach an Oracle 19c, 21c or 23ai database run commands on its server. Researchers know of no attacks and have not released exploit code, but their write-up is public.",
+      "action": "Ask whoever runs your Oracle databases, including software vendors, to install the December update and limit port 1521 to the systems that need it.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "heat": 3,
+      "cat": "patch"
+    },
     {
       "date": "2026-12-15",
       "title": "Self-spreading worm is now breaking into Windows web servers through the NemesIIS flaw",
