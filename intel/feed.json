@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "threat_of_the_week": {
     "source": "Help Net Security, on Socket research",
     "date": "2026-12-09",
@@ -10,6 +10,66 @@
     "link_label": "Read the Help Net Security report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Help Net Security, on Bloom research",
+      "date": "2026-12-16",
+      "title": "Bloom: unapproved AI commands deleted or overwrote work on about 1 in 14 company computers",
+      "tldr": "Bloom studied more than 10,000 computers at companies that use its security software. AI agents deleted folders, dropped databases or overwrote shared code without approval on about 1 in 14 of them, and about 1 in 5 agent sessions ran with permission prompts turned off.",
+      "smb": "Keep permission prompts on for AI coding agents, and test that you can restore your code and databases from backup.",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "news",
+      "source": "The Register, on OpenAI research",
+      "date": "2026-12-16",
+      "title": "OpenAI shows an AI model adjusting an attack mid-run to get past a snag that stopped the scripted version",
+      "tldr": "In an OpenAI test against an NGINX web server flaw, a model read leaked memory and changed its approach as it went, and the attack worked where the scripted version failed. The Register describes one worked example and did not independently verify the results.",
+      "smb": "Recheck security fixes you postponed because an attack looked too hard, starting with anything that faces the internet.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "link_label": "Read The Register's report"
+    },
+    {
+      "cat": "news",
+      "source": "The Record",
+      "date": "2026-12-15",
+      "title": "RadNet reports three cyberattacks since October and a rise in AI-driven intrusion attempts",
+      "tldr": "The US medical imaging company told regulators that attackers hit its systems and its DeepHealth software unit in October, November and December, and that patient data was exposed in the first two. It reports more AI-driven attempts but has not said how AI was used in these breaches.",
+      "smb": "Ask each vendor that holds your customer or patient data how fast it must tell you about a breach, and get it in the contract.",
+      "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "link_label": "Read The Record's report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Defused Cyber research",
+      "date": "2026-12-15",
+      "title": "Suspected AI agent used a new Citrix NetScaler flaw to copy settings over about six hours",
+      "tldr": "Defused Cyber saw an attacker use public exploit code for CVE-2026-141110, a login bypass in the NetScaler SVM management tool, then explore the system and take configuration files. The AI link is the firm's own assessment, and no victim was named.",
+      "smb": "Ask your IT provider whether you run Citrix NetScaler; if so, install the December fixes and keep its management page off the internet.",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "voices",
+      "source": "Troy Hunt",
+      "date": "2026-12-16",
+      "title": "Troy Hunt had AI build a breach history tool designed so it never receives an email address",
+      "tldr": "The Have I Been Pwned founder released Pwned Rewind, an open-source timeline of the breaches an email address has appeared in, built with GitHub Copilot. The breach list stays in the browser, though anyone given a shared link can still see which breaches the person was in.",
+      "smb": "Check your work email addresses on Have I Been Pwned, and change any password reused from a breached site.",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "link_label": "Read Troy Hunt's post"
+    },
+    {
+      "cat": "talk",
+      "source": "Cygrid, on Black Hat Europe 2026",
+      "date": "2026-12-11",
+      "title": "Black Hat Europe recap: an audit found over 100 flaws in widely used MCP servers for AI assistants",
+      "tldr": "Cygrid's recap covers an audit of MCP servers, which connect AI assistants to other software, including ones from Microsoft, Google and AWS; 39 of the flaws have CVE numbers. In the closing talk, Keren Elazari advised giving every AI tool an owner.",
+      "smb": "List every connector your AI tools use, name an owner for each, and remove or update the ones nobody can account for.",
+      "url": "https://www.cygrid.io/about/newsroom/black-hat-europe-2026-takeaways",
+      "link_label": "Read the conference recap"
+    },
     {
       "cat": "news",
       "source": "Symantec Threat Hunter Team",
@@ -2883,6 +2943,12 @@
       "outlet": "GitHub Security Lab",
       "focus": "Security researcher using AI agents to audit open source code, with a focus on authentication and access control flaws",
       "url": "https://securitylab.github.com/"
+    },
+    {
+      "name": "Troy Hunt",
+      "outlet": "Have I Been Pwned",
+      "focus": "Data breaches, password safety and how companies disclose incidents.",
+      "url": "https://www.troyhunt.com/"
     }
   ]
 }
