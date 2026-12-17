@@ -3,11 +3,29 @@
   "items": [
     {
       "title": "Attackers are taking over Barracuda email gateways and erasing the logs",
-      "why": "Barracuda says a new flaw in its Email Security Gateway appliances lets attackers in without a login. A limited number were hit, with malicious files left behind and log entries deleted. Wednesday's fix is separate from November's patches.",
+      "why": "New since this morning: CISA added the flaw to its exploited list Thursday. It lets attackers into Barracuda Email Security Gateway appliances without a login. Barracuda says a limited number were hit, with malicious files left behind and log entries deleted.",
       "action": "Confirm patch BNSF-40690 is installed, or move to firmware 9.4.0.033 if you run 9.1 or older. Then look for odd files, scheduled tasks or log gaps; patching won't remove them.",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
       "heat": 5,
+      "cat": "patch"
+    },
+    {
+      "title": "Justice Department confirms cyberattack; reports tie it to the NemesIIS web server flaw",
+      "why": "The department says the attack hit an old system that was being retired and is now offline. Researchers say it was an emergency contact platform and that eight database backups were copied. The department has not confirmed the method or any data theft.",
+      "action": "List old servers and apps you plan to retire, then shut them down or take them off the internet now. Install December's Windows updates on any IIS web server you keep.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "title": "Drupal flaw under attack lets outsiders read restricted website data",
+      "why": "Drupal says attackers are using a flaw in its JSON:API module to read some non-public data without a login. Only sites with that module installed are affected, and it does not allow site takeover. CISA added it to its exploited list Thursday.",
+      "action": "Ask your web person to update Drupal to 12.0.1, 11.5.1, 11.4.15 or 10.6.24. Can't update yet? Uninstall JSON:API after checking that no app or front end depends on it.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "heat": 4,
       "cat": "patch"
     },
     {
@@ -36,24 +54,6 @@
       "source_url": "https://linuxsecurity.com/features/popup-maker-supply-chain-attack-wordpress-compromise",
       "heat": 4,
       "cat": "malware"
-    },
-    {
-      "title": "Cyberattack closes Omaha and Douglas County offices; repairs could take weeks",
-      "why": "The attack that began Sunday knocked out phones, computers and printers shared by the city and county. Several offices closed Wednesday and police are writing reports by hand. Officials have not said what kind of attack it is.",
-      "action": "Write a one-page plan for working without computers or phones: key contacts on paper, how you take orders and payments, and who to call first. Test restoring one backup this week.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-      "heat": 3,
-      "cat": "policy"
-    },
-    {
-      "title": "Public exploit for 'Dirty Wrap' Linux flaw gives any local user full control",
-      "why": "The flaw affects Linux systems going back to 2018, and the exploit worked on Ubuntu, Debian, Red Hat and Fedora. An attacker needs a foothold on the machine first, so shared and web-facing servers matter most. Some fixes are still pending.",
-      "action": "Ask whoever runs your Linux servers to install the fixed kernel and restart once your distribution offers it. Until then, block the kernel's tls module if nothing needs it.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "heat": 3,
-      "cat": "patch"
     }
   ]
 }

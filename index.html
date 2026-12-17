@@ -153,7 +153,7 @@
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
     <h3 class="tl-title">Attackers are taking over Barracuda email gateways and erasing the logs</h3>
-    <p class="tl-why">Barracuda says a new flaw in its Email Security Gateway appliances lets attackers in without a login. A limited number were hit, with malicious files left behind and log entries deleted. Wednesday&#x27;s fix is separate from November&#x27;s patches.</p>
+    <p class="tl-why">New since this morning: CISA added the flaw to its exploited list Thursday. It lets attackers into Barracuda Email Security Gateway appliances without a login. Barracuda says a limited number were hit, with malicious files left behind and log entries deleted.</p>
     <p class="tl-do"><strong>Do this:</strong> Confirm patch BNSF-40690 is installed, or move to firmware 9.4.0.033 if you run 9.1 or older. Then look for odd files, scheduled tasks or log gaps; patching won&#x27;t remove them.</p>
     <a class="tl-src" href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
@@ -162,20 +162,20 @@
   <div class="tl-art tl-art-md" style="--c:#8B5CF6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v12c0 3 6 5 13 5s13-2 13-5V12"/><path d="M11 24v10c0 3 6 5 13 5"/><path d="M33 31l6 6M39 31l-6 6"/></svg></div>
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Yotpo breach exposes shopper details from Barnes &amp; Noble and other online stores</h3>
-    <p class="tl-why">Yotpo runs reviews and loyalty programs for thousands of online stores. It says data taken may include shopper names, emails, phone numbers and order details, but not cards or passwords. The full list of affected stores is not public.</p>
-    <p class="tl-do"><strong>Do this:</strong> If your store uses Yotpo, find its December 12 report, replace your Yotpo API keys and warn customers about fake order messages. Shoppers: go to store sites directly.</p>
-    <a class="tl-src" href="https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614" target="_blank" rel="noopener noreferrer">ABC News (Australia) &rarr;</a>
+    <h3 class="tl-title">Justice Department confirms cyberattack; reports tie it to the NemesIIS web server flaw</h3>
+    <p class="tl-why">The department says the attack hit an old system that was being retired and is now offline. Researchers say it was an emergency contact platform and that eight database backups were copied. The department has not confirmed the method or any data theft.</p>
+    <p class="tl-do"><strong>Do this:</strong> List old servers and apps you plan to retire, then shut them down or take them off the internet now. Install December&#x27;s Windows updates on any IIS web server you keep.</p>
+    <a class="tl-src" href="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
   </div>
 </article>
 <article class="tl-card tl-feature" data-cat="patch">
   <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Microsoft confirms IIS2Bleed attacks; patching won&#x27;t protect keys already stolen</h3>
-    <p class="tl-why">New since yesterday&#x27;s CISA listing: details on the risk. The Windows web server flaw can leak passwords and the keys that protect ASP.NET apps, including on-premises SharePoint and Exchange webmail. Stolen keys still work after the update.</p>
-    <p class="tl-do"><strong>Do this:</strong> Install December&#x27;s Windows updates on IIS, SharePoint and Exchange servers, then replace ASP.NET machine keys and exposed passwords. Can&#x27;t patch yet? Turn off HTTP/2 and HTTP/3.</p>
-    <a class="tl-src" href="https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/" target="_blank" rel="noopener noreferrer">BleepingComputer &rarr;</a>
+    <h3 class="tl-title">Drupal flaw under attack lets outsiders read restricted website data</h3>
+    <p class="tl-why">Drupal says attackers are using a flaw in its JSON:API module to read some non-public data without a login. Only sites with that module installed are affected, and it does not allow site takeover. CISA added it to its exploited list Thursday.</p>
+    <p class="tl-do"><strong>Do this:</strong> Ask your web person to update Drupal to 12.0.1, 11.5.1, 11.4.15 or 10.6.24. Can&#x27;t update yet? Uninstall JSON:API after checking that no app or front end depends on it.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
 </article>
     </div>
