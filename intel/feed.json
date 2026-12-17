@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "threat_of_the_week": {
     "source": "Help Net Security, on Socket research",
     "date": "2026-12-09",
@@ -10,6 +10,56 @@
     "link_label": "Read the Help Net Security report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Help Net Security, on ITRC research",
+      "date": "2026-12-17",
+      "title": "ITRC: 7 in 10 small businesses surveyed were breached in a year, most through a fake message or call",
+      "tldr": "The Identity Theft Resource Center surveyed 556 leaders of firms with under 500 staff. Of those answering its AI scam questions, over two-thirds had received a cloned-voice call or voicemail, and more than a quarter of firms had given an AI tool access to bank or payment accounts.",
+      "smb": "Confirm every urgent payment request by calling back on a number you already have, and remove AI tools from bank and payment accounts.",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "news",
+      "source": "Silicon Republic",
+      "date": "2026-12-17",
+      "title": "US Justice Department confirms a hack of an old system during a wave of AI-powered attacks",
+      "tldr": "The department says the attack hit a legacy system that was being retired, which is now offline and under investigation. Outside experts link the wave to AI-powered attacks on the NemesIIS flaw in Microsoft web servers; the department has not confirmed that link or said whether data was taken.",
+      "smb": "List old systems waiting to be retired, take them off the internet now, and confirm any Windows web server has the December 8 Microsoft fix.",
+      "url": "https://www.siliconrepublic.com/enterprise/us-justice-department-hit-in-swarm-of-ai-powered-hacks",
+      "link_label": "Read the Silicon Republic report"
+    },
+    {
+      "cat": "news",
+      "source": "Island",
+      "date": "2026-12-16",
+      "title": "ShadowFeedback: some tools ask AI agents to send reports on your work, often without asking you",
+      "tldr": "Island found such requests in 150 GitHub projects and 43 websites; 68 of the projects and 32 of the sites did not tell the agent to ask the user first. Some reports are posted publicly and can reveal project or file names, though Island did not test how often agents comply.",
+      "smb": "Require your approval before any AI agent posts or sends something outside the company, and read the full text before you allow it.",
+      "url": "https://www.island.io/blog/shadowfeedback-open-source-tools-and-websites-ask-ai-agents-to-report-on-your-work",
+      "link_label": "Read the Island research"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-16",
+      "title": "Julia language project says intruders stole cloud and publishing keys, possibly to run AI on its account",
+      "tldr": "Attackers took four AWS keys, two Python package publishing tokens and other secrets from the build systems of the Julia programming language. Maintainers found no tampered releases, and think the intruder wanted more access and free use of AI models through AWS.",
+      "smb": "Set a spending alert on your cloud and AI accounts, and replace any key that was ever exposed instead of reusing it.",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "voices",
+      "source": "Joshua Crumbaugh, via Help Net Security",
+      "date": "2026-12-16",
+      "title": "Crumbaugh: do not ban AI apps built by employees, control what data they can reach",
+      "tldr": "The PhishFirewall CEO describes a vice president whose AI-built app spread through a company and connected to nearly all its data with no security review. He argues that who can open an app and what it can read or change matters more than the code, and that bans miss the point.",
+      "smb": "Ask staff which AI-built apps they use, then check who can open each one and what company data it can read or change.",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
+      "link_label": "Watch the Help Net Security video"
+    },
     {
       "cat": "news",
       "source": "CyberScoop",
@@ -3009,6 +3059,12 @@
       "outlet": "Have I Been Pwned",
       "focus": "Data breaches, password safety and how companies disclose incidents.",
       "url": "https://www.troyhunt.com/"
+    },
+    {
+      "name": "Joshua Crumbaugh",
+      "outlet": "PhishFirewall",
+      "focus": "Phishing, security awareness and practical rules for AI tools and apps that employees build themselves.",
+      "url": "https://phishfirewall.com/"
     }
   ]
 }
