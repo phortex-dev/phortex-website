@@ -12,6 +12,56 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News, on Bloom Security research",
+      "date": "2026-12-17",
+      "title": "AI agent skills point to thousands of abandoned package names that anyone could claim",
+      "tldr": "Bloom Security found 10,185 public AI agent skills that refer to packages, projects or sites that no longer exist. It registered some of the free names with harmless placeholders, which drew over 200,000 downloads in 48 hours, including from AI agents at large companies.",
+      "smb": "List the skills your AI agents use, remove any you cannot trace to a known author, and require approval before an agent installs software.",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "Ironscales",
+      "date": "2026-12-17",
+      "title": "Ironscales maps 40 places in an email where instructions to an AI assistant can hide",
+      "tldr": "The email security vendor lists hidden text, calendar invites, attachments, images and links as places to plant orders for AI tools that read mail. It cites a separate study in which fake mailbox error messages fooled AI email agents about 74% of the time, far more than blunt commands did.",
+      "smb": "Check which AI tools can read company email, and require a person to approve any external send, forward or inbox rule they create.",
+      "url": "https://ironscales.com/blog/prompt-injection-email-map",
+      "link_label": "Read the Ironscales research"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security, on University of Helsinki-led research",
+      "date": "2026-12-17",
+      "title": "Study: AI agents that learn on your device can still leak what you type",
+      "tldr": "Researchers found that AI agents trained on user activity can memorize typed secrets, even when raw data never leaves the device. The risk fell as more people shared a model, but the server collecting updates could see more; the tests were in a lab, and leaving hard-to-predict text out of training largely fixed it.",
+      "smb": "Ask any vendor whose AI learns from staff activity what typed text it leaves out of training and whether it can see individual updates.",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "news",
+      "source": "The Record",
+      "date": "2026-12-16",
+      "title": "Australia calls an emergency cabinet meeting after at least 30 organizations are hacked in two weeks",
+      "tldr": "Retailer Woolworths, Origin Energy and New South Wales police are among those hit, and the prime minister blames a global rise in hacking with AI. An Arctic Wolf expert cautions that the attacks probably involve different groups and that not all of them may have used AI.",
+      "smb": "Set a rule that staff never grant remote access to an unexpected caller, and have them call IT back on a known number.",
+      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "link_label": "Read The Record report"
+    },
+    {
+      "cat": "voices",
+      "source": "Greg Frank, via Help Net Security",
+      "date": "2026-12-16",
+      "title": "Frank: check what an AI agent did, not what it says it did",
+      "tldr": "The Mace AI chief scientist describes a test in which an agent turned down a risky request in its reply after it had already run the command, in four of six tries. He advises listing what an agent can reach, setting limits outside the agent, and logging every action where it cannot edit the record.",
+      "smb": "Set AI agent limits in account and file permissions rather than in the prompt, and keep its activity logs where the agent cannot reach them.",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/",
+      "link_label": "Read the interview"
+    },
+    {
+      "cat": "news",
       "source": "Help Net Security, on ITRC research",
       "date": "2026-12-17",
       "title": "ITRC: 7 in 10 small businesses surveyed were breached in a year, most through a fake message or call",
@@ -3065,6 +3115,12 @@
       "outlet": "PhishFirewall",
       "focus": "Phishing, security awareness and practical rules for AI tools and apps that employees build themselves.",
       "url": "https://phishfirewall.com/"
+    },
+    {
+      "name": "Greg Frank",
+      "outlet": "Mace AI",
+      "focus": "Practical controls for AI agents: permissions, outside limits and audit logs.",
+      "url": "https://mace.ai/"
     }
   ]
 }
