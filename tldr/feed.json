@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "Attackers are taking over Barracuda email gateways and erasing the logs",
+      "why": "Barracuda says a new flaw in its Email Security Gateway appliances lets attackers in without a login. A limited number were hit, with malicious files left behind and log entries deleted. Wednesday's fix is separate from November's patches.",
+      "action": "Confirm patch BNSF-40690 is installed, or move to firmware 9.4.0.033 if you run 9.1 or older. Then look for odd files, scheduled tasks or log gaps; patching won't remove them.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "heat": 5,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Yotpo breach exposes shopper details from Barnes & Noble and other online stores",
+      "why": "Yotpo runs reviews and loyalty programs for thousands of online stores. It says data taken may include shopper names, emails, phone numbers and order details, but not cards or passwords. The full list of affected stores is not public.",
+      "action": "If your store uses Yotpo, find its December 12 report, replace your Yotpo API keys and warn customers about fake order messages. Shoppers: go to store sites directly.",
+      "source_name": "ABC News (Australia)",
+      "source_url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Microsoft confirms IIS2Bleed attacks; patching won't protect keys already stolen",
+      "why": "New since yesterday's CISA listing: details on the risk. The Windows web server flaw can leak passwords and the keys that protect ASP.NET apps, including on-premises SharePoint and Exchange webmail. Stolen keys still work after the update.",
+      "action": "Install December's Windows updates on IIS, SharePoint and Exchange servers, then replace ASP.NET machine keys and exposed passwords. Can't patch yet? Turn off HTTP/2 and HTTP/3.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Popup Maker WordPress plugin's notice feed was used to plant backdoors on sites",
+      "why": "Attackers altered the feed behind the plugin's dashboard notices, so an admin just opening a page could install a hidden backdoor. Versions 1.17.1 to 1.24.0 are affected. The plugin has over 600,000 installs; the number of hacked sites is unknown.",
+      "action": "Have your web person or host update Popup Maker to 1.25.0 without opening the WordPress dashboard, then check for a WP Uploads Manager plugin and unknown admin accounts.",
+      "source_name": "LinuxSecurity",
+      "source_url": "https://linuxsecurity.com/features/popup-maker-supply-chain-attack-wordpress-compromise",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Cyberattack closes Omaha and Douglas County offices; repairs could take weeks",
+      "why": "The attack that began Sunday knocked out phones, computers and printers shared by the city and county. Several offices closed Wednesday and police are writing reports by hand. Officials have not said what kind of attack it is.",
+      "action": "Write a one-page plan for working without computers or phones: key contacts on paper, how you take orders and payments, and who to call first. Test restoring one backup this week.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "heat": 3,
+      "cat": "policy"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Public exploit for 'Dirty Wrap' Linux flaw gives any local user full control",
+      "why": "The flaw affects Linux systems going back to 2018, and the exploit worked on Ubuntu, Debian, Red Hat and Fedora. An attacker needs a foothold on the machine first, so shared and web-facing servers matter most. Some fixes are still pending.",
+      "action": "Ask whoever runs your Linux servers to install the fixed kernel and restart once your distribution offers it. Until then, block the kernel's tls module if nothing needs it.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "heat": 3,
+      "cat": "patch"
+    },
     {
       "date": "2026-12-16",
       "title": "Cisco firewall flaw rated 10 out of 10 is being exploited through remote-access VPN",

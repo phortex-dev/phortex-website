@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
-      "title": "Cisco firewall flaw rated 10 out of 10 is being exploited through remote-access VPN",
-      "why": "Cisco says attackers are using a flaw in ASA and FTD firewalls that can give full control without a login. Firewalls with SSL VPN, or IKEv2 VPN with client services, are at risk. The fix was in September's updates, but Cisco only now disclosed the flaw.",
-      "action": "Run Cisco's Software Checker on every ASA and FTD firewall and install the fixed release now; there is no workaround. Check for signs of a break-in too; updating won't undo one.",
+      "title": "Attackers are taking over Barracuda email gateways and erasing the logs",
+      "why": "Barracuda says a new flaw in its Email Security Gateway appliances lets attackers in without a login. A limited number were hit, with malicious files left behind and log entries deleted. Wednesday's fix is separate from November's patches.",
+      "action": "Confirm patch BNSF-40690 is installed, or move to firmware 9.4.0.033 if you run 9.1 or older. Then look for odd files, scheduled tasks or log gaps; patching won't remove them.",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
       "heat": 5,
-      "cat": "vpn"
-    },
-    {
-      "title": "Attackers went from the NemesIIS web server flaw to ransomware in 57 seconds",
-      "why": "ThreatDown saw attackers use the Windows IIS flaw to start encrypting files in under a minute. Sophos counted over 1,600 affected servers at more than 1,200 customers from December 8 to 13. Microsoft fixed the flaw on December 8.",
-      "action": "Install both December updates, .NET Framework and Windows, on every IIS server, or take it offline. Check for signs of a break-in and replace its ASP.NET machine keys.",
-      "source_name": "CSO Online",
-      "source_url": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
-      "heat": 4,
-      "cat": "ransomware"
-    },
-    {
-      "title": "Attackers are adding hidden admin accounts to Fortinet FortiWeb firewalls",
-      "why": "A FortiWeb flaw disclosed December 9 lets attackers act as an administrator without a login. Researchers saw one steal a device's settings, stored passwords and certificate keys, then sign in to internal apps. Patching does not remove added accounts.",
-      "action": "Upgrade FortiWeb to 8.0.6, 7.6.10, 7.4.14 or 7.2.13 and take its admin page off the internet. If you find an unknown admin, change all stored passwords and reissue certificates.",
-      "source_name": "Help Net Security",
-      "source_url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
-      "heat": 4,
-      "cat": "vpn"
-    },
-    {
-      "title": "CISA adds 22 exploited flaws, including a second Windows web server bug, IIS2Bleed",
-      "why": "CISA's Wednesday list confirms attacks on IIS2Bleed, a Windows flaw separate from NemesIIS that Microsoft fixed December 8. It also covers Claris FileMaker Server, Veeam Service Provider Console, F5 BIG-IP and older Zyxel firewall flaws.",
-      "action": "Compare the 22 entries with the software you run, starting with anything reachable from the internet. Install December's Windows update on web servers and restart them.",
-      "source_name": "Windows Forum",
-      "source_url": "https://windowsforum.com/news/cisa-adds-iis2bleed-and-21-other-exploited-flaws-to-kev-patch-windows-servers.457275/",
-      "heat": 4,
       "cat": "patch"
     },
     {
-      "title": "Allstate and Athene join MetLife in disclosing cyberattacks on US insurers",
-      "why": "Athene suspects hackers reached personal data of a substantial number of people. Allstate, hit by outages since November 23, has not said whether data was taken. No evidence links the attacks, but Principal was also hit this month.",
-      "action": "List your insurance and benefits providers, keep copies of policies and claim contacts offline, and have staff verify any insurer message by calling a number you already have.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "title": "Yotpo breach exposes shopper details from Barnes & Noble and other online stores",
+      "why": "Yotpo runs reviews and loyalty programs for thousands of online stores. It says data taken may include shopper names, emails, phone numbers and order details, but not cards or passwords. The full list of affected stores is not public.",
+      "action": "If your store uses Yotpo, find its December 12 report, replace your Yotpo API keys and warn customers about fake order messages. Shoppers: go to store sites directly.",
+      "source_name": "ABC News (Australia)",
+      "source_url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
       "heat": 4,
       "cat": "breach"
     },
     {
-      "title": "Apple updates fix 347 flaws, including one already exploited in Chrome",
-      "why": "Monday's updates cover iPhone, iPad, Mac and other Apple devices. One fix is for a shared component that attackers exploited in Chrome before Google patched it in November. There is no evidence it was used against Apple users.",
-      "action": "Update iPhones and iPads to 27.3 or 26.7.4, and Macs to 27.3, 26.7.4 or 15.8.4. Include personal devices that staff use for work email.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "title": "Microsoft confirms IIS2Bleed attacks; patching won't protect keys already stolen",
+      "why": "New since yesterday's CISA listing: details on the risk. The Windows web server flaw can leak passwords and the keys that protect ASP.NET apps, including on-premises SharePoint and Exchange webmail. Stolen keys still work after the update.",
+      "action": "Install December's Windows updates on IIS, SharePoint and Exchange servers, then replace ASP.NET machine keys and exposed passwords. Can't patch yet? Turn off HTTP/2 and HTTP/3.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
       "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "title": "Popup Maker WordPress plugin's notice feed was used to plant backdoors on sites",
+      "why": "Attackers altered the feed behind the plugin's dashboard notices, so an admin just opening a page could install a hidden backdoor. Versions 1.17.1 to 1.24.0 are affected. The plugin has over 600,000 installs; the number of hacked sites is unknown.",
+      "action": "Have your web person or host update Popup Maker to 1.25.0 without opening the WordPress dashboard, then check for a WP Uploads Manager plugin and unknown admin accounts.",
+      "source_name": "LinuxSecurity",
+      "source_url": "https://linuxsecurity.com/features/popup-maker-supply-chain-attack-wordpress-compromise",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "title": "Cyberattack closes Omaha and Douglas County offices; repairs could take weeks",
+      "why": "The attack that began Sunday knocked out phones, computers and printers shared by the city and county. Several offices closed Wednesday and police are writing reports by hand. Officials have not said what kind of attack it is.",
+      "action": "Write a one-page plan for working without computers or phones: key contacts on paper, how you take orders and payments, and who to call first. Test restoring one backup this week.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "heat": 3,
+      "cat": "policy"
+    },
+    {
+      "title": "Public exploit for 'Dirty Wrap' Linux flaw gives any local user full control",
+      "why": "The flaw affects Linux systems going back to 2018, and the exploit worked on Ubuntu, Debian, Red Hat and Fedora. An attacker needs a foothold on the machine first, so shared and web-facing servers matter most. Some fixes are still pending.",
+      "action": "Ask whoever runs your Linux servers to install the fixed kernel and restart once your distribution offers it. Until then, block the kernel's tls module if nothing needs it.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "heat": 3,
       "cat": "patch"
     }
   ]
