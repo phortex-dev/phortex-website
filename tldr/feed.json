@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Card skimmers were planted in Lowe's checkout and the UserWay accessibility widget",
+      "why": "Researchers say a Lowe's website file was altered December 15 to steal card details at checkout for about 9.5 hours. On December 17 the UserWay widget was altered to target certain stores. Both files were restored; customer losses are unknown.",
+      "action": "List every outside script on your checkout page and remove any you don't need there. If you use UserWay, clear site caches. Paid at lowes.com Dec 15-16? Call your card issuer.",
+      "source_name": "BreachNews",
+      "source_url": "https://breachnews.com/cyber-attacks/lowes-userway-magecart-payment-card-skimmers/",
+      "heat": 5,
+      "cat": "browser"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "1Password says its November breach began with a fake job interview",
+      "why": "New detail: a developer ran a fake recruiter's coding test on a personal computer, which led to a stolen GitHub token and copied US customer names, emails and account data. 1Password says encrypted vaults were not taken.",
+      "action": "Tell staff never to run code from a recruiter, and block personal computers from connecting to work machines. 1Password users: ignore unexpected invitation or recovery emails.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "SonicWall patches a 9.8-rated SMA 1000 flaw and warns of suspected attacks",
+      "why": "Someone who can reach the management console can read the settings of SMA 6210, 7210 and 8200v remote-access appliances without a login. SonicWall has not confirmed any customer break-ins. SMA 100 and version 12.5 are not affected.",
+      "action": "Update SMA 1000 appliances on 12.4.3 to hotfix 12.4.3-04052 or later. Take the management console and SSH off the internet, then check for unknown SSH keys and root logins.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "heat": 4,
+      "cat": "vpn"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "PHP fixes five critical flaws; servers running PHP inside Apache should go first",
+      "why": "Thursday's release fixes 15 flaws in the software behind many websites. Two critical ones affect only PHP run as an Apache module, and the others need less common settings. No attacks are reported yet. PHP 8.2 support ends December 31.",
+      "action": "Ask your web host when it will install PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1, and whether your site runs PHP as an Apache module. Plan a move off PHP 8.2.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Abbott cancer testing breach reportedly affects 14.5 million people",
+      "why": "Abbott is notifying people whose data was taken from the former Exact Sciences business, including Social Security numbers and medical records. Hackers got in through phone calls that tricked staff. The total comes from breach trackers, not Abbott.",
+      "action": "Require staff to hang up and call back on a known number before resetting a password or MFA for anyone who phones. If you get an Abbott notice, freeze your credit.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Two more Acronis Backup plugin flaws are being used against cPanel servers",
+      "why": "New since December 4: Acronis reports limited, targeted attacks using two more flaws that let someone with a basic account on a Linux hosting server gain higher privileges. Plugin builds before 1.9.3.1039 are affected.",
+      "action": "Ask your web host to install plugin build 1.9.3.1039; those on 1.9.4 must go back to 1.9.3 for the fix. Then check backup plans for unknown commands or changes.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "heat": 3,
+      "cat": "patch"
+    },
     {
       "date": "2026-12-17",
       "title": "Attackers are taking over Barracuda email gateways and erasing the logs",
