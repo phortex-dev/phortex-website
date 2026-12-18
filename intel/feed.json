@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "threat_of_the_week": {
     "source": "Help Net Security, on Socket research",
     "date": "2026-12-09",
@@ -10,6 +10,56 @@
     "link_label": "Read the Help Net Security report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Flare",
+      "date": "2026-12-17",
+      "title": "Leaked logs show an AI agent doing most of the hacking against banks and payment firms in several countries",
+      "tldr": "Flare studied files left open on servers linked to a group called Storm-3358. They show an AI agent targeting lenders, mainly in India, Nigeria and Indonesia, and claiming roughly $900,000 in payouts, which Flare could not confirm with victims.",
+      "smb": "Require a person to approve every new payee or changed bank account, and check the account holder's name before paying.",
+      "url": "https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions",
+      "link_label": "Read Flare's research"
+    },
+    {
+      "cat": "news",
+      "source": "Symantec",
+      "date": "2026-12-17",
+      "title": "Mooncrack: an attacker tried three ways to steal cloud and AI keys from an AI gateway",
+      "tldr": "Symantec's decoy server recorded one attacker probing LiteLLM, a tool that routes requests to AI models, and the connectors that give AI agents their tools. Every attempt on the decoy failed, but the same methods could work on a gateway left open or unpatched.",
+      "smb": "Take AI gateway admin and test pages off the public internet, require a login on every connected tool, and replace default keys.",
+      "url": "https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft",
+      "link_label": "Read Symantec's report"
+    },
+    {
+      "cat": "news",
+      "source": "CERT-EU",
+      "date": "2026-12-16",
+      "title": "CERT-EU: decide before the holidays which systems to switch off, as AI-driven attacks rise",
+      "tldr": "The EU institutions' cyber response team says it has handled a growing number of AI-driven break-ins since October and expects more over the year-end break. The way in is usually ordinary: default passwords, exposed internal apps, unused accounts and leaked tokens.",
+      "smb": "Choose today which systems can go offline over the break, and name one person on call who may shut things down without asking.",
+      "url": "https://cert.europa.eu/blog/close-the-doors-before-the-break",
+      "link_label": "Read the CERT-EU advice"
+    },
+    {
+      "cat": "news",
+      "source": "MLQ.ai, on MLCommons",
+      "date": "2026-12-17",
+      "title": "New benchmark: AI agents did the job and also obeyed an attacker in 29% of attack runs",
+      "tldr": "MLCommons tested 13 unnamed AI models in simulated workplace tools such as Gmail, Slack and Stripe, with attacker instructions planted along the way. The best four resisted at least 94% of attacks and two resisted under 20%; MLCommons calls the results early.",
+      "smb": "Ask your AI agent vendor for prompt injection test results, and require human approval before an agent sends data or moves money.",
+      "url": "https://mlq.ai/news/mlcommons-test-ai-agents-did-the-task-and-obeyed-attackers-in-29-of-runs/",
+      "link_label": "Read the benchmark summary"
+    },
+    {
+      "cat": "voices",
+      "source": "Jeremiah Grossman, via Help Net Security",
+      "date": "2026-12-17",
+      "title": "Grossman: AI is helping find far more flaws, but costly break-ins have not jumped yet",
+      "tldr": "Published flaws have about doubled this year, yet Root Evidence, which Grossman runs, ties only 625 of 409,080 to cyber insurance losses. He cautions that a surge may not show in claims yet, and his firm has a stake in this way of ranking patches.",
+      "smb": "Patch VPNs, firewalls, web servers and remote access tools first, within days, before working through the rest of the list.",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
+      "link_label": "Read the Help Net Security article"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on Bloom Security research",
@@ -3121,6 +3171,12 @@
       "outlet": "Mace AI",
       "focus": "Practical controls for AI agents: permissions, outside limits and audit logs.",
       "url": "https://mace.ai/"
+    },
+    {
+      "name": "Jeremiah Grossman",
+      "outlet": "Root Evidence",
+      "focus": "Which software flaws actually lead to financial loss, and what to patch first.",
+      "url": "https://www.scworld.com/contributor/jeremiah-grossman"
     }
   ]
 }
