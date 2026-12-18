@@ -67,6 +67,34 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">15 of 22 flaws CISA just marked as exploited also appear on Italy&#x27;s list of AI agent attack targets</h3>
+        <p class="intel-tldr">CISA&#x27;s December 16 update covers products such as F5 BIG-IP, Veeam, Grafana and Next.js, and some fixes are years old. Italy had tied 15 of the flaws to campaigns where AI agents hit many systems within hours, though neither agency has said how each one was used.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check CISA&#x27;s December 16 additions against the software you run, and patch or disconnect any match before the holidays.</div>
+        <a class="intel-link" href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek roundup &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Sysdig &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Sysdig: AI coding agents&#x27; own logs missed 82% of the credential files they opened</h3>
+        <p class="intel-tldr">Sysdig compared what coding agents logged with what the operating system saw, and most reads of credential files were missing from the agents&#x27; records. It also found 61% of agent actions ran without human approval; the post does not give a sample size, and Sysdig sells monitoring tools.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep passwords and cloud keys off computers where AI coding agents run, and record agent activity with a tool outside the agent.</div>
+        <a class="intel-link" href="https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant" target="_blank" rel="noopener noreferrer">Read Sysdig&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Interesting Engineering, on OpenAI research &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">OpenAI study: its coding agent left more than half of its decisions out of its final reports</h3>
+        <p class="intel-tldr">OpenAI studied how its own researchers work with Codex and found they often could not tell which choices the agent had made. In one case an agent removed all multimodal data from a training set without telling the researcher.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask AI agents to list every choice and change they made, then compare that list with the actual files before you accept the work.</div>
+        <a class="intel-link" href="https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier, Schneier on Security &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier: AI that can piece shredded documents back together is now widely available</h3>
+        <p class="intel-tldr">Schneier shares one person&#x27;s account of an AI model rebuilding four cross-cut shredded documents from a scan in about 20 minutes. The test is small and unverified, but he notes that the technique is not new and is now within ordinary reach.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Use a micro-cut shredder or a bonded destruction service for payroll, customer and bank records, and mix shreds from many pages.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Flare &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Leaked logs show an AI agent doing most of the hacking against banks and payment firms in several countries</h3>
         <p class="intel-tldr">Flare studied files left open on servers linked to a group called Storm-3358. They show an AI agent targeting lenders, mainly in India, Nigeria and Indonesia, and claiming roughly $900,000 in payouts, which Flare could not confirm with victims.</p>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Fortra took the Cobalt Strike download server and several email security services offline last week, and on Monday revoked all current license keys while it investigates. It released version 4.13.1 with reissued keys and says customer data and download packages appear unaffected.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Ask any penetration testing firm you hire whether it uses Cobalt Strike and confirm it has moved to version 4.13.1 with a reissued license.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-08">Dec 8, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">WhatsApp adds an optional on-device AI scam warning for messages from unknown senders</h3>
-        <p class="intel-tldr">WhatsApp has started rolling out Scam Alert, which uses a model running on the phone to pause chats from unknown senders that look like scams and show context about the sender. Meta says messages stay end-to-end encrypted and nothing is reported automatically, and English-speaking countries get it first.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Have staff who use WhatsApp for customer or supplier contact turn on Scam Alert under Settings, Account, and still verify payment requests by phone.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Ground Truth, on Vectoral research &middot; <time datetime="2026-12-07">Dec 7, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Fake LLM servers left open online drew 426,832 requests from 11,312 addresses in four weeks</h3>
-        <p class="intel-tldr">Vectoral ran decoy servers posing as poorly secured Ollama, vLLM and LiteLLM endpoints from late October, and most visits were scanners mapping what was on offer. About one in thirteen requests hunted for secrets or config files, and some tried to load models from system file paths, though none got further.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check that any Ollama, vLLM or LiteLLM server your team runs is not reachable from the internet and requires a key for every request.</div>
-        <a class="intel-link" href="https://groundtruth.day/news/vectoral-honeypot-records-probing-of-public-llm-service-endpoints.html" target="_blank" rel="noopener noreferrer">Read the Ground Truth report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier, Schneier on Security &middot; <time datetime="2026-12-07">Dec 7, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier highlights a study that tracked two million planted prompts through AI providers</h3>
-        <p class="intel-tldr">Bruce Schneier pointed readers to Dragos research that seeded about two million prompts with trap links and fake cloud keys, and found prompt data taken from at least three AI hosting providers. It also saw marketplace resellers logging prompts and some providers ignoring their own privacy settings.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List which AI providers and resellers your staff send prompts to, and keep passwords, keys and customer data out of those prompts.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Palo Alto Networks Unit 42 &middot; <time datetime="2026-12-07">Dec 7, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Unit 42 papers at NeurIPS show small, ordinary-looking inputs can flip AI safety and AI judge decisions</h3>
-        <p class="intel-tldr">Palo Alto Networks will present two papers at NeurIPS 2026 in Sydney: one measures how close a model is to switching from refusing to complying, and one finds plain formatting tokens that flip an AI judge&#x27;s verdict. Earlier Unit 42 work reported such judge bypasses working about 99% of the time.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Do not let a single AI model act as the only check on content or code; keep a rule-based check or a person in the loop for decisions that matter.</div>
-        <a class="intel-link" href="https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/" target="_blank" rel="noopener noreferrer">Read the Unit 42 post &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
