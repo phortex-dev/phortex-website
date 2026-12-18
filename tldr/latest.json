@@ -11,6 +11,15 @@
       "source_url": "https://breachnews.com/cyber-attacks/lowes-userway-magecart-payment-card-skimmers/"
     },
     {
+      "title": "Mitel releases MiCollab patches as it confirms attacks on eight flaws",
+      "why": "New since December 14: fixes are out for MiCollab and MiVoice Business (MiVB SVI) phone and conferencing servers, and exploited flaws rose from five to eight. Researchers saw attackers steal network logins and data.",
+      "action": "Update to MiCollab 10.3 HF1 (10.3.0.105) or MiVB SVI R2.1.0.9-6 or later. Block web access to the conferencing server from the internet and check its slides folder for odd files.",
+      "heat": 4,
+      "cat": "patch",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    },
+    {
       "title": "1Password says its November breach began with a fake job interview",
       "why": "New detail: a developer ran a fake recruiter's coding test on a personal computer, which led to a stolen GitHub token and copied US customer names, emails and account data. 1Password says encrypted vaults were not taken.",
       "action": "Tell staff never to run code from a recruiter, and block personal computers from connecting to work machines. 1Password users: ignore unexpected invitation or recovery emails.",
@@ -45,15 +54,6 @@
       "cat": "breach",
       "source_name": "SecurityWeek",
       "source_url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
-    },
-    {
-      "title": "Two more Acronis Backup plugin flaws are being used against cPanel servers",
-      "why": "New since December 4: Acronis reports limited, targeted attacks using two more flaws that let someone with a basic account on a Linux hosting server gain higher privileges. Plugin builds before 1.9.3.1039 are affected.",
-      "action": "Ask your web host to install plugin build 1.9.3.1039; those on 1.9.4 must go back to 1.9.3 for the fix. Then check backup plans for unknown commands or changes.",
-      "heat": 3,
-      "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
     }
   ]
 }
