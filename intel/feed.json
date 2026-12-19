@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "threat_of_the_week": {
     "source": "Help Net Security, on Socket research",
     "date": "2026-12-09",
@@ -10,6 +10,66 @@
     "link_label": "Read the Help Net Security report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-18",
+      "title": "LiteLLM flaws let anyone with a basic key take over the AI gateway and read its provider keys",
+      "tldr": "LiteLLM, a gateway that companies use to connect apps to AI models, disclosed five flaws; the worst exposes AI provider keys and the master key to any key holder. Version 1.114.0 is still affected, a working demonstration is public, and no attacks had been reported as of December 18.",
+      "smb": "Update LiteLLM to 1.108.33, 1.112.9, 1.113.7 or 1.114.1, then check for unknown admin accounts and replace keys if anything looks off.",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-18",
+      "title": "ServiceNow says attackers used an AI Platform flaw before its fix was released",
+      "tldr": "The flaw, CVE-2026-138442, lets someone without a login escape a script sandbox and run code on a ServiceNow instance. ServiceNow reported limited attacks, has updated the instances it hosts and notified customers it identified as affected, but has not said how many there were.",
+      "smb": "Ask whoever runs your ServiceNow whether it is self-hosted, and if so install the patched release now.",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "SecurityWeek",
+      "date": "2026-12-18",
+      "title": "1Password traces its November breach to a fake job interview and suspects the attacker used AI",
+      "tldr": "A 1Password developer ran a fake recruiter's coding test on a personal computer, which led to a stolen GitHub token and some US customers' names and emails being taken. The company says vaults were not accessed, and SecurityWeek reports it suspects AI help, based partly on the attack's speed.",
+      "smb": "Tell staff never to run a recruiter's coding test on any computer that can reach work systems.",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "SentinelOne",
+      "date": "2026-12-17",
+      "title": "SentinelOne test: the ARTEX AI attack tool did worse, cost more and set off more alerts than a plain setup",
+      "tldr": "Across 168 test runs on seven simulated company networks, ARTEX reached about 20% of attacker goals, against about 37% for the same AI models using a basic command line. ARTEX also set off far more alerts per machine; SentinelOne sells the detection product used in the test.",
+      "smb": "Put behavior-based detection on every computer and server, and patch anything that faces the internet first.",
+      "url": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming",
+      "link_label": "Read SentinelOne's post"
+    },
+    {
+      "cat": "voices",
+      "source": "Bruce Schneier, Schneier on Security",
+      "date": "2026-12-17",
+      "title": "Schneier: two new attacks on elliptic curve encryption appeared a day apart, one made with AI help",
+      "tldr": "Bruce Schneier points to a new result by Eike Kiltz that improves on one Kaiyi Zhang published a day earlier, and notes that Zhang used an OpenAI model. He says whether AI was involved matters less to him than how exciting the moment is for cryptography; The Hacker News reports Zhang's work is not yet fully verified.",
+      "smb": "Ask your website, VPN and backup vendors when they will support post-quantum encryption, and write down the dates.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "link_label": "Read Schneier's post"
+    },
+    {
+      "cat": "talk",
+      "source": "LABScon 2026, via SentinelLabs",
+      "date": "2026-12-16",
+      "title": "LABScon talk: expect attackers to pick cheap open AI models, not the most powerful ones",
+      "tldr": "Dreadnode's Martin Wendiggensen argues that high-volume attackers would avoid top AI models because of their guardrails and monitoring. His team ran open models such as DeepSeek and Kimi against a simulated Windows network and released the test lab; this summary is from the talk's page, not a transcript.",
+      "smb": "Plan for frequent, low-cost attacks by closing basic Windows gaps such as shared admin passwords and unused accounts.",
+      "url": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
+      "link_label": "Watch the LABScon replay"
+    },
     {
       "cat": "news",
       "source": "SecurityWeek",
