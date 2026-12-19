@@ -3,21 +3,21 @@
   "items": [
     {
       "date": "2026-12-19",
-      "title": "FreshBooks accounting, payments and payroll are offline after a security threat",
-      "why": "FreshBooks shut down its systems after finding a security threat on December 17, locking small businesses out of invoices and books. It says it has no sign that account information was affected and is aiming to restore service this weekend.",
+      "title": "FreshBooks accounting, payments and payroll are still offline after a security threat",
+      "why": "FreshBooks isolated its systems after finding a security threat on December 17. As of Saturday morning everything, including payroll and support, was still down. It sees no sign that account data was affected and aims to restore service this weekend.",
       "action": "List the invoices, bills and payroll due this week and handle them another way. Once service returns, export a copy of your books. Be wary of emails posing as FreshBooks.",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source_name": "FreshBooks Status",
+      "source_url": "https://status.freshbooks.com/",
       "heat": 5,
       "cat": "cloud"
     },
     {
       "date": "2026-12-19",
-      "title": "AdvancedMD takes medical office software offline over a security concern",
-      "why": "Sign-ins were paused December 17 for records, prescribing, scheduling and billing used by about 65,000 practitioners at over 14,000 US practices. AdvancedMD has not described the concern, confirmed a breach or said whether patient data was touched.",
-      "action": "Check that your practice can run on paper: print schedules daily, keep a backup way to prescribe, and ask AdvancedMD in writing whether your patients' data was involved.",
-      "source_name": "TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "title": "AdvancedMD medical office software stays offline for a third day",
+      "why": "AdvancedMD shut its whole platform on December 17 over a security concern and said Saturday it would likely stay down through the end of the day. The investigation continues, and practices are working on paper.",
+      "action": "Ask AdvancedMD about its free temporary access to the iPrescribe app if you use its e-prescribing. Keep paper schedules, and ask in writing whether patient data was involved.",
+      "source_name": "Neowin",
+      "source_url": "https://www.neowin.net/news/advancedmd-still-down-shares-some-free-resource-as-ongoing-multi-day-outage-continues/",
       "heat": 4,
       "cat": "cloud"
     },
@@ -43,6 +43,16 @@
     },
     {
       "date": "2026-12-19",
+      "title": "Two more Acronis backup plugin flaws are being exploited on cPanel web servers",
+      "why": "The flaws let someone who already has limited access to a server gain higher privileges, a risk on shared web hosting. Acronis reports limited, targeted attacks, and CISA added both to its exploited list on Friday.",
+      "action": "Update the Acronis plugin for cPanel & WHM to 1.9.3.1040; on 1.9.4, move back to 1.9.3 first. If a company hosts your website, ask whether it uses the plugin and has updated.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-19",
       "title": "VMware fixes 13 flaws, including ones that let a virtual machine take over its host",
       "why": "Broadcom's updates cover ESX, vCenter, Workstation, Fusion and Remote Console. Three critical flaws could let someone with admin rights inside a virtual machine run code on the host computer. The report does not mention any attacks so far.",
       "action": "Update ESX 8.0 to 80U3m, vCenter 8.0 to U3n, and Workstation and Fusion to 26H2. Until then, turn off 3D graphics on virtual machines that don't need it.",
@@ -50,16 +60,6 @@
       "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
       "heat": 4,
       "cat": "patch"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Five fake Meta Muse iPhone apps hijacked Facebook accounts despite two-factor login",
-      "why": "The apps passed Apple's review as AI tools, some aimed at advertisers, then showed a Facebook login and stole the signed-in session. That can expose Pages, ad budgets and linked Instagram or WhatsApp accounts. Apple's store no longer lists them.",
-      "action": "Ask whoever runs your Facebook Page or ads if they installed one. If so, delete the app, sign out all other sessions from a trusted device, then change the password.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "heat": 3,
-      "cat": "phishing"
     },
     {
       "date": "2026-12-18",
