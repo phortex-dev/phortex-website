@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
-      "title": "Card skimmers were planted in Lowe's checkout and the UserWay accessibility widget",
-      "why": "Researchers say a Lowe's website file was altered December 15 to steal card details at checkout for about 9.5 hours. On December 17 the UserWay widget was altered to target certain stores. Both files were restored; customer losses are unknown.",
-      "action": "List every outside script on your checkout page and remove any you don't need there. If you use UserWay, clear site caches. Paid at lowes.com Dec 15-16? Call your card issuer.",
+      "title": "FreshBooks accounting, payments and payroll are offline after a security threat",
+      "why": "FreshBooks shut down its systems after finding a security threat on December 17, locking small businesses out of invoices and books. It says it has no sign that account information was affected and is aiming to restore service this weekend.",
+      "action": "List the invoices, bills and payroll due this week and handle them another way. Once service returns, export a copy of your books. Be wary of emails posing as FreshBooks.",
       "heat": 5,
-      "cat": "browser",
-      "source_name": "BreachNews",
-      "source_url": "https://breachnews.com/cyber-attacks/lowes-userway-magecart-payment-card-skimmers/"
+      "cat": "cloud",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
     },
     {
-      "title": "Mitel releases MiCollab patches as it confirms attacks on eight flaws",
-      "why": "New since December 14: fixes are out for MiCollab and MiVoice Business (MiVB SVI) phone and conferencing servers, and exploited flaws rose from five to eight. Researchers saw attackers steal network logins and data.",
-      "action": "Update to MiCollab 10.3 HF1 (10.3.0.105) or MiVB SVI R2.1.0.9-6 or later. Block web access to the conferencing server from the internet and check its slides folder for odd files.",
+      "title": "AdvancedMD takes medical office software offline over a security concern",
+      "why": "Sign-ins were paused December 17 for records, prescribing, scheduling and billing used by about 65,000 practitioners at over 14,000 US practices. AdvancedMD has not described the concern, confirmed a breach or said whether patient data was touched.",
+      "action": "Check that your practice can run on paper: print schedules daily, keep a backup way to prescribe, and ask AdvancedMD in writing whether your patients' data was involved.",
+      "heat": 4,
+      "cat": "cloud",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+    },
+    {
+      "title": "Ransomware at Polish energy company Orlen disrupts fuel stations in several countries",
+      "why": "The December 17 attack disrupted card payments and gas trading, and closed all 30 Orlen stations in Lithuania. Refineries kept running. Poland's digital minister confirmed ransomware was used; officials have not formally said who did it.",
+      "action": "Plan how you would take payments and serve customers for a day without your main systems, and test that you can restore from a backup kept offline.",
+      "heat": 4,
+      "cat": "ransomware",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+    },
+    {
+      "title": "ServiceNow flaw was exploited before the fix; self-hosted customers must patch",
+      "why": "ServiceNow says it saw limited attacks using a 9.3-rated flaw that can let someone run code without a login. It has already updated the instances it hosts and told affected customers. Self-hosted customers have to install the update themselves.",
+      "action": "Install the update in ServiceNow advisory KB3241765 if you or a partner host your own instance. If ServiceNow hosts it, confirm your patch level and check for a notice.",
       "heat": 4,
       "cat": "patch",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
     },
     {
-      "title": "1Password says its November breach began with a fake job interview",
-      "why": "New detail: a developer ran a fake recruiter's coding test on a personal computer, which led to a stolen GitHub token and copied US customer names, emails and account data. 1Password says encrypted vaults were not taken.",
-      "action": "Tell staff never to run code from a recruiter, and block personal computers from connecting to work machines. 1Password users: ignore unexpected invitation or recovery emails.",
-      "heat": 4,
-      "cat": "breach",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-    },
-    {
-      "title": "SonicWall patches a 9.8-rated SMA 1000 flaw and warns of suspected attacks",
-      "why": "Someone who can reach the management console can read the settings of SMA 6210, 7210 and 8200v remote-access appliances without a login. SonicWall has not confirmed any customer break-ins. SMA 100 and version 12.5 are not affected.",
-      "action": "Update SMA 1000 appliances on 12.4.3 to hotfix 12.4.3-04052 or later. Take the management console and SSH off the internet, then check for unknown SSH keys and root logins.",
-      "heat": 4,
-      "cat": "vpn",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    },
-    {
-      "title": "PHP fixes five critical flaws; servers running PHP inside Apache should go first",
-      "why": "Thursday's release fixes 15 flaws in the software behind many websites. Two critical ones affect only PHP run as an Apache module, and the others need less common settings. No attacks are reported yet. PHP 8.2 support ends December 31.",
-      "action": "Ask your web host when it will install PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1, and whether your site runs PHP as an Apache module. Plan a move off PHP 8.2.",
+      "title": "VMware fixes 13 flaws, including ones that let a virtual machine take over its host",
+      "why": "Broadcom's updates cover ESX, vCenter, Workstation, Fusion and Remote Console. Three critical flaws could let someone with admin rights inside a virtual machine run code on the host computer. The report does not mention any attacks so far.",
+      "action": "Update ESX 8.0 to 80U3m, vCenter 8.0 to U3n, and Workstation and Fusion to 26H2. Until then, turn off 3D graphics on virtual machines that don't need it.",
       "heat": 4,
       "cat": "patch",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
     },
     {
-      "title": "Abbott cancer testing breach reportedly affects 14.5 million people",
-      "why": "Abbott is notifying people whose data was taken from the former Exact Sciences business, including Social Security numbers and medical records. Hackers got in through phone calls that tricked staff. The total comes from breach trackers, not Abbott.",
-      "action": "Require staff to hang up and call back on a known number before resetting a password or MFA for anyone who phones. If you get an Abbott notice, freeze your credit.",
-      "heat": 4,
-      "cat": "breach",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+      "title": "Five fake Meta Muse iPhone apps hijacked Facebook accounts despite two-factor login",
+      "why": "The apps passed Apple's review as AI tools, some aimed at advertisers, then showed a Facebook login and stole the signed-in session. That can expose Pages, ad budgets and linked Instagram or WhatsApp accounts. Apple's store no longer lists them.",
+      "action": "Ask whoever runs your Facebook Page or ads if they installed one. If so, delete the app, sign out all other sessions from a trusted device, then change the password.",
+      "heat": 3,
+      "cat": "phishing",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
     }
   ]
 }
