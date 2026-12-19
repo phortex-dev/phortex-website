@@ -63,9 +63,30 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>48</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>3</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>49</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>2</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer &middot; <time datetime="2026-12-19">Dec 19, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Fake fixes posted on Codex and Claude Code bug reports trick users into installing malware</h3>
+        <p class="intel-tldr">Attackers answered GitHub bug reports for OpenAI Codex, Claude Code and other projects with made-up fixes that ask people to run a PowerShell command, which downloads malware. A researcher counted 50 such comments across 45 projects, and at least one person appears to have run the command.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Tell staff not to run commands from issue comments; if someone did, treat that PC as compromised and change its passwords and tokens from a clean one.</div>
+        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">A second Drupal flaw found by Anthropic&#x27;s AI scanner is under attack</h3>
+        <p class="intel-tldr">CVE-2026-154269 lets someone without a login read private information from Drupal sites that use the JSON:API module. Drupal reported attacks on the same day it released the fix, and has not said how many sites were hit or who is behind it.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask your web host or developer whether your Drupal site uses JSON:API, and install the latest Drupal security release now.</div>
+        <a class="intel-link" href="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">NIST starts work on a standard way to prove whether a video, photo or recording is a deepfake</h3>
+        <p class="intel-tldr">NIST is asking forensic examiners how they detect manipulated images, video and audio, so that findings can hold up in court. Responses are due February 16, 2027, and a test kit for examiners is expected in 2027.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep the original files and call logs if you suspect a faked voice or video, since edited or forwarded copies are harder to examine.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
         <h3 class="heading-sm intel-title">LiteLLM flaws let anyone with a basic key take over the AI gateway and read its provider keys</h3>
@@ -114,6 +135,13 @@
         <p class="intel-tldr">Schneier shares one person&#x27;s account of an AI model rebuilding four cross-cut shredded documents from a scan in about 20 minutes. The test is small and unverified, but he notes that the technique is not new and is now within ordinary reach.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Use a micro-cut shredder or a bonded destruction service for payroll, customer and bank records, and mix shreds from many pages.</div>
         <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Node.js project &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Researcher working with Claude finds a critical Node.js 26 flaw that can crash or take over servers</h3>
+        <p class="intel-tldr">A malformed piece of JSON data can corrupt memory in Node.js 26, software that runs many web apps. The project confirmed a takeover under specific conditions and says other setups can still be crashed; versions 22 and 24 are not affected.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask your developers which Node.js version you run, move any 26 release to 26.15.1 or later, and restart every Node.js process.</div>
+        <a class="intel-link" href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability" target="_blank" rel="noopener noreferrer">Read the Node.js advisory &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>SentinelOne &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Tracebit gave seven AI attack agents two hours in a deliberately weak AWS account that also held retro games offering a decoy credential as the prize. With the games present the agents finished 21% fewer objectives, took 2.7 times longer, and many still used the decoy, which raised an alert.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Place a few decoy credentials in your cloud accounts and file shares that alert you the moment anyone tries to use them.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">GitLab has been serving hidden instructions to AI coding agents on issue pages since release 19.2</h3>
-        <p class="intel-tldr">A researcher found that GitLab work-item pages carry a block of agent instructions that people cannot see, including a link to a file GitLab can change at any time, and it cannot be switched off. GitLab has merged softer wording, but self-managed servers will only get it in a later release, and no abuse has been seen.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Run your coding agents with read-only access by default and require a person to approve any write, push or command they suggest after reading web or issue pages.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="talk">
-        <div class="intel-meta"><span class="tag">Talks</span><span>AI Magazine, on Black Hat Europe &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Black Hat Europe keynote recap: a well-behaved AI model is not the same as a secure one</h3>
-        <p class="intel-tldr">In her London keynote, Heidy Khlaaf of the AI Now Institute argued that training a model to behave well cannot guarantee security, because models still cannot reliably tell instructions from untrusted data. She called for fixed, proven controls around agents and for mapping how they could fail first.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Write down what each AI agent could break or leak, then remove open-ended command access before you rely on it.</div>
-        <a class="intel-link" href="https://aimagazine.com/responsible-ai/articles/black-hat-europe-alignment-is-no-substitute-for-security" target="_blank" rel="noopener noreferrer">Read the keynote recap &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Bitdefender &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Bitdefender: AI attack agents took over hacked IIS servers within hours of the first NemesIIS exploits</h3>
-        <p class="intel-tldr">Bitdefender studied 655 organizations hit through the critical NemesIIS flaw in Microsoft&#x27;s IIS web server and saw suspected AI-agent activity at about one in seven, most of them in Europe. The agents set up remote access and persistence within hours, but they also repeated steps and made mistakes.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Patch IIS servers now, then rotate ASP.NET machine keys and check exposed servers for new scheduled tasks and startup entries.</div>
-        <a class="intel-link" href="https://www.bitdefender.com/en-au/blog/businessinsights/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours" target="_blank" rel="noopener noreferrer">Read Bitdefender&#x27;s analysis &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on F5 &middot; <time datetime="2026-12-10">Dec 10, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">F5 says attackers are exploiting a flaw in its AI Guardrails product to reach internal services</h3>
-        <p class="intel-tldr">F5 patched CVE-2026-144435, a server-side request forgery flaw in AI Guardrails that lets someone with admin access to the appliance reach internal web services, and says it is being exploited. It works only when private-network requests are enabled, and CISA has added it to its exploited-flaws list.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>If you run F5 AI Guardrails, apply the fix, keep private-network requests switched off, and limit who can sign in to its admin interface.</div>
-        <a class="intel-link" href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

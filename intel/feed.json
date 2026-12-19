@@ -12,6 +12,46 @@
   "items": [
     {
       "cat": "news",
+      "source": "BleepingComputer",
+      "date": "2026-12-19",
+      "title": "Fake fixes posted on Codex and Claude Code bug reports trick users into installing malware",
+      "tldr": "Attackers answered GitHub bug reports for OpenAI Codex, Claude Code and other projects with made-up fixes that ask people to run a PowerShell command, which downloads malware. A researcher counted 50 such comments across 45 projects, and at least one person appears to have run the command.",
+      "smb": "Tell staff not to run commands from issue comments; if someone did, treat that PC as compromised and change its passwords and tokens from a clean one.",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "link_label": "Read the BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "SecurityWeek",
+      "date": "2026-12-18",
+      "title": "A second Drupal flaw found by Anthropic's AI scanner is under attack",
+      "tldr": "CVE-2026-154269 lets someone without a login read private information from Drupal sites that use the JSON:API module. Drupal reported attacks on the same day it released the fix, and has not said how many sites were hit or who is behind it.",
+      "smb": "Ask your web host or developer whether your Drupal site uses JSON:API, and install the latest Drupal security release now.",
+      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security",
+      "date": "2026-12-18",
+      "title": "NIST starts work on a standard way to prove whether a video, photo or recording is a deepfake",
+      "tldr": "NIST is asking forensic examiners how they detect manipulated images, video and audio, so that findings can hold up in court. Responses are due February 16, 2027, and a test kit for examiners is expected in 2027.",
+      "smb": "Keep the original files and call logs if you suspect a faked voice or video, since edited or forwarded copies are harder to examine.",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "news",
+      "source": "Node.js project",
+      "date": "2026-12-17",
+      "title": "Researcher working with Claude finds a critical Node.js 26 flaw that can crash or take over servers",
+      "tldr": "A malformed piece of JSON data can corrupt memory in Node.js 26, software that runs many web apps. The project confirmed a takeover under specific conditions and says other setups can still be crashed; versions 22 and 24 are not affected.",
+      "smb": "Ask your developers which Node.js version you run, move any 26 release to 26.15.1 or later, and restart every Node.js process.",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "link_label": "Read the Node.js advisory"
+    },
+    {
+      "cat": "news",
       "source": "The Hacker News",
       "date": "2026-12-18",
       "title": "LiteLLM flaws let anyone with a basic key take over the AI gateway and read its provider keys",
