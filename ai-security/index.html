@@ -63,15 +63,36 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>49</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>10</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Express Gazette, on BBC reporting &middot; <time datetime="2026-12-20">Dec 20, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Pindrop: AI agents have placed more than 2.6 million calls to US business phone lines since July</h3>
+        <p class="intel-tldr">Security firm Pindrop says AI agents now phone the US businesses it monitors in large numbers, and one bot called 60 financial institutions more than 350 times. Banks are reacting: Wells Fargo&#x27;s terms now treat actions a bot takes as the customer&#x27;s own, and HSBC warned users not to give AI bots their login details.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Decide how your phone line handles AI callers, and require a callback or one-time code before a caller can change payment details or account access.</div>
+        <a class="intel-link" href="https://www.express-gazette.com/technology-ai/ai-voice-bots-are-making-millions-of-customer-service-calls-and-call-centres-are-still-adapting-300170" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>GRC Report &middot; <time datetime="2026-12-19">Dec 19, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">EU agencies say AI attack frameworks have already been used against organizations in several member states</h3>
+        <p class="intel-tldr">ENISA, the EU CSIRTs Network and Europol issued a joint warning that AI tools able to find flaws, build exploits from patches and abuse exposed secrets with little human oversight are speeding up attacks. ENISA also opened a public consultation on a draft advisory for defending against AI-powered threats.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Remove secrets from code and config files, cut admin rights to what each account needs, and patch internet-facing systems within days.</div>
+        <a class="intel-link" href="https://www.grcreport.com/post/eu-cybersecurity-authorities-warn-of-rising-cyber-threats-and-ai-driven-attacks" target="_blank" rel="noopener noreferrer">Read the GRC Report article &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer &middot; <time datetime="2026-12-19">Dec 19, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Fake fixes posted on Codex and Claude Code bug reports trick users into installing malware</h3>
         <p class="intel-tldr">Attackers answered GitHub bug reports for OpenAI Codex, Claude Code and other projects with made-up fixes that ask people to run a PowerShell command, which downloads malware. A researcher counted 50 such comments across 45 projects, and at least one person appears to have run the command.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Tell staff not to run commands from issue comments; if someone did, treat that PC as compromised and change its passwords and tokens from a clean one.</div>
         <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>CyberScoop &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Microsoft moves its post-quantum encryption deadline up to the end of 2027, citing AI-found attacks</h3>
+        <p class="intel-tldr">Microsoft now plans to move its critical products and services to hybrid post-quantum cryptography by the end of 2027, two years early, because AI labs showed AI can find new attacks on today&#x27;s encryption. It also joined an industry alliance on post-quantum encryption and will publish a roadmap in January.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List the systems and vendors that handle your encrypted data, and ask each one when it will support post-quantum or hybrid encryption.</div>
+        <a class="intel-link" href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/" target="_blank" rel="noopener noreferrer">Read the CyberScoop report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>AWS Security Blog &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">Infrawatch says a likely Chinese-speaking actor used the Artex AI pentest framework to plant web shells on servers at 65 federal, state and local bodies via the NemesIIS flaw. Huntress counts more than 3,000 affected organizations, and ransomware gangs are now using the same bug.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Find every internet-facing IIS or ASP.NET server, patch and restart it, then check it for web shells, because patching does not remove an intruder.</div>
         <a class="intel-link" href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on an AP report &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">White House orders a federal cyber review as AI-fueled attacks hit state systems</h3>
-        <p class="intel-tldr">After attacks took down payroll and unemployment systems in more than a dozen states, President Trump signed a memo ordering a review of civilian agencies and basic security rules for states that get some federal grants. It also tells agencies to use advanced AI for defense and urges firms to share threat information.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Expect stricter security terms in government grants and contracts, and check now that you have MFA, tested backups and a patch plan.</div>
-        <a class="intel-link" href="https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/" target="_blank" rel="noopener noreferrer">Read the story &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Daniel Miessler, Unsupervised Learning &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Miessler hears that some breached companies are being turned away by incident responders</h3>
-        <p class="intel-tldr">In his weekly newsletter, Daniel Miessler says the wave of AI-driven intrusions is real and passes on Dave Kennedy&#x27;s report that some victims cannot get incident response help because responders are full. He also doubts that the Artex framework is behind every attack it is blamed for.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Sign an incident response retainer or agree a call-out plan with your IT provider now, before you need one.</div>
-        <a class="intel-link" href="https://newsletter.danielmiessler.com/p/unsupervised-learning-no-553-10ff29f2b7c7a3bf" target="_blank" rel="noopener noreferrer">Read the newsletter &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Security Affairs, on Anthropic &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Anthropic raises its risk rating for AI that helps build the next AI and delays its next training run</h3>
-        <p class="intel-tldr">Anthropic now rates the catastrophic risk from using its models to build their successors as uncertain, up from low in August, and says its newest model is harder to predict. It delayed training its next model to January to tighten security and barred customers from using its models to build code-breaking methods.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask each AI vendor you rely on for its latest risk report and record any limits it puts on how your team may use its models.</div>
-        <a class="intel-link" href="https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html" target="_blank" rel="noopener noreferrer">Read the Security Affairs report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
