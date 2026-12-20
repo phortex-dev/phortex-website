@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "title": "FreshBooks accounting, payments and payroll are still offline after a security threat",
-      "why": "FreshBooks isolated its systems after finding a security threat on December 17. As of Saturday morning everything, including payroll and support, was still down. It sees no sign that account data was affected and aims to restore service this weekend.",
-      "action": "List the invoices, bills and payroll due this week and handle them another way. Once service returns, export a copy of your books. Be wary of emails posing as FreshBooks.",
+      "title": "ID-check company breach exposes Coinbase customers; Booking.com reports a similar one",
+      "why": "Coinbase dropped AU10TIX, which checks ID documents, after a breach there exposed data on a small group of customers. Booking.com says IDs sent to a vendor it has not named may be exposed. Coinbase says no SSNs, logins or bank details were taken.",
+      "action": "List every vendor that holds ID scans for your customers or staff, and ask each how long it keeps them and to delete what you no longer need. Be wary of messages that cite your ID.",
       "heat": 5,
-      "cat": "cloud",
-      "source_name": "FreshBooks Status",
-      "source_url": "https://status.freshbooks.com/"
+      "cat": "breach",
+      "source_name": "crypto.news",
+      "source_url": "https://crypto.news/coinbase-au10tix-customer-data-breach/"
     },
     {
-      "title": "AdvancedMD medical office software stays offline for a third day",
-      "why": "AdvancedMD shut its whole platform on December 17 over a security concern and said Saturday it would likely stay down through the end of the day. The investigation continues, and practices are working on paper.",
-      "action": "Ask AdvancedMD about its free temporary access to the iPrescribe app if you use its e-prescribing. Keep paper schedules, and ask in writing whether patient data was involved.",
-      "heat": 4,
-      "cat": "cloud",
-      "source_name": "Neowin",
-      "source_url": "https://www.neowin.net/news/advancedmd-still-down-shares-some-free-resource-as-ongoing-multi-day-outage-continues/"
-    },
-    {
-      "title": "Ransomware at Polish energy company Orlen disrupts fuel stations in several countries",
-      "why": "The December 17 attack disrupted card payments and gas trading, and closed all 30 Orlen stations in Lithuania. Refineries kept running. Poland's digital minister confirmed ransomware was used; officials have not formally said who did it.",
-      "action": "Plan how you would take payments and serve customers for a day without your main systems, and test that you can restore from a backup kept offline.",
-      "heat": 4,
-      "cat": "ransomware",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
-    },
-    {
-      "title": "ServiceNow flaw was exploited before the fix; self-hosted customers must patch",
-      "why": "ServiceNow says it saw limited attacks using a 9.3-rated flaw that can let someone run code without a login. It has already updated the instances it hosts and told affected customers. Self-hosted customers have to install the update themselves.",
-      "action": "Install the update in ServiceNow advisory KB3241765 if you or a partner host your own instance. If ServiceNow hosts it, confirm your patch level and check for a notice.",
+      "title": "Microsoft says some Windows 11 PCs need a reinstall to get December's security fixes",
+      "why": "New since December 15: PCs where update KB5135566 fails with error 0x800f081f should now try to repair themselves. If that fails, Microsoft says to reinstall Windows in place, which keeps files and apps. A permanent fix has no date.",
+      "action": "Check update history for KB5135566. If it keeps failing, back up, then open Settings, System, Recovery and choose Reinstall now under Fix problems using Windows Update.",
       "heat": 4,
       "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+      "source_name": "TechRepublic",
+      "source_url": "https://www.techrepublic.com/article/news-windows-11-december-update-repair/"
     },
     {
-      "title": "Two more Acronis backup plugin flaws are being exploited on cPanel web servers",
-      "why": "The flaws let someone who already has limited access to a server gain higher privileges, a risk on shared web hosting. Acronis reports limited, targeted attacks, and CISA added both to its exploited list on Friday.",
-      "action": "Update the Acronis plugin for cPanel & WHM to 1.9.3.1040; on 1.9.4, move back to 1.9.3 first. If a company hosts your website, ask whether it uses the plugin and has updated.",
+      "title": "Deloitte breach exposed payroll data of nearly 390,000 US employees",
+      "why": "Someone got into Deloitte's internal US payroll records, which include Social Security numbers, pay and bank account details. Deloitte found it on September 21 and is now sending letters. It says no clients or client systems were affected.",
+      "action": "Limit who can open or export payroll records, require MFA on that system, and turn on alerts for large exports. If you get a Deloitte letter, freeze your credit.",
       "heat": 4,
-      "cat": "patch",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+      "cat": "breach",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
     },
     {
-      "title": "VMware fixes 13 flaws, including ones that let a virtual machine take over its host",
-      "why": "Broadcom's updates cover ESX, vCenter, Workstation, Fusion and Remote Console. Three critical flaws could let someone with admin rights inside a virtual machine run code on the host computer. The report does not mention any attacks so far.",
-      "action": "Update ESX 8.0 to 80U3m, vCenter 8.0 to U3n, and Workstation and Fusion to 26H2. Until then, turn off 3D graphics on virtual machines that don't need it.",
+      "title": "OhioHealth notifies about 3 million people of a July data breach",
+      "why": "The Ohio hospital system says an intruder copied patient and provider data between July 20 and 24, including Social Security and medical record numbers. A business associate's systems were also entered. It has seen no sign of misuse.",
+      "action": "Keep a current list of where you store Social Security numbers, so a breach review takes days, not months. Ohio patients: watch for a letter and use the free credit monitoring.",
       "heat": 4,
+      "cat": "breach",
+      "source_name": "Becker's Hospital Review",
+      "source_url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/ohiohealth-notifies-3-million-patients-providers-of-data-breach/"
+    },
+    {
+      "title": "Fake fixes posted on GitHub bug reports trick people into installing malware",
+      "why": "Attackers left 50 comments across 45 projects, including OpenAI Codex, Claude Code and Audacity. Each poses as a helpful fix and asks the reader to paste a PowerShell command that installs malware. There is no evidence Codex or Claude Code were hacked.",
+      "action": "Tell staff never to paste commands from online comments into PowerShell. If someone did, take the PC offline and change their passwords and access keys from a clean device.",
+      "heat": 3,
+      "cat": "malware",
+      "source_name": "Windows Forum",
+      "source_url": "https://windowsforum.com/news/github-bug-reports-used-to-push-malware-through-fake-powershell-fixes.457702/"
+    },
+    {
+      "title": "Oracle fixes a 24-year-old database flaw that needs no password to exploit",
+      "why": "The 9.8-rated flaw is in a web feature of Oracle Database that is reachable by default. Researchers used it to run commands on a server running the free edition. The report says no working public exploit exists, and it does not mention attacks.",
+      "action": "Ask whoever runs your Oracle database to install the December 2026 update. Until then, allow only trusted computers to reach port 1521 and block unused web access on 8080.",
+      "heat": 3,
       "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
     }
   ]
 }
