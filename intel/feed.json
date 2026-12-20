@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "threat_of_the_week": {
     "source": "Help Net Security, on Socket research",
     "date": "2026-12-09",
@@ -10,6 +10,46 @@
     "link_label": "Read the Help Net Security report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "AWS Security Blog",
+      "date": "2026-12-18",
+      "title": "AWS: leaked access keys opened the door in nearly half of the incidents it has handled since August",
+      "tldr": "AWS reviewed customer incidents since August and found nearly half began with a long-lived access key left somewhere public, such as a code repository. About a third used credentials taken from a server, often one still allowing an older metadata setting, as tools like ARTEX hit familiar gaps faster.",
+      "smb": "Replace long-lived AWS access keys with short-lived roles, require IMDSv2 on every server, and turn on GuardDuty in all accounts and regions.",
+      "url": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+      "link_label": "Read the AWS guidance"
+    },
+    {
+      "cat": "news",
+      "source": "Datadog Security Labs",
+      "date": "2026-12-18",
+      "title": "An AI coding agent built a working Oracle Database exploit for under $25",
+      "tldr": "Datadog researchers had an AI agent build and test an attack on Oracle24Shell (CVE-2026-127507), a flaw that lets someone without a login run code on Oracle databases. Datadog had seen no real attacks as of December 17, but scanning began about ten hours after a public exploit appeared.",
+      "smb": "Ask whoever runs your Oracle databases to install the December 2026 update, and limit listener access to trusted systems until it is done.",
+      "url": "https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/",
+      "link_label": "Read the Datadog research"
+    },
+    {
+      "cat": "news",
+      "source": "Okta Threat Intelligence",
+      "date": "2026-12-17",
+      "title": "Okta: AI-driven intruders used stolen admin logins at chipmakers and media firms, where MFA was not required",
+      "tldr": "Okta tracked a group using ARTEX and similar AI tools against mostly US semiconductor and media organizations, and says it is likely aligned with Chinese state interests. Some break-ins worked, most often through a stolen login for a powerful account, and wherever a password got them in, MFA was not required.",
+      "smb": "Require MFA on every admin and service account, and replace long-lived API tokens or limit them to known network addresses.",
+      "url": "https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/",
+      "link_label": "Read the Okta research"
+    },
+    {
+      "cat": "voices",
+      "source": "Joe Marshall, Cisco Talos",
+      "date": "2026-12-17",
+      "title": "Marshall: incident responders are booked up, and 30 days to patch is now far too long",
+      "tldr": "Joe Marshall of Cisco Talos writes that AI attack tools scan and collect passwords around the clock and look for machines without endpoint protection. He says incident response retainers are booked up across the industry, so companies should get the basics in order before they need help.",
+      "smb": "Confirm now who would respond to a break-in and whether they have capacity, then check that every computer and server has endpoint protection.",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "link_label": "Read the Talos newsletter"
+    },
     {
       "cat": "news",
       "source": "BleepingComputer",
@@ -3317,6 +3357,12 @@
       "outlet": "Root Evidence",
       "focus": "Which software flaws actually lead to financial loss, and what to patch first.",
       "url": "https://www.scworld.com/contributor/jeremiah-grossman"
+    },
+    {
+      "name": "Joe Marshall",
+      "outlet": "Cisco Talos",
+      "focus": "Threat Source newsletter: what Talos incident responders are seeing, and how defenders cope.",
+      "url": "https://blog.talosintelligence.com/"
     }
   ]
 }

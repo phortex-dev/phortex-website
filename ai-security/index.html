@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 19, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 20, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,7 +63,7 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>49</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>2</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>49</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>10</span></button>
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
@@ -72,6 +72,20 @@
         <p class="intel-tldr">Attackers answered GitHub bug reports for OpenAI Codex, Claude Code and other projects with made-up fixes that ask people to run a PowerShell command, which downloads malware. A researcher counted 50 such comments across 45 projects, and at least one person appears to have run the command.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Tell staff not to run commands from issue comments; if someone did, treat that PC as compromised and change its passwords and tokens from a clean one.</div>
         <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>AWS Security Blog &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">AWS: leaked access keys opened the door in nearly half of the incidents it has handled since August</h3>
+        <p class="intel-tldr">AWS reviewed customer incidents since August and found nearly half began with a long-lived access key left somewhere public, such as a code repository. About a third used credentials taken from a server, often one still allowing an older metadata setting, as tools like ARTEX hit familiar gaps faster.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Replace long-lived AWS access keys with short-lived roles, require IMDSv2 on every server, and turn on GuardDuty in all accounts and regions.</div>
+        <a class="intel-link" href="https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/" target="_blank" rel="noopener noreferrer">Read the AWS guidance &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Datadog Security Labs &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">An AI coding agent built a working Oracle Database exploit for under $25</h3>
+        <p class="intel-tldr">Datadog researchers had an AI agent build and test an attack on Oracle24Shell (CVE-2026-127507), a flaw that lets someone without a login run code on Oracle databases. Datadog had seen no real attacks as of December 17, but scanning began about ten hours after a public exploit appeared.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask whoever runs your Oracle databases to install the December 2026 update, and limit listener access to trusted systems until it is done.</div>
+        <a class="intel-link" href="https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/" target="_blank" rel="noopener noreferrer">Read the Datadog research &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
@@ -135,6 +149,20 @@
         <p class="intel-tldr">Schneier shares one person&#x27;s account of an AI model rebuilding four cross-cut shredded documents from a scan in about 20 minutes. The test is small and unverified, but he notes that the technique is not new and is now within ordinary reach.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Use a micro-cut shredder or a bonded destruction service for payroll, customer and bank records, and mix shreds from many pages.</div>
         <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Okta Threat Intelligence &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Okta: AI-driven intruders used stolen admin logins at chipmakers and media firms, where MFA was not required</h3>
+        <p class="intel-tldr">Okta tracked a group using ARTEX and similar AI tools against mostly US semiconductor and media organizations, and says it is likely aligned with Chinese state interests. Some break-ins worked, most often through a stolen login for a powerful account, and wherever a password got them in, MFA was not required.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Require MFA on every admin and service account, and replace long-lived API tokens or limit them to known network addresses.</div>
+        <a class="intel-link" href="https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/" target="_blank" rel="noopener noreferrer">Read the Okta research &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Joe Marshall, Cisco Talos &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Marshall: incident responders are booked up, and 30 days to patch is now far too long</h3>
+        <p class="intel-tldr">Joe Marshall of Cisco Talos writes that AI attack tools scan and collect passwords around the clock and look for machines without endpoint protection. He says incident response retainers are booked up across the industry, so companies should get the basics in order before they need help.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Confirm now who would respond to a break-in and whether they have capacity, then check that every computer and server has endpoint protection.</div>
+        <a class="intel-link" href="https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/" target="_blank" rel="noopener noreferrer">Read the Talos newsletter &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Node.js project &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
@@ -458,34 +486,6 @@
         <div class="intel-smb"><span>SMB takeaway</span>Ask each AI vendor you rely on for its latest risk report and record any limits it puts on how your team may use its models.</div>
         <a class="intel-link" href="https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html" target="_blank" rel="noopener noreferrer">Read the Security Affairs report &rarr;</a>
       </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>CNN, via Yahoo News &middot; <time datetime="2026-12-12">Dec 12, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Suspected AI-assisted attacks knock several states&#x27; unemployment sites offline; Maryland declares an emergency</h3>
-        <p class="intel-tldr">At least 17 states were reportedly targeted, and unemployment sites in nine, including Maryland, Texas and New Jersey, went down or were restricted. Maryland declared a state of emergency after its BEACON system was hit through a new Windows server flaw, and a federal criminal investigation is under way.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing Windows servers quickly and set an alert for any change to payroll or bank details in your HR and payment systems.</div>
-        <a class="intel-link" href="https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html" target="_blank" rel="noopener noreferrer">Read the CNN report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="talk">
-        <div class="intel-meta"><span class="tag">Talks</span><span>Cygrid, on Black Hat Europe 2026 &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Black Hat Europe recap: an audit found over 100 flaws in widely used MCP servers for AI assistants</h3>
-        <p class="intel-tldr">Cygrid&#x27;s recap covers an audit of MCP servers, which connect AI assistants to other software, including ones from Microsoft, Google and AWS; 39 of the flaws have CVE numbers. In the closing talk, Keren Elazari advised giving every AI tool an owner.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List every connector your AI tools use, name an owner for each, and remove or update the ones nobody can account for.</div>
-        <a class="intel-link" href="https://www.cygrid.io/about/newsroom/black-hat-europe-2026-takeaways" target="_blank" rel="noopener noreferrer">Read the conference recap &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>PostHog &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">PostHog: an MCP server bug opened the door to 329 stolen AI provider keys</h3>
-        <p class="intel-tldr">Analytics company PostHog says an attacker chained a bug in its MCP server with an old SQL injection flaw to reach internal systems between December 6 and 8. The attacker took 329 OpenAI, Anthropic, Google and other AI keys, many of them pasted by customers into prompts, queries and AI traces.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep API keys out of prompts, logs and AI traces, and rotate any key that has ever been pasted into an analytics or observability tool.</div>
-        <a class="intel-link" href="https://posthog.com/blog/posthog-attack-dec-2026" target="_blank" rel="noopener noreferrer">Read PostHog&#x27;s write-up &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Tracebit research &middot; <time datetime="2026-12-11">Dec 11, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Tracebit: planting decoy games in a cloud account slowed AI attack agents and exposed them</h3>
-        <p class="intel-tldr">Tracebit gave seven AI attack agents two hours in a deliberately weak AWS account that also held retro games offering a decoy credential as the prize. With the games present the agents finished 21% fewer objectives, took 2.7 times longer, and many still used the decoy, which raised an alert.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Place a few decoy credentials in your cloud accounts and file shares that alert you the moment anyone tries to use them.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
   </div>
@@ -575,6 +575,11 @@
         <div class="intel-voice-name">Jeremiah Grossman</div>
         <div class="intel-voice-outlet">Root Evidence</div>
         <p>Which software flaws actually lead to financial loss, and what to patch first.</p>
+      </a>
+      <a class="card intel-voice" href="https://blog.talosintelligence.com/" target="_blank" rel="noopener noreferrer">
+        <div class="intel-voice-name">Joe Marshall</div>
+        <div class="intel-voice-outlet">Cisco Talos</div>
+        <p>Threat Source newsletter: what Talos incident responders are seeing, and how defenders cope.</p>
       </a>
     </div>
   </div>
