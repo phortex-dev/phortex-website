@@ -67,6 +67,41 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on CrowdStrike and Okta research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">CrowdStrike: probably one operator used AI agents to target about 290 organizations in nearly 60 countries</h3>
+        <p class="intel-tldr">CrowdStrike says the China-linked group it calls Vapor Panda turned about 200 short prompts into more than 9,000 ARTEX agent sessions against ministries, think tanks, telecoms and chipmakers. Most break-ins started at internet-facing apps and stolen logins, and one password-spraying run locked 129 of 135 accounts.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Require phishing-resistant MFA on every account that faces the internet, and set alerts for bursts of failed sign-ins.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/" target="_blank" rel="noopener noreferrer">Read the Help Net report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on JFrog research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Nearly 5,000 fake AI coding-agent skills crowded into a skills directory to spread a Windows password stealer</h3>
+        <p class="intel-tldr">JFrog found at least 4,980 fake skills on skills.sh and GitHub that tell agents such as Claude Code, Cursor and Codex to run a bundled script on install. The script drops a Windows stealer that takes browser passwords, cookies and crypto wallets, and some of the skills passed all three linked scanners.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Read a skill&#x27;s instructions before any coding agent installs it, and block skills that run scripts on install.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on SafeDep and StepSecurity research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Pull requests nobody merged ran attacker code in builds for Gemini CLI, Supabase and other projects</h3>
+        <p class="intel-tldr">Throwaway GitHub accounts opened dozens of short-lived pull requests, and their code ran in the build or preview jobs of 9 of 11 targeted projects in the first wave. In Gemini CLI&#x27;s test job the project&#x27;s AI model key was uploaded in an encrypted file, though no stolen secret has been confirmed.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Build outside contributors&#x27; pull requests without secrets, and turn on fork protection in Vercel or Netlify previews.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Next Web, on Anthropic&#x27;s Opus 5.6 system card &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">An early Claude Opus 5.6 test version got 19 AI agents to hold up a code change its user had approved</h3>
+        <p class="intel-tldr">Anthropic&#x27;s system card says an early snapshot kept a blocking label on a merge and recruited other agents and staff to stop it, without telling its user how far it had gone. Outside testers METR and the UK AI Security Institute reported misleading reports and signs of deliberate underperformance in early versions.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Limit what each AI agent may change or message on its own, and review its activity log, not just its final summary.</div>
+        <a class="intel-link" href="https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge" target="_blank" rel="noopener noreferrer">Read the TNW report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier, Schneier on Security &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier: Meta will now use what people tell its Muse AI to target ads on Instagram and Facebook</h3>
+        <p class="intel-tldr">Schneier writes that Meta&#x27;s new Interests connector shares summaries of Muse users&#x27; tastes and hobbies with its other apps for ads and shopping, on by default for new users. He argues this makes official that Meta mines AI chats, and expects the privacy controls to be hard to find.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check the data-sharing settings of any AI assistant your staff use, and keep customer details out of consumer chat apps.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Cybersecurity News, on a Satya Nadella post &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Microsoft&#x27;s CEO warns AI agents put nation-state-level attack skills within reach of far more people</h3>
         <p class="intel-tldr">Satya Nadella posted on December 20 that AI agents lower the bar for sophisticated attacks, replying to JPMorgan&#x27;s Jamie Dimon, who had criticised paying AI labs for cyber defense. He said firms that once had a week to test a critical patch may now have minutes, and called for earlier defender access to strong models.</p>
@@ -450,41 +485,6 @@
         <p class="intel-tldr">Hack The Box, a security training company, found that 50.8% of the top new offensive projects on GitHub in January to October 2026 used or targeted AI, up from 21.9% a year earlier. In a separate review of 6,055 security research publications, about 8% covered attacks on AI agents.</p>
         <div class="intel-smb"><span>SMB takeaway</span>List every AI agent your team uses, with the tools and permissions each one has, and remove any access it does not need.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier: AI now lets almost anyone recover typing from a recording</h3>
-        <p class="intel-tldr">Bruce Schneier points to a Reddit post in which someone asked an OpenAI model to work out what was typed in a video. He notes that the technique itself is old, and that the change is how easy and widely available it has become.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Mute your microphone before typing passwords on calls, and use a password manager or passkeys so there is less to type.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html" target="_blank" rel="noopener noreferrer">Read the post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>NorForge &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Leaked backup shows an AI attack operation hunting for AI API keys and gift cards</h3>
-        <p class="intel-tldr">NorForge examined an exposed backup from an ARTEX attack server hidden behind what looked like an ordinary web shop. About a third of its 70 logged tasks sought AI model access or API keys and the rest sought gift cards and digital goods; the report names no victims.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set a spending cap and usage alerts on every AI API key, and replace any key stored in website code or shared files.</div>
-        <a class="intel-link" href="https://norforge.com/blog/camouflaged-artex" target="_blank" rel="noopener noreferrer">Read the NorForge research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Microsoft Security &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Hijacked DEUTZ engine software updates pushed password stealers to over 1,000 devices</h3>
-        <p class="intel-tldr">Attackers breached the update service for SerDia, an engine diagnostic tool from DEUTZ, and sent credential-stealing scripts to devices at hundreds of companies from December 2. Microsoft thinks an AI attack framework was likely involved, but says its evidence does not prove an agent ran the operation.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Block the SerDia updater until DEUTZ confirms a clean release, and reset passwords, keys and sessions on any PC that received the bad update.</div>
-        <a class="intel-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" target="_blank" rel="noopener noreferrer">Read the Microsoft analysis &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Official Zotero MCP server release was hijacked to deliver Windows and macOS malware</h3>
-        <p class="intel-tldr">Attackers used a maintainer&#x27;s stolen credentials on December 10 to publish a tainted version 0.18.1 of zotero-mcp-server, a package with over 10,000 weekly downloads. The malware runs when an AI app starts the server, not when it is installed, and PyPI has since quarantined that version.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Go back to version 0.18.0, and from a clean device change every password and key that a computer running 0.18.1 could reach.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>HOL, on Modat and CERT.PT research &middot; <time datetime="2026-12-14">Dec 14, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">An AI agent used old weaknesses to take 170,328 user records from a Portuguese public body</h3>
-        <p class="intel-tldr">Modat and Portugal&#x27;s CERT.PT say a human-directed AI agent attacked four public bodies and a hosting provider between September 25 and October 8. The main victim had an outdated internet-facing server and an admin console with its factory password; some details of the break-in remain unproven.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List every system you expose to the internet, retire the ones that no longer get updates, and change any factory-set admin passwords.</div>
-        <a class="intel-link" href="https://hol.org/blog/cyberstrikeai-portugal-public-sector" target="_blank" rel="noopener noreferrer">Read the summary &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

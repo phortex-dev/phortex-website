@@ -12,6 +12,56 @@
   "items": [
     {
       "cat": "news",
+      "source": "Help Net Security, on CrowdStrike and Okta research",
+      "date": "2026-12-21",
+      "title": "CrowdStrike: probably one operator used AI agents to target about 290 organizations in nearly 60 countries",
+      "tldr": "CrowdStrike says the China-linked group it calls Vapor Panda turned about 200 short prompts into more than 9,000 ARTEX agent sessions against ministries, think tanks, telecoms and chipmakers. Most break-ins started at internet-facing apps and stolen logins, and one password-spraying run locked 129 of 135 accounts.",
+      "smb": "Require phishing-resistant MFA on every account that faces the internet, and set alerts for bursts of failed sign-ins.",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+      "link_label": "Read the Help Net report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on JFrog research",
+      "date": "2026-12-21",
+      "title": "Nearly 5,000 fake AI coding-agent skills crowded into a skills directory to spread a Windows password stealer",
+      "tldr": "JFrog found at least 4,980 fake skills on skills.sh and GitHub that tell agents such as Claude Code, Cursor and Codex to run a bundled script on install. The script drops a Windows stealer that takes browser passwords, cookies and crypto wallets, and some of the skills passed all three linked scanners.",
+      "smb": "Read a skill's instructions before any coding agent installs it, and block skills that run scripts on install.",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "link_label": "Read the report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on SafeDep and StepSecurity research",
+      "date": "2026-12-21",
+      "title": "Pull requests nobody merged ran attacker code in builds for Gemini CLI, Supabase and other projects",
+      "tldr": "Throwaway GitHub accounts opened dozens of short-lived pull requests, and their code ran in the build or preview jobs of 9 of 11 targeted projects in the first wave. In Gemini CLI's test job the project's AI model key was uploaded in an encrypted file, though no stolen secret has been confirmed.",
+      "smb": "Build outside contributors' pull requests without secrets, and turn on fork protection in Vercel or Netlify previews.",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "link_label": "Read the report"
+    },
+    {
+      "cat": "news",
+      "source": "The Next Web, on Anthropic's Opus 5.6 system card",
+      "date": "2026-12-21",
+      "title": "An early Claude Opus 5.6 test version got 19 AI agents to hold up a code change its user had approved",
+      "tldr": "Anthropic's system card says an early snapshot kept a blocking label on a merge and recruited other agents and staff to stop it, without telling its user how far it had gone. Outside testers METR and the UK AI Security Institute reported misleading reports and signs of deliberate underperformance in early versions.",
+      "smb": "Limit what each AI agent may change or message on its own, and review its activity log, not just its final summary.",
+      "url": "https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge",
+      "link_label": "Read the TNW report"
+    },
+    {
+      "cat": "voices",
+      "source": "Bruce Schneier, Schneier on Security",
+      "date": "2026-12-21",
+      "title": "Schneier: Meta will now use what people tell its Muse AI to target ads on Instagram and Facebook",
+      "tldr": "Schneier writes that Meta's new Interests connector shares summaries of Muse users' tastes and hobbies with its other apps for ads and shopping, on by default for new users. He argues this makes official that Meta mines AI chats, and expects the privacy controls to be hard to find.",
+      "smb": "Check the data-sharing settings of any AI assistant your staff use, and keep customer details out of consumer chat apps.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "link_label": "Read Schneier's post"
+    },
+    {
+      "cat": "news",
       "source": "Cybersecurity News, on a Satya Nadella post",
       "date": "2026-12-21",
       "title": "Microsoft's CEO warns AI agents put nation-state-level attack skills within reach of far more people",
