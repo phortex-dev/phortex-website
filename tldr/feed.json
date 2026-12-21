@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "Guitar Center says a breach exposed payment card data of about 4.4 million people",
+      "why": "The music retailer found the intrusion on November 27 and told states on December 16. Filings list card numbers and financial account details; no SSNs or license numbers. It has not said how attackers got in.",
+      "action": "If you or your company bought from Guitar Center, check card statements and swap cards with odd charges. Ask your own card processor or web host how they watch for skimming.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "heat": 5,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "AdvancedMD confirms unauthorized activity and plans a partial restore today",
+      "why": "New since Friday: the medical office software maker now says it found unauthorized activity and shut down as a precaution. It aims to bring back limited features around midday December 21; it does not believe patient data was involved.",
+      "action": "Tell staff everyone must set a new password at first login, keep downtime procedures ready for claims, payments and e-prescribing, and verify any message claiming to be AdvancedMD.",
+      "source_name": "Forethreat",
+      "source_url": "https://forethreat.com/news/advancedmd-security-outage-dec-2026/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "FreshBooks is back online after a four-day shutdown; some features still off",
+      "why": "New since Friday: logins reopened Sunday, December 20. The invoice builder, automatic expense categorization and AI connections remain offline. FreshBooks says it has no sign customer account data was affected.",
+      "action": "Log in, check that recent invoices, payments and payroll look right, and treat emails about the outage that ask you to sign in or pay as suspect until checked on the status page.",
+      "source_name": "Neowin",
+      "source_url": "https://www.neowin.net/news/freshbooks-restores-services-after-security-threat-though-some-features-remain-offline/",
+      "heat": 4,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Fake install guides for AI coding tools rank at the top of Bing and steal passwords",
+      "why": "Pages copying install steps for Codex CLI, Claude Code, Gemini CLI and other tools appear in normal Bing results. The commands they give install malware that takes browser passwords, cookies, SSH keys and VPN logins.",
+      "action": "Tell staff to install software only from the vendor's own site or an approved store, and never paste install commands from a search result without checking the domain.",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/installfix-campaign",
+      "heat": 3,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Scammers plan a wave of fake bank calls over Christmas, using real bank numbers",
+      "why": "Security firm Resecurity says a criminal group is preparing spoofed calls that show a bank's real name and number and claim a suspicious purchase needs urgent action.",
+      "action": "Remind staff who handle company accounts to hang up and call the number on the card, and never share one-time codes or approve sign-in prompts they did not start.",
+      "source_name": "Malwarebytes",
+      "source_url": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
+      "heat": 3,
+      "cat": "phishing"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Rolex says attackers copied customer contact details from its systems",
+      "why": "Rolex SA told customers that an unknown attacker exported names, phone numbers, postal and email addresses in early December. It says banking details and passwords were not accessed and has not said how many people are affected.",
+      "action": "Expect convincing follow-up phishing after any brand breach; set up DMARC on your own domain so scammers cannot easily send mail that looks like it came from you.",
+      "source_name": "Cyberpress",
+      "source_url": "https://cyberpress.org/rolex-australia-data-breach/",
+      "heat": 2,
+      "cat": "breach"
+    },
     {
       "date": "2026-12-20",
       "title": "ID-check company breach exposes Coinbase customers; Booking.com reports a similar one",

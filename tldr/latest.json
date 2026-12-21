@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "title": "ID-check company breach exposes Coinbase customers; Booking.com reports a similar one",
-      "why": "Coinbase dropped AU10TIX, which checks ID documents, after a breach there exposed data on a small group of customers. Booking.com says IDs sent to a vendor it has not named may be exposed. Coinbase says no SSNs, logins or bank details were taken.",
-      "action": "List every vendor that holds ID scans for your customers or staff, and ask each how long it keeps them and to delete what you no longer need. Be wary of messages that cite your ID.",
+      "title": "Guitar Center says a breach exposed payment card data of about 4.4 million people",
+      "why": "The music retailer found the intrusion on November 27 and told states on December 16. Filings list card numbers and financial account details; no SSNs or license numbers. It has not said how attackers got in.",
+      "action": "If you or your company bought from Guitar Center, check card statements and swap cards with odd charges. Ask your own card processor or web host how they watch for skimming.",
       "heat": 5,
       "cat": "breach",
-      "source_name": "crypto.news",
-      "source_url": "https://crypto.news/coinbase-au10tix-customer-data-breach/"
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
     },
     {
-      "title": "Microsoft says some Windows 11 PCs need a reinstall to get December's security fixes",
-      "why": "New since December 15: PCs where update KB5135566 fails with error 0x800f081f should now try to repair themselves. If that fails, Microsoft says to reinstall Windows in place, which keeps files and apps. A permanent fix has no date.",
-      "action": "Check update history for KB5135566. If it keeps failing, back up, then open Settings, System, Recovery and choose Reinstall now under Fix problems using Windows Update.",
-      "heat": 4,
-      "cat": "patch",
-      "source_name": "TechRepublic",
-      "source_url": "https://www.techrepublic.com/article/news-windows-11-december-update-repair/"
-    },
-    {
-      "title": "Deloitte breach exposed payroll data of nearly 390,000 US employees",
-      "why": "Someone got into Deloitte's internal US payroll records, which include Social Security numbers, pay and bank account details. Deloitte found it on September 21 and is now sending letters. It says no clients or client systems were affected.",
-      "action": "Limit who can open or export payroll records, require MFA on that system, and turn on alerts for large exports. If you get a Deloitte letter, freeze your credit.",
+      "title": "AdvancedMD confirms unauthorized activity and plans a partial restore today",
+      "why": "New since Friday: the medical office software maker now says it found unauthorized activity and shut down as a precaution. It aims to bring back limited features around midday December 21; it does not believe patient data was involved.",
+      "action": "Tell staff everyone must set a new password at first login, keep downtime procedures ready for claims, payments and e-prescribing, and verify any message claiming to be AdvancedMD.",
       "heat": 4,
       "cat": "breach",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+      "source_name": "Forethreat",
+      "source_url": "https://forethreat.com/news/advancedmd-security-outage-dec-2026/"
     },
     {
-      "title": "OhioHealth notifies about 3 million people of a July data breach",
-      "why": "The Ohio hospital system says an intruder copied patient and provider data between July 20 and 24, including Social Security and medical record numbers. A business associate's systems were also entered. It has seen no sign of misuse.",
-      "action": "Keep a current list of where you store Social Security numbers, so a breach review takes days, not months. Ohio patients: watch for a letter and use the free credit monitoring.",
+      "title": "FreshBooks is back online after a four-day shutdown; some features still off",
+      "why": "New since Friday: logins reopened Sunday, December 20. The invoice builder, automatic expense categorization and AI connections remain offline. FreshBooks says it has no sign customer account data was affected.",
+      "action": "Log in, check that recent invoices, payments and payroll look right, and treat emails about the outage that ask you to sign in or pay as suspect until checked on the status page.",
       "heat": 4,
-      "cat": "breach",
-      "source_name": "Becker's Hospital Review",
-      "source_url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/ohiohealth-notifies-3-million-patients-providers-of-data-breach/"
+      "cat": "cloud",
+      "source_name": "Neowin",
+      "source_url": "https://www.neowin.net/news/freshbooks-restores-services-after-security-threat-though-some-features-remain-offline/"
     },
     {
-      "title": "Fake fixes posted on GitHub bug reports trick people into installing malware",
-      "why": "Attackers left 50 comments across 45 projects, including OpenAI Codex, Claude Code and Audacity. Each poses as a helpful fix and asks the reader to paste a PowerShell command that installs malware. There is no evidence Codex or Claude Code were hacked.",
-      "action": "Tell staff never to paste commands from online comments into PowerShell. If someone did, take the PC offline and change their passwords and access keys from a clean device.",
+      "title": "Fake install guides for AI coding tools rank at the top of Bing and steal passwords",
+      "why": "Pages copying install steps for Codex CLI, Claude Code, Gemini CLI and other tools appear in normal Bing results. The commands they give install malware that takes browser passwords, cookies, SSH keys and VPN logins.",
+      "action": "Tell staff to install software only from the vendor's own site or an approved store, and never paste install commands from a search result without checking the domain.",
       "heat": 3,
       "cat": "malware",
-      "source_name": "Windows Forum",
-      "source_url": "https://windowsforum.com/news/github-bug-reports-used-to-push-malware-through-fake-powershell-fixes.457702/"
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/installfix-campaign"
     },
     {
-      "title": "Oracle fixes a 24-year-old database flaw that needs no password to exploit",
-      "why": "The 9.8-rated flaw is in a web feature of Oracle Database that is reachable by default. Researchers used it to run commands on a server running the free edition. The report says no working public exploit exists, and it does not mention attacks.",
-      "action": "Ask whoever runs your Oracle database to install the December 2026 update. Until then, allow only trusted computers to reach port 1521 and block unused web access on 8080.",
+      "title": "Scammers plan a wave of fake bank calls over Christmas, using real bank numbers",
+      "why": "Security firm Resecurity says a criminal group is preparing spoofed calls that show a bank's real name and number and claim a suspicious purchase needs urgent action.",
+      "action": "Remind staff who handle company accounts to hang up and call the number on the card, and never share one-time codes or approve sign-in prompts they did not start.",
       "heat": 3,
-      "cat": "patch",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+      "cat": "phishing",
+      "source_name": "Malwarebytes",
+      "source_url": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas"
+    },
+    {
+      "title": "Rolex says attackers copied customer contact details from its systems",
+      "why": "Rolex SA told customers that an unknown attacker exported names, phone numbers, postal and email addresses in early December. It says banking details and passwords were not accessed and has not said how many people are affected.",
+      "action": "Expect convincing follow-up phishing after any brand breach; set up DMARC on your own domain so scammers cannot easily send mail that looks like it came from you.",
+      "heat": 2,
+      "cat": "breach",
+      "source_name": "Cyberpress",
+      "source_url": "https://cyberpress.org/rolex-australia-data-breach/"
     }
   ]
 }
