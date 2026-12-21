@@ -1,15 +1,55 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "threat_of_the_week": {
-    "source": "Help Net Security, on Socket research",
-    "date": "2026-12-09",
-    "title": "Fake GitHub projects spread a stealer that takes whole Claude, Codex and Gemini settings folders",
-    "tldr": "Socket found more than 3,500 malicious GitHub repositories across 350-plus accounts, most posted in a 22-hour burst after months of staging. Posing as cracked tools, game cheats and AI apps, they install a Windows stealer that takes browser and wallet data plus whole AI coding tool folders, which can hold API keys.",
-    "smb": "Block cracked software and game tools on work PCs, and rotate AI tool API keys and tokens on any machine that ran an unknown download.",
-    "url": "https://helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer",
-    "link_label": "Read the Help Net Security report"
+    "source": "Fortune, via Yahoo News",
+    "date": "2026-12-21",
+    "title": "Australia's government and big retailers report new break-ins as attackers turn to swarms of AI agents",
+    "tldr": "Australia's Home Affairs department disclosed a contained breach of a public-facing system, and Kmart said order details leaked through its provider Yotpo, after incidents at Woolworths, Aldi and Australia Post. Okta's threat lead says attackers use swarms of AI agents that get in through neglected side systems.",
+    "smb": "List the side systems you rarely touch, such as old portals, test sites and vendor plugins, then patch them, put them behind a login or switch them off.",
+    "url": "https://www.yahoo.com/news/world/articles/swarms-ai-agents-drive-australia-084816656.html",
+    "link_label": "Read the Fortune report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Cybersecurity News, on a Satya Nadella post",
+      "date": "2026-12-21",
+      "title": "Microsoft's CEO warns AI agents put nation-state-level attack skills within reach of far more people",
+      "tldr": "Satya Nadella posted on December 20 that AI agents lower the bar for sophisticated attacks, replying to JPMorgan's Jamie Dimon, who had criticised paying AI labs for cyber defense. He said firms that once had a week to test a critical patch may now have minutes, and called for earlier defender access to strong models.",
+      "smb": "Shorten your patch window for internet-facing systems to days, and turn on automatic updates wherever your software supports them.",
+      "url": "https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks",
+      "link_label": "Read the report"
+    },
+    {
+      "cat": "news",
+      "source": "Dataconomy, on Kaspersky research",
+      "date": "2026-12-21",
+      "title": "Kaspersky: AI-driven attacks hit more than 1,000 organizations within a day of the NemesIIS patch",
+      "tldr": "Kaspersky says several groups ran automated, likely AI-driven attacks on unpatched Microsoft IIS servers from about a day after Microsoft's December 8 fix, targeting more than 1,000 organizations. Attackers planted web shells and stole ASP.NET machine keys, which can let them return even after the patch is in place.",
+      "smb": "If you run IIS and patched after December 8, check for web shells and rotate your ASP.NET machine keys rather than only installing the update.",
+      "url": "https://dataconomy.com/2026/12/21/ai-driven-attacks-hit-1000-organizations-hours-after/",
+      "link_label": "Read the Dataconomy report"
+    },
+    {
+      "cat": "voices",
+      "source": "Ankita Gupta, via Help Net Security",
+      "date": "2026-12-21",
+      "title": "Gupta: a hijacked AI agent can look like a busy, productive one, so watch what it touches",
+      "tldr": "Akto CEO Ankita Gupta told Help Net Security that compromised agents skip the pauses that give human attackers away and instead probe many systems in parallel. She said the commoner risks are excess access and bundled add-ons, citing one employee machine where about half of roughly 400 agent skills were malicious.",
+      "smb": "Give each AI agent its own login limited to its task, and keep a log of the tools it used and the records it changed.",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+      "link_label": "Read the interview"
+    },
+    {
+      "cat": "news",
+      "source": "The Record, on Chainalysis research",
+      "date": "2026-12-18",
+      "title": "Chainalysis: crypto theft passed $10 billion in 2026, and AI tools appear to be raising the attack rate",
+      "tldr": "Chainalysis counted more than $10 billion in stolen crypto this year, most of it tied to North Korean groups, including a $6.4 billion Binance theft that began with a fake job offer. Its research head said AI tools seem to be lifting the baseline rate of attacks.",
+      "smb": "Treat job offers or test tasks that ask staff to run files as a threat, and keep company crypto or payment keys off everyday work laptops.",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "link_label": "Read The Record report"
+    },
     {
       "cat": "news",
       "source": "The Express Gazette, on BBC reporting",
@@ -3393,6 +3433,12 @@
       "outlet": "Cisco Talos",
       "focus": "Threat Source newsletter: what Talos incident responders are seeing, and how defenders cope.",
       "url": "https://blog.talosintelligence.com/"
+    },
+    {
+      "name": "Ankita Gupta",
+      "outlet": "Akto",
+      "focus": "Monitoring and securing AI agents and the tools and MCP servers they connect to",
+      "url": "https://www.akto.io/"
     }
   ]
 }
