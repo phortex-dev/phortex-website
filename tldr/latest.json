@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
-      "title": "Guitar Center says a breach exposed payment card data of about 4.4 million people",
-      "why": "The music retailer found the intrusion on November 27 and told states on December 16. Filings list card numbers and financial account details; no SSNs or license numbers. It has not said how attackers got in.",
-      "action": "If you or your company bought from Guitar Center, check card statements and swap cards with odd charges. Ask your own card processor or web host how they watch for skimming.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "title": "Stolen Ivanti cloud service desk logins were used to get into Microsoft 365 tenants",
+      "why": "Ivanti took its cloud ITSM service offline after attackers took integration secrets customers had stored there. Microsoft says a group it calls Storm-3429 used them to read directories and search mailboxes without any user sign-in.",
+      "action": "Rotate every secret and API key you gave Ivanti's cloud service desk, starting with email and identity, then check Entra ID app sign-ins since December 17.",
       "heat": 5,
-      "cat": "breach"
+      "cat": "cloud",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
     },
     {
-      "title": "LastPass warns of phishing that relays master passwords and codes in real time",
-      "why": "Since December 16, emails from hijacked accounts pose as LastPass security alerts and lead to a convincing fake login that passes passwords and one-time codes to the real service. LastPass has not said if any accounts were taken.",
-      "action": "Have staff open LastPass directly rather than click alert emails, move admins to passkeys or security keys, and reset the master password from another device if it was entered.",
+      "title": "Click (ClickDimensions) goes offline after its app secrets were abused in Microsoft 365",
+      "why": "Huntress found an attacker using the marketing platform's customer app secrets to get Microsoft tokens in 18 Microsoft 365 and Google Workspace tenants, and in one case adding new secrets to keep access.",
+      "action": "Remove the Click app's client secret in Entra ID (on-premises users: change its service account password) and don't add a new one until Click says it is safe.",
       "heat": 4,
-      "cat": "phishing",
-      "source_name": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
+      "cat": "cloud",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
     },
     {
-      "title": "AdvancedMD starts a limited restore; claims, e-prescribing and card payments stay off",
-      "why": "New today: the medical office software maker began a phased return after finding unauthorized activity. The first phase leaves Waystar claims, eligibility checks, card payments, API links and e-prescribing offline, with no return date.",
-      "action": "Plan for logins with forced password resets but keep manual workflows for claims, payments and prescriptions, and verify any message claiming to be AdvancedMD.",
-      "source_name": "MindPattern",
-      "source_url": "https://mindpattern.ai/s/advancedmd-enters-a-fifth-day-offline-for-13-000-plus-medical-practices-and-its-first-restore-ph",
+      "title": "Apple fixes an iPhone flaw that may have been used in targeted spyware attacks",
+      "why": "Apple patched a backup component flaw it says may have been exploited against specific people, plus a certificate check bug that could let someone on the same network intercept traffic. Updates cover iPhone, iPad, Mac and Safari.",
+      "action": "Update company iPhones and iPads to iOS 27.3.1 and Macs to the latest macOS today, and use your device management tool to confirm they installed.",
       "heat": 4,
-      "cat": "breach"
+      "cat": "patch",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
     },
     {
-      "title": "Card skimmer hidden in ArrowPOS ordering script hits about 290 restaurant pages",
-      "why": "Attackers added one line to a shared script the restaurant online-ordering vendor serves from its own cloud server, so cart pages sent card details to an outside site. Researchers at Reflectiz tie it to the recent UserWay skimmer.",
-      "action": "If customers pay on your site, list every outside script on checkout pages, ask each vendor how it spots tampering, and set a content security policy to limit where data goes.",
+      "title": "Quest Diagnostics says hackers stole lab data on about 2.45 million people",
+      "why": "Attackers got into Quest's Quanum lab ordering system used by clinics and took Social Security numbers, test results, diagnosis codes and insurance details. Quest is mailing notices.",
+      "action": "If your practice uses Quanum, ask Quest which of your patients were affected and review who on your staff can log in to outside lab portals.",
       "heat": 4,
       "cat": "breach",
-      "source_name": "SC Media",
-      "source_url": "https://www.scworld.com/brief/reflectiz-identifies-supply-chain-attack-on-arrowpos"
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/quest-cyberattack-data-sec"
     },
     {
-      "title": "FreshBooks is back online after a four-day shutdown; some features still off",
-      "why": "New since Friday: logins reopened Sunday, December 20. The invoice builder, automatic expense categorization and AI connections remain offline. FreshBooks says it has no sign customer account data was affected.",
-      "action": "Log in, check that recent invoices, payments and payroll look right, and treat emails about the outage that ask you to sign in or pay as suspect until checked on the status page.",
-      "source_name": "Neowin",
-      "source_url": "https://www.neowin.net/news/freshbooks-restores-services-after-security-threat-though-some-features-remain-offline/",
-      "heat": 4,
-      "cat": "cloud"
-    },
-    {
-      "title": "Scammers plan a wave of fake bank calls over Christmas, using real bank numbers",
-      "why": "Security firm Resecurity says a criminal group is preparing spoofed calls that show a bank's real name and number and claim a suspicious purchase needs urgent action.",
-      "action": "Remind staff who handle company accounts to hang up and call the number on the card, and never share one-time codes or approve sign-in prompts they did not start.",
-      "source_name": "Malwarebytes",
-      "source_url": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
+      "title": "Fake Christmas party invitations install remote control software on Windows PCs",
+      "why": "Emails styled like Paperless Post invites, some sent from real hacked company inboxes, have people download a genuine signed ScreenConnect installer that hands attackers a remote session on the PC.",
+      "action": "Tell staff that no invitation needs a program installed, and block or alert on ScreenConnect installs that don't connect to your own IT provider's server.",
       "heat": 3,
-      "cat": "phishing"
+      "cat": "phishing",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html"
+    },
+    {
+      "title": "US charges two alleged ShinyHunters and BreachForums founders",
+      "why": "Prosecutors unsealed an indictment of two French men accused of stealing data from more than 60 companies and extorting at least 30. Dutch prosecutors separately accuse a later group leader of a murder-for-hire plot.",
+      "action": "Don't treat arrests as the end of the threat: review which SaaS apps are connected to Salesforce and Microsoft 365, and remove the ones you no longer use.",
+      "heat": 3,
+      "cat": "policy",
+      "source_name": "Krebs on Security",
+      "source_url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
     }
   ]
 }
