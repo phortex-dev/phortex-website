@@ -23,6 +23,16 @@
     },
     {
       "date": "2026-12-22",
+      "title": "Hackers used a Microsoft cloud distributor's partner access to get into customer tenants",
+      "why": "Australian distributor Dicker Data says attackers with stolen logins got past MFA using Temporary Access Passes, then used its delegated admin rights to create admins and reset passwords in Microsoft tenants run by 53 partners.",
+      "action": "Ask your IT provider which partners hold admin rights in your Microsoft 365, remove any you don't need, and check for new admin accounts or app registrations since December 19.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "heat": 4,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-22",
       "title": "Apple fixes an iPhone flaw that may have been used in targeted spyware attacks",
       "why": "Apple patched a backup component flaw it says may have been exploited against specific people, plus a certificate check bug that could let someone on the same network intercept traffic. Updates cover iPhone, iPad, Mac and Safari.",
       "action": "Update company iPhones and iPads to iOS 27.3.1 and Macs to the latest macOS today, and use your device management tool to confirm they installed.",
@@ -50,16 +60,6 @@
       "source_url": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
       "heat": 3,
       "cat": "phishing"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "US charges two alleged ShinyHunters and BreachForums founders",
-      "why": "Prosecutors unsealed an indictment of two French men accused of stealing data from more than 60 companies and extorting at least 30. Dutch prosecutors separately accuse a later group leader of a murder-for-hire plot.",
-      "action": "Don't treat arrests as the end of the threat: review which SaaS apps are connected to Salesforce and Microsoft 365, and remove the ones you no longer use.",
-      "source_name": "Krebs on Security",
-      "source_url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "heat": 3,
-      "cat": "policy"
     },
     {
       "date": "2026-12-21",

@@ -5,55 +5,55 @@
       "title": "Stolen Ivanti cloud service desk logins were used to get into Microsoft 365 tenants",
       "why": "Ivanti took its cloud ITSM service offline after attackers took integration secrets customers had stored there. Microsoft says a group it calls Storm-3429 used them to read directories and search mailboxes without any user sign-in.",
       "action": "Rotate every secret and API key you gave Ivanti's cloud service desk, starting with email and identity, then check Entra ID app sign-ins since December 17.",
-      "heat": 5,
-      "cat": "cloud",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+      "source_url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "heat": 5,
+      "cat": "cloud"
     },
     {
       "title": "Click (ClickDimensions) goes offline after its app secrets were abused in Microsoft 365",
       "why": "Huntress found an attacker using the marketing platform's customer app secrets to get Microsoft tokens in 18 Microsoft 365 and Google Workspace tenants, and in one case adding new secrets to keep access.",
       "action": "Remove the Click app's client secret in Entra ID (on-premises users: change its service account password) and don't add a new one until Click says it is safe.",
-      "heat": 4,
-      "cat": "cloud",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+      "source_url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "heat": 4,
+      "cat": "cloud"
+    },
+    {
+      "title": "Hackers used a Microsoft cloud distributor's partner access to get into customer tenants",
+      "why": "Australian distributor Dicker Data says attackers with stolen logins got past MFA using Temporary Access Passes, then used its delegated admin rights to create admins and reset passwords in Microsoft tenants run by 53 partners.",
+      "action": "Ask your IT provider which partners hold admin rights in your Microsoft 365, remove any you don't need, and check for new admin accounts or app registrations since December 19.",
+      "source_name": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "heat": 4,
+      "cat": "cloud"
     },
     {
       "title": "Apple fixes an iPhone flaw that may have been used in targeted spyware attacks",
       "why": "Apple patched a backup component flaw it says may have been exploited against specific people, plus a certificate check bug that could let someone on the same network intercept traffic. Updates cover iPhone, iPad, Mac and Safari.",
       "action": "Update company iPhones and iPads to iOS 27.3.1 and Macs to the latest macOS today, and use your device management tool to confirm they installed.",
-      "heat": 4,
-      "cat": "patch",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "heat": 4,
+      "cat": "patch"
     },
     {
       "title": "Quest Diagnostics says hackers stole lab data on about 2.45 million people",
       "why": "Attackers got into Quest's Quanum lab ordering system used by clinics and took Social Security numbers, test results, diagnosis codes and insurance details. Quest is mailing notices.",
       "action": "If your practice uses Quanum, ask Quest which of your patients were affected and review who on your staff can log in to outside lab portals.",
-      "heat": 4,
-      "cat": "breach",
       "source_name": "The Record",
-      "source_url": "https://therecord.media/quest-cyberattack-data-sec"
+      "source_url": "https://therecord.media/quest-cyberattack-data-sec",
+      "heat": 4,
+      "cat": "breach"
     },
     {
       "title": "Fake Christmas party invitations install remote control software on Windows PCs",
       "why": "Emails styled like Paperless Post invites, some sent from real hacked company inboxes, have people download a genuine signed ScreenConnect installer that hands attackers a remote session on the PC.",
       "action": "Tell staff that no invitation needs a program installed, and block or alert on ScreenConnect installs that don't connect to your own IT provider's server.",
-      "heat": 3,
-      "cat": "phishing",
       "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html"
-    },
-    {
-      "title": "US charges two alleged ShinyHunters and BreachForums founders",
-      "why": "Prosecutors unsealed an indictment of two French men accused of stealing data from more than 60 companies and extorting at least 30. Dutch prosecutors separately accuse a later group leader of a murder-for-hire plot.",
-      "action": "Don't treat arrests as the end of the threat: review which SaaS apps are connected to Salesforce and Microsoft 365, and remove the ones you no longer use.",
+      "source_url": "https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html",
       "heat": 3,
-      "cat": "policy",
-      "source_name": "Krebs on Security",
-      "source_url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+      "cat": "phishing"
     }
   ]
 }
