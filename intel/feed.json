@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "threat_of_the_week": {
     "source": "Fortune, via Yahoo News",
     "date": "2026-12-21",
@@ -10,6 +10,56 @@
     "link_label": "Read the Fortune report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Microsoft and Ivanti",
+      "date": "2026-12-22",
+      "title": "Microsoft ties stolen app credentials from Ivanti's cloud service to an AI-run campaign it calls Storm-3429",
+      "tldr": "Microsoft says attackers used app and service-principal credentials linked to Ivanti's cloud IT service to read mailboxes and keep access in Entra ID tenants, with an agentic attack framework doing much of the work. Ivanti took the service offline, found no zero-day and says only a handful of customers may be affected.",
+      "smb": "Rotate the secrets your vendor apps hold in your Microsoft tenant and review service-principal sign-ins from unfamiliar networks.",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "link_label": "Read the report"
+    },
+    {
+      "cat": "news",
+      "source": "Cyber Security News, on Hunt.io research",
+      "date": "2026-12-22",
+      "title": "Hunt.io: AI agents scanned 130 defense suppliers and got admin access on 138 Artifactory servers",
+      "tldr": "Exposed attacker workspaces show ARTEX and Hermes agents testing 42 of 130 US and European defense and aerospace suppliers, with findings at 26, which does not mean 26 breaches. A wider sweep reported admin access on 138 of about 320 JFrog Artifactory servers, including one at a European aerospace maker.",
+      "smb": "Take package servers and AI tools such as Artifactory and Open WebUI off the open internet, or limit their admin pages to trusted networks.",
+      "url": "https://cybersecuritynews.com/defense-suppliers/",
+      "link_label": "Read the report"
+    },
+    {
+      "cat": "news",
+      "source": "Microsoft Security Blog",
+      "date": "2026-12-21",
+      "title": "Microsoft counts 12,551 hosts tied to the ARTEX AI attack tool and adds defensive agents",
+      "tldr": "Microsoft found 12,551 publicly reachable hosts across 71 countries likely linked to ARTEX and its forks from October 1 to December 21, counting infrastructure rather than victims. It is adding pen-test, threat-hunting and remediation agents to its Perception platform, with changes made only after customer approval.",
+      "smb": "Patch internet-facing systems on the actively exploited list first, and shield any that must wait with a firewall rule or WAF.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "link_label": "Read Microsoft's post"
+    },
+    {
+      "cat": "news",
+      "source": "SecurityWeek",
+      "date": "2026-12-21",
+      "title": "SecurityWeek's 2026 review: AI sped up both finding flaws and exploiting them",
+      "tldr": "SecurityWeek's review says monthly zero-day exploitation rose from about 8 in 2025 to 11 in 2026, per Google, and Microsoft patched about 3,800 flaws in its last three monthly releases. The review urges firms to separate what an AI system can do from what it is allowed to do, and to give each one a named human owner.",
+      "smb": "Name one person responsible for each AI tool or agent you use and write down what it is allowed to access.",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "link_label": "Read the review"
+    },
+    {
+      "cat": "voices",
+      "source": "Troy Hunt, troyhunt.com",
+      "date": "2026-12-22",
+      "title": "Hunt: AI coding dominated the Have I Been Pwned team offsite, and cheap AI tokens will not stay cheap",
+      "tldr": "Troy Hunt says building code with AI was the main theme of this year's Have I Been Pwned team offsite, and he has moved from Copilot in the command line to Codex in the ChatGPT app. He and his readers expect heavily discounted AI usage to rise toward real prices, hitting many organizations sooner than his.",
+      "smb": "List the AI tools your business relies on and what they cost, and plan for prices going up next year.",
+      "url": "https://www.troyhunt.com/weekly-update-535/",
+      "link_label": "Read the update"
+    },
     {
       "cat": "news",
       "source": "Help Net Security, on CrowdStrike and Okta research",

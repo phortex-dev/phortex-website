@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 21, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 22, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,44 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>49</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>10</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>48</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>11</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Microsoft and Ivanti &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Microsoft ties stolen app credentials from Ivanti&#x27;s cloud service to an AI-run campaign it calls Storm-3429</h3>
+        <p class="intel-tldr">Microsoft says attackers used app and service-principal credentials linked to Ivanti&#x27;s cloud IT service to read mailboxes and keep access in Entra ID tenants, with an agentic attack framework doing much of the work. Ivanti took the service offline, found no zero-day and says only a handful of customers may be affected.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Rotate the secrets your vendor apps hold in your Microsoft tenant and review service-principal sign-ins from unfamiliar networks.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Cyber Security News, on Hunt.io research &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Hunt.io: AI agents scanned 130 defense suppliers and got admin access on 138 Artifactory servers</h3>
+        <p class="intel-tldr">Exposed attacker workspaces show ARTEX and Hermes agents testing 42 of 130 US and European defense and aerospace suppliers, with findings at 26, which does not mean 26 breaches. A wider sweep reported admin access on 138 of about 320 JFrog Artifactory servers, including one at a European aerospace maker.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Take package servers and AI tools such as Artifactory and Open WebUI off the open internet, or limit their admin pages to trusted networks.</div>
+        <a class="intel-link" href="https://cybersecuritynews.com/defense-suppliers/" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Troy Hunt, troyhunt.com &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Hunt: AI coding dominated the Have I Been Pwned team offsite, and cheap AI tokens will not stay cheap</h3>
+        <p class="intel-tldr">Troy Hunt says building code with AI was the main theme of this year&#x27;s Have I Been Pwned team offsite, and he has moved from Copilot in the command line to Codex in the ChatGPT app. He and his readers expect heavily discounted AI usage to rise toward real prices, hitting many organizations sooner than his.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List the AI tools your business relies on and what they cost, and plan for prices going up next year.</div>
+        <a class="intel-link" href="https://www.troyhunt.com/weekly-update-535/" target="_blank" rel="noopener noreferrer">Read the update &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Microsoft Security Blog &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Microsoft counts 12,551 hosts tied to the ARTEX AI attack tool and adds defensive agents</h3>
+        <p class="intel-tldr">Microsoft found 12,551 publicly reachable hosts across 71 countries likely linked to ARTEX and its forks from October 1 to December 21, counting infrastructure rather than victims. It is adding pen-test, threat-hunting and remediation agents to its Perception platform, with changes made only after customer approval.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing systems on the actively exploited list first, and shield any that must wait with a firewall rule or WAF.</div>
+        <a class="intel-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/" target="_blank" rel="noopener noreferrer">Read Microsoft&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">SecurityWeek&#x27;s 2026 review: AI sped up both finding flaws and exploiting them</h3>
+        <p class="intel-tldr">SecurityWeek&#x27;s review says monthly zero-day exploitation rose from about 8 in 2025 to 11 in 2026, per Google, and Microsoft patched about 3,800 flaws in its last three monthly releases. The review urges firms to separate what an AI system can do from what it is allowed to do, and to give each one a named human owner.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Name one person responsible for each AI tool or agent you use and write down what it is allowed to access.</div>
+        <a class="intel-link" href="https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/" target="_blank" rel="noopener noreferrer">Read the review &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on CrowdStrike and Okta research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
         <h3 class="heading-sm intel-title">CrowdStrike: probably one operator used AI agents to target about 290 organizations in nearly 60 countries</h3>
@@ -450,41 +485,6 @@
         <p class="intel-tldr">The US medical imaging company told regulators that attackers hit its systems and its DeepHealth software unit in October, November and December, and that patient data was exposed in the first two. It reports more AI-driven attempts but has not said how AI was used in these breaches.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Ask each vendor that holds your customer or patient data how fast it must tell you about a breach, and get it in the contract.</div>
         <a class="intel-link" href="https://therecord.media/radnet-radiology-company-reports-cyberattacks" target="_blank" rel="noopener noreferrer">Read The Record&#x27;s report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Defused Cyber research &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Suspected AI agent used a new Citrix NetScaler flaw to copy settings over about six hours</h3>
-        <p class="intel-tldr">Defused Cyber saw an attacker use public exploit code for CVE-2026-141110, a login bypass in the NetScaler SVM management tool, then explore the system and take configuration files. The AI link is the firm&#x27;s own assessment, and no victim was named.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask your IT provider whether you run Citrix NetScaler; if so, install the December fixes and keep its management page off the internet.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Symantec Threat Hunter Team &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Symantec: AI-written scripts now show up in ransomware, card theft and stock exchange intrusions</h3>
-        <p class="intel-tldr">Symantec describes 2026 break-ins at two US retailers, a US web services provider, an African stock exchange and others where command speed and style point to AI help. The methods were mostly familiar, and in most cases a person still appeared to be directing the work.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set alerts for web servers that launch PowerShell or command shells, and decide now who can take a server offline after hours.</div>
-        <a class="intel-link" href="https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed" target="_blank" rel="noopener noreferrer">Read the Symantec research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>OpenSourceMalware &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">MIOU malware loader found in 1,381 GitHub projects, some posing as MCP servers for AI assistants</h3>
-        <p class="intel-tldr">OpenSourceMalware found the loader in fake crypto tools and in MCP servers aimed at Claude Desktop, Cursor and Cline users. On Windows it runs a stealer for browser, wallet and password manager files, and 98% of the projects were still online on December 14.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep a short approved list of MCP servers, and have someone check the publisher and code before anyone adds a new one.</div>
-        <a class="intel-link" href="https://opensourcemalware.com/blog/miou-malware-fake-tools" target="_blank" rel="noopener noreferrer">Read the research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on CERT-EU &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">CERT-EU releases Vigilo, a free AI tool that tests web apps and shows proof for what it finds</h3>
-        <p class="intel-tldr">The EU institutions&#x27; security team published an open-source tool whose AI agents review source code or probe a running web app, then back each finding with evidence. It is labelled experimental, has no published detection rate, and can still change data through ordinary form submissions.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Try it only on a non-production copy of an app you own, using test accounts, and have a person review each finding before acting.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on Hack The Box &middot; <time datetime="2026-12-15">Dec 15, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Half of the most popular new hacking projects on GitHub now use AI or target it</h3>
-        <p class="intel-tldr">Hack The Box, a security training company, found that 50.8% of the top new offensive projects on GitHub in January to October 2026 used or targeted AI, up from 21.9% a year earlier. In a separate review of 6,055 security research publications, about 8% covered attacks on AI agents.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List every AI agent your team uses, with the tools and permissions each one has, and remove any access it does not need.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
