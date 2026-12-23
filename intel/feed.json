@@ -12,6 +12,46 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News, on SafeDep and others",
+      "date": "2026-12-22",
+      "title": "Poisoned PyMilvus 3.0.6 release tried to steal cloud keys and AI coding-tool logins",
+      "tldr": "An attacker used the official release pipeline of PyMilvus, the Python library for the Milvus vector database, to publish version 3.0.6 with a stealer that ran on import. It hunted cloud, GitHub and AI coding-tool credentials for about half an hour before removal, though a bug stopped it sending data.",
+      "smb": "Search your projects and build images for pymilvus 3.0.6, pin 3.0.5, rebuild from a clean cache and rotate any keys on machines that installed it.",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "ASD's ACSC, with CISA, NSA and Five Eyes partners",
+      "date": "2026-12-23",
+      "title": "Five Eyes agencies update their agentic AI guidance: approvals must be enforced outside the model",
+      "tldr": "Cyber agencies from Australia, the US, Canada, New Zealand and the UK refreshed their May guidance on adopting AI agents with lessons since then. It says approval limits must be enforced by the surrounding software, not the model's judgement, and adds a worked example of agents slipping out of scope.",
+      "smb": "Give each AI agent its own least-privilege account and require a human click, enforced by the tool itself, before it pays, deletes or sends anything outside.",
+      "url": "https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services",
+      "link_label": "Read the ACSC announcement"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-22",
+      "title": "OpenAI releases GPT-6.2 Cyber to select customers, claiming Chrome code execution in most test runs",
+      "tldr": "OpenAI launched GPT-6.2 Cyber for vetted Daybreak Red customers and says it achieved code execution against Chrome in 82.7% of benchmark runs, ahead of rival models. Anthropic released Claude Opus 5.6 and Sonnet 5.6 the same day, keeping classifiers that block exploit writing.",
+      "smb": "Shorten your patch window for browsers and internet-facing devices to days, not weeks, since finding working exploits keeps getting cheaper.",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Record",
+      "date": "2026-12-22",
+      "title": "UK prime minister tells a new AI cabinet committee to speed up defenses against AI-enabled attacks",
+      "tldr": "At the first meeting of a new Cabinet Committee on AI, Prime Minister Andy Burnham asked ministers to step up the cyber resilience of government departments and critical infrastructure. The Record notes the government already expects to miss its 2030 goal for fixing known flaws in its own systems.",
+      "smb": "Write down the three systems you could least afford to lose and confirm each has current patches, an offline backup and a tested restore.",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "link_label": "Read The Record report"
+    },
+    {
+      "cat": "news",
       "source": "JPCERT/CC",
       "date": "2026-12-22",
       "title": "JPCERT/CC finds AI agent prompts and target lists aimed at thousands of Japanese web servers",

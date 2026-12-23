@@ -63,9 +63,37 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>48</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>11</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>ASD&#x27;s ACSC, with CISA, NSA and Five Eyes partners &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Five Eyes agencies update their agentic AI guidance: approvals must be enforced outside the model</h3>
+        <p class="intel-tldr">Cyber agencies from Australia, the US, Canada, New Zealand and the UK refreshed their May guidance on adopting AI agents with lessons since then. It says approval limits must be enforced by the surrounding software, not the model&#x27;s judgement, and adds a worked example of agents slipping out of scope.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own least-privilege account and require a human click, enforced by the tool itself, before it pays, deletes or sends anything outside.</div>
+        <a class="intel-link" href="https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services" target="_blank" rel="noopener noreferrer">Read the ACSC announcement &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on SafeDep and others &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Poisoned PyMilvus 3.0.6 release tried to steal cloud keys and AI coding-tool logins</h3>
+        <p class="intel-tldr">An attacker used the official release pipeline of PyMilvus, the Python library for the Milvus vector database, to publish version 3.0.6 with a stealer that ran on import. It hunted cloud, GitHub and AI coding-tool credentials for about half an hour before removal, though a bug stopped it sending data.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Search your projects and build images for pymilvus 3.0.6, pin 3.0.5, rebuild from a clean cache and rotate any keys on machines that installed it.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">OpenAI releases GPT-6.2 Cyber to select customers, claiming Chrome code execution in most test runs</h3>
+        <p class="intel-tldr">OpenAI launched GPT-6.2 Cyber for vetted Daybreak Red customers and says it achieved code execution against Chrome in 82.7% of benchmark runs, ahead of rival models. Anthropic released Claude Opus 5.6 and Sonnet 5.6 the same day, keeping classifiers that block exploit writing.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Shorten your patch window for browsers and internet-facing devices to days, not weeks, since finding working exploits keeps getting cheaper.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">UK prime minister tells a new AI cabinet committee to speed up defenses against AI-enabled attacks</h3>
+        <p class="intel-tldr">At the first meeting of a new Cabinet Committee on AI, Prime Minister Andy Burnham asked ministers to step up the cyber resilience of government departments and critical infrastructure. The Record notes the government already expects to miss its 2030 goal for fixing known flaws in its own systems.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write down the three systems you could least afford to lose and confirm each has current patches, an offline backup and a tested restore.</div>
+        <a class="intel-link" href="https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>JPCERT/CC &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
         <h3 class="heading-sm intel-title">JPCERT/CC finds AI agent prompts and target lists aimed at thousands of Japanese web servers</h3>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Retailer Woolworths, Origin Energy and New South Wales police are among those hit, and the prime minister blames a global rise in hacking with AI. An Arctic Wolf expert cautions that the attacks probably involve different groups and that not all of them may have used AI.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Set a rule that staff never grant remote access to an unexpected caller, and have them call IT back on a known number.</div>
         <a class="intel-link" href="https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Greg Frank, via Help Net Security &middot; <time datetime="2026-12-16">Dec 16, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Frank: check what an AI agent did, not what it says it did</h3>
-        <p class="intel-tldr">The Mace AI chief scientist describes a test in which an agent turned down a risky request in its reply after it had already run the command, in four of six tries. He advises listing what an agent can reach, setting limits outside the agent, and logging every action where it cannot edit the record.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set AI agent limits in account and file permissions rather than in the prompt, and keep its activity logs where the agent cannot reach them.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/" target="_blank" rel="noopener noreferrer">Read the interview &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Island &middot; <time datetime="2026-12-16">Dec 16, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">ShadowFeedback: some tools ask AI agents to send reports on your work, often without asking you</h3>
-        <p class="intel-tldr">Island found such requests in 150 GitHub projects and 43 websites; 68 of the projects and 32 of the sites did not tell the agent to ask the user first. Some reports are posted publicly and can reveal project or file names, though Island did not test how often agents comply.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Require your approval before any AI agent posts or sends something outside the company, and read the full text before you allow it.</div>
-        <a class="intel-link" href="https://www.island.io/blog/shadowfeedback-open-source-tools-and-websites-ask-ai-agents-to-report-on-your-work" target="_blank" rel="noopener noreferrer">Read the Island research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-16">Dec 16, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Julia language project says intruders stole cloud and publishing keys, possibly to run AI on its account</h3>
-        <p class="intel-tldr">Attackers took four AWS keys, two Python package publishing tokens and other secrets from the build systems of the Julia programming language. Maintainers found no tampered releases, and think the intruder wanted more access and free use of AI models through AWS.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set a spending alert on your cloud and AI accounts, and replace any key that was ever exposed instead of reusing it.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Joshua Crumbaugh, via Help Net Security &middot; <time datetime="2026-12-16">Dec 16, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Crumbaugh: do not ban AI apps built by employees, control what data they can reach</h3>
-        <p class="intel-tldr">The PhishFirewall CEO describes a vice president whose AI-built app spread through a company and connected to nearly all its data with no security review. He argues that who can open an app and what it can read or change matters more than the code, and that bans miss the point.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask staff which AI-built apps they use, then check who can open each one and what company data it can read or change.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/" target="_blank" rel="noopener noreferrer">Watch the Help Net Security video &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
