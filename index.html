@@ -145,37 +145,37 @@
 <!-- TLDR:START -->
 <section class="compact" id="tldr" aria-labelledby="tldr-heading">
   <div class="container">
-    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-22">December 22, 2026</time></div>
+    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-23">December 23, 2026</time></div>
     <h2 class="heading-md" id="tldr-heading">Today&rsquo;s top security stories, <span class="text-accent-cyan">ranked</span></h2>
     <div class="tl-grid">
-<article class="tl-card tl-feature" data-cat="cloud">
-  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
+<article class="tl-card tl-feature" data-cat="breach">
+  <div class="tl-art tl-art-md" style="--c:#8B5CF6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v12c0 3 6 5 13 5s13-2 13-5V12"/><path d="M11 24v10c0 3 6 5 13 5"/><path d="M33 31l6 6M39 31l-6 6"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
-    <h3 class="tl-title">Stolen Ivanti cloud service desk logins were used to get into Microsoft 365 tenants</h3>
-    <p class="tl-why">Ivanti took its cloud ITSM service offline after attackers took integration secrets customers had stored there. Microsoft says a group it calls Storm-3429 used them to read directories and search mailboxes without any user sign-in.</p>
-    <p class="tl-do"><strong>Do this:</strong> Rotate every secret and API key you gave Ivanti&#x27;s cloud service desk, starting with email and identity, then check Entra ID app sign-ins since December 17.</p>
-    <a class="tl-src" href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">USPS confirms a cyberattack after an extortion group posts stolen data</h3>
+    <p class="tl-why">The Postal Service says it found and contained suspicious server activity after a new group, the Cabal, posted a data sample. USPS says mail and online services are running normally through the holidays.</p>
+    <p class="tl-do"><strong>Do this:</strong> Expect fake USPS delivery texts and emails this week; remind staff to track packages only by typing usps.com themselves, never through a message link.</p>
+    <a class="tl-src" href="https://therecord.media/usps-contained-cyberattack-after-suspicious-activity" target="_blank" rel="noopener noreferrer">The Record &rarr;</a>
   </div>
 </article>
-<article class="tl-card tl-feature" data-cat="cloud">
-  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
+<article class="tl-card tl-feature" data-cat="phishing">
+  <div class="tl-art tl-art-md" style="--c:#F5A524" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="34" height="24" rx="3"/><path d="M7 15l17 12 17-12"/><path d="M33 30v6a4 4 0 0 1-8 0"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Click (ClickDimensions) goes offline after its app secrets were abused in Microsoft 365</h3>
-    <p class="tl-why">Huntress found an attacker using the marketing platform&#x27;s customer app secrets to get Microsoft tokens in 18 Microsoft 365 and Google Workspace tenants, and in one case adding new secrets to keep access.</p>
-    <p class="tl-do"><strong>Do this:</strong> Remove the Click app&#x27;s client secret in Entra ID (on-premises users: change its service account password) and don&#x27;t add a new one until Click says it is safe.</p>
-    <a class="tl-src" href="https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#F5A524">Phishing</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">New phishing kit takes over Microsoft 365 accounts even when MFA is on</h3>
+    <p class="tl-why">The Demon Cookies kit sends fake Adobe Sign requests with a funding agreement and a calendar invite, shows a fake verification code, then steals the Microsoft 365 login session.</p>
+    <p class="tl-do"><strong>Do this:</strong> Warn staff that a code on a document-signing page proves nothing, and move admins and finance users to phishing-resistant sign-in such as passkeys.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
 </article>
-<article class="tl-card tl-feature" data-cat="cloud">
-  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
+<article class="tl-card tl-feature" data-cat="patch">
+  <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Hackers used a Microsoft cloud distributor&#x27;s partner access to get into customer tenants</h3>
-    <p class="tl-why">Australian distributor Dicker Data says attackers with stolen logins got past MFA using Temporary Access Passes, then used its delegated admin rights to create admins and reset passwords in Microsoft tenants run by 53 partners.</p>
-    <p class="tl-do"><strong>Do this:</strong> Ask your IT provider which partners hold admin rights in your Microsoft 365, remove any you don&#x27;t need, and check for new admin accounts or app registrations since December 19.</p>
-    <a class="tl-src" href="https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/" target="_blank" rel="noopener noreferrer">BleepingComputer &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 3 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Notable</span></div>
+    <h3 class="tl-title">Trellix HX endpoint appliances were hacked through critical flaws before a fix</h3>
+    <p class="tl-why">Trellix confirmed zero-day attacks on internet-facing HX appliances that can be taken over without a login. Patches and automatic updates went out from Dec. 7 to Dec. 12.</p>
+    <p class="tl-do"><strong>Do this:</strong> If you run Trellix HX, confirm the update is installed, ask Trellix for its indicators and cleanup tools, and keep the console off the open internet.</p>
+    <a class="tl-src" href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
   </div>
 </article>
     </div>
