@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "threat_of_the_week": {
     "source": "Fortune, via Yahoo News",
     "date": "2026-12-21",
@@ -10,6 +10,66 @@
     "link_label": "Read the Fortune report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "JPCERT/CC",
+      "date": "2026-12-22",
+      "title": "JPCERT/CC finds AI agent prompts and target lists aimed at thousands of Japanese web servers",
+      "tldr": "Japan's CERT says attackers used AI attack frameworks to exploit the NemesIIS .NET Framework flaw, with one prompt telling an agent to backdoor IIS servers from a list of 10,000 addresses. In one case the tool moved from break-in to stolen credentials and a large database theft in under five hours.",
+      "smb": "Patch the .NET Framework on every Windows web server now, then search those servers for unfamiliar .aspx files with random numeric names.",
+      "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+      "link_label": "Read the JPCERT/CC analysis"
+    },
+    {
+      "cat": "news",
+      "source": "Unit 42, Palo Alto Networks",
+      "date": "2026-12-21",
+      "title": "Unit 42: internet-facing AI attack frameworks more than doubled between October and December",
+      "tldr": "Palo Alto Networks' Unit 42 says daily detections of exposed AI attack platforms such as ARTEX, CyberStrikeAI and PentAGI rose 113 percent, to about 8,300 a day. It lays out a defense plan that starts with patching internet-facing flaws within 72 hours and requiring phishing-resistant MFA for admins.",
+      "smb": "Set a written rule to patch internet-facing systems within three days, and move admin and remote-access accounts to passkeys or security keys.",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "link_label": "Read the Unit 42 guide"
+    },
+    {
+      "cat": "news",
+      "source": "Google DeepMind",
+      "date": "2026-12-21",
+      "title": "Google DeepMind adds a watchdog agent that checks what AI agents do before each action runs",
+      "tldr": "DeepMind says a new oversight agent reviews the commands, file access and web requests of AI agents, passing routine actions and pausing risky ones such as sending data to an unknown site. It reports nearly three times fewer successful prompt injections in outside tests, with a first rollout in Antigravity and Gemini.",
+      "smb": "For any AI agent that can run commands or send data, require approval for actions that send data outside the company or delete files.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "link_label": "Read the DeepMind post"
+    },
+    {
+      "cat": "news",
+      "source": "The Next Web, on CodeAnt AI research",
+      "date": "2026-12-21",
+      "title": "Researchers got root on Daytona's shared AI agent servers through two Sysbox sandbox flaws",
+      "tldr": "CodeAnt AI says one paying Daytona account broke out of its sandbox and gained root on shared servers, one of which hosted more than 100 customer organizations, and could see weeks of customer environment settings. Daytona fixed the attack path in October, and CodeAnt advises rotating older secrets.",
+      "smb": "Rotate any API keys or passwords you handed to a hosted AI sandbox, and give sandboxes short-lived, low-privilege keys from now on.",
+      "url": "https://thenextweb.com/news/daytona-sandbox-exploit-syncjack-sysbox-root-codeant",
+      "link_label": "Read the TNW report"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security, on Irregular research",
+      "date": "2026-12-22",
+      "title": "Irregular: free open-weight AI models trail the best closed models at hacking by only three to four months",
+      "tldr": "Security lab Irregular tested nine open-weight models as hacking agents and found they solved 70 percent of single-step challenges but only 14 percent of long attack scenarios. The models refused just twice in over 700,000 requests, so their safeguards did little.",
+      "smb": "Plan as if any attacker can run capable AI hacking tools for a few dollars, and close easy single-step holes such as default passwords and exposed admin pages.",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+      "link_label": "Read the Help Net Security report"
+    },
+    {
+      "cat": "voices",
+      "source": "Ricardo Amper, via Help Net Security",
+      "date": "2026-12-22",
+      "title": "Amper: people approving hundreds of AI requests a day stop really checking, so ask for fewer approvals",
+      "tldr": "Incode's CEO told Help Net Security that routine human sign-off on AI agent actions turns into a rubber stamp that attackers can exploit, much like MFA fatigue. He argues for keeping approvals for a few critical decisions, auditing samples of the rest, and giving each agent its own limited identity.",
+      "smb": "List the few AI agent actions that truly need a human yes, such as payments or data exports, and give every agent its own account with a spending limit.",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
+      "link_label": "Read the interview"
+    },
     {
       "cat": "news",
       "source": "SecurityWeek, on an OpenAI disclosure",
@@ -3579,6 +3639,12 @@
       "outlet": "Akto",
       "focus": "Monitoring and securing AI agents and the tools and MCP servers they connect to",
       "url": "https://www.akto.io/"
+    },
+    {
+      "name": "Ricardo Amper",
+      "outlet": "Incode",
+      "focus": "Identity verification and controlling what AI agents are allowed to do",
+      "url": "https://incode.com/"
     }
   ]
 }
