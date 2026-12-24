@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "threat_of_the_week": {
     "source": "Fortune, via Yahoo News",
     "date": "2026-12-21",
@@ -10,6 +10,46 @@
     "link_label": "Read the Fortune report"
   },
   "items": [
+    {
+      "cat": "voices",
+      "source": "Schneier on Security",
+      "date": "2026-12-24",
+      "title": "Schneier: many of Anthropic's 222 AI-assisted cryptography notes do not survive a close look",
+      "tldr": "Anthropic quietly posted 222 cryptography research notes to GitHub, and Bruce Schneier relays an early review that found serious flaws in several, some marked as proved in Lean. He argues a formal proof only holds within its assumptions, so human experts still have to check those against reality.",
+      "smb": "Treat claims that an AI proved a product or algorithm secure as unverified until an independent expert has reviewed the assumptions behind the proof.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "link_label": "Read Schneier's post"
+    },
+    {
+      "cat": "news",
+      "source": "TechCrunch",
+      "date": "2026-12-23",
+      "title": "Cloudflare says calls to its incident response team rose about 3,000% in December as AI-driven attacks spread",
+      "tldr": "Cloudflare reports that requests to its REACT incident response unit have jumped roughly 3,000% since December 1, with nation-states among the groups using autonomous AI attack tools. It says these attacks often hit staging, test and development sites first, because they get less monitoring and patching.",
+      "smb": "Inventory every domain, subdomain and API you expose, including old and test sites, and give the non-production ones the same patching and login rules as production.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "link_label": "Read the TechCrunch report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Censys research",
+      "date": "2026-12-23",
+      "title": "An attacker's AI pentesting agents hijacked five gaming and software download sites to hand out malware",
+      "tldr": "Censys found an operator gave brief orders to PentestCode, an open-source AI pentesting tool, which broke into download sites such as Vimm's Lair and Ziperto and swapped their links for a Windows remote-access bot. The agent chose its own methods, including SQL injection and old WordPress flaws.",
+      "smb": "Download software only from the vendor's own site or an approved store, and keep WordPress plugins on any site you run fully patched or removed.",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Anthropic",
+      "date": "2026-12-23",
+      "title": "Anthropic says open-source maintainers fixed 21,337 flaws its AI scanner reported in about 11 weeks",
+      "tldr": "Anthropic's OSS Scanner sent about 85,000 vulnerability reports to open-source projects since October, and maintainers patched about a quarter of them, or 36% of the high and critical ones. The median fix took under a week, though maintainers changed or rewrote many of the AI-suggested patches.",
+      "smb": "Turn on dependency alerts in your code repositories and schedule a weekly slot to apply security updates, since fixes for open-source flaws are now arriving much faster.",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "link_label": "Read The Hacker News report"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on SafeDep and others",

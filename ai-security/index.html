@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 23, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 24, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,37 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>10</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Schneier: many of Anthropic&#x27;s 222 AI-assisted cryptography notes do not survive a close look</h3>
+        <p class="intel-tldr">Anthropic quietly posted 222 cryptography research notes to GitHub, and Bruce Schneier relays an early review that found serious flaws in several, some marked as proved in Lean. He argues a formal proof only holds within its assumptions, so human experts still have to check those against reality.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Treat claims that an AI proved a product or algorithm secure as unverified until an independent expert has reviewed the assumptions behind the proof.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>TechCrunch &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Cloudflare says calls to its incident response team rose about 3,000% in December as AI-driven attacks spread</h3>
+        <p class="intel-tldr">Cloudflare reports that requests to its REACT incident response unit have jumped roughly 3,000% since December 1, with nation-states among the groups using autonomous AI attack tools. It says these attacks often hit staging, test and development sites first, because they get less monitoring and patching.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Inventory every domain, subdomain and API you expose, including old and test sites, and give the non-production ones the same patching and login rules as production.</div>
+        <a class="intel-link" href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" target="_blank" rel="noopener noreferrer">Read the TechCrunch report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Censys research &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">An attacker&#x27;s AI pentesting agents hijacked five gaming and software download sites to hand out malware</h3>
+        <p class="intel-tldr">Censys found an operator gave brief orders to PentestCode, an open-source AI pentesting tool, which broke into download sites such as Vimm&#x27;s Lair and Ziperto and swapped their links for a Windows remote-access bot. The agent chose its own methods, including SQL injection and old WordPress flaws.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Download software only from the vendor&#x27;s own site or an approved store, and keep WordPress plugins on any site you run fully patched or removed.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Anthropic &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Anthropic says open-source maintainers fixed 21,337 flaws its AI scanner reported in about 11 weeks</h3>
+        <p class="intel-tldr">Anthropic&#x27;s OSS Scanner sent about 85,000 vulnerability reports to open-source projects since October, and maintainers patched about a quarter of them, or 36% of the high and critical ones. The median fix took under a week, though maintainers changed or rewrote many of the AI-suggested patches.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Turn on dependency alerts in your code repositories and schedule a weekly slot to apply security updates, since fixes for open-source flaws are now arriving much faster.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>ASD&#x27;s ACSC, with CISA, NSA and Five Eyes partners &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Five Eyes agencies update their agentic AI guidance: approvals must be enforced outside the model</h3>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">The Identity Theft Resource Center surveyed 556 leaders of firms with under 500 staff. Of those answering its AI scam questions, over two-thirds had received a cloned-voice call or voicemail, and more than a quarter of firms had given an AI tool access to bank or payment accounts.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Confirm every urgent payment request by calling back on a number you already have, and remove AI tools from bank and payment accounts.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Silicon Republic &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">US Justice Department confirms a hack of an old system during a wave of AI-powered attacks</h3>
-        <p class="intel-tldr">The department says the attack hit a legacy system that was being retired, which is now offline and under investigation. Outside experts link the wave to AI-powered attacks on the NemesIIS flaw in Microsoft web servers; the department has not confirmed that link or said whether data was taken.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List old systems waiting to be retired, take them off the internet now, and confirm any Windows web server has the December 8 Microsoft fix.</div>
-        <a class="intel-link" href="https://www.siliconrepublic.com/enterprise/us-justice-department-hit-in-swarm-of-ai-powered-hacks" target="_blank" rel="noopener noreferrer">Read the Silicon Republic report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="talk">
-        <div class="intel-meta"><span class="tag">Talks</span><span>LABScon 2026, via SentinelLabs &middot; <time datetime="2026-12-16">Dec 16, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">LABScon talk: expect attackers to pick cheap open AI models, not the most powerful ones</h3>
-        <p class="intel-tldr">Dreadnode&#x27;s Martin Wendiggensen argues that high-volume attackers would avoid top AI models because of their guardrails and monitoring. His team ran open models such as DeepSeek and Kimi against a simulated Windows network and released the test lab; this summary is from the talk&#x27;s page, not a transcript.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Plan for frequent, low-cost attacks by closing basic Windows gaps such as shared admin passwords and unused accounts.</div>
-        <a class="intel-link" href="https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/" target="_blank" rel="noopener noreferrer">Watch the LABScon replay &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>CERT-EU &middot; <time datetime="2026-12-16">Dec 16, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">CERT-EU: decide before the holidays which systems to switch off, as AI-driven attacks rise</h3>
-        <p class="intel-tldr">The EU institutions&#x27; cyber response team says it has handled a growing number of AI-driven break-ins since October and expects more over the year-end break. The way in is usually ordinary: default passwords, exposed internal apps, unused accounts and leaked tokens.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Choose today which systems can go offline over the break, and name one person on call who may shut things down without asking.</div>
-        <a class="intel-link" href="https://cert.europa.eu/blog/close-the-doors-before-the-break" target="_blank" rel="noopener noreferrer">Read the CERT-EU advice &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-12-16">Dec 16, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Australia calls an emergency cabinet meeting after at least 30 organizations are hacked in two weeks</h3>
-        <p class="intel-tldr">Retailer Woolworths, Origin Energy and New South Wales police are among those hit, and the prime minister blames a global rise in hacking with AI. An Arctic Wolf expert cautions that the attacks probably involve different groups and that not all of them may have used AI.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set a rule that staff never grant remote access to an unexpected caller, and have them call IT back on a known number.</div>
-        <a class="intel-link" href="https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
