@@ -145,37 +145,37 @@
 <!-- TLDR:START -->
 <section class="compact" id="tldr" aria-labelledby="tldr-heading">
   <div class="container">
-    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-23">December 23, 2026</time></div>
+    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-24">December 24, 2026</time></div>
     <h2 class="heading-md" id="tldr-heading">Today&rsquo;s top security stories, <span class="text-accent-cyan">ranked</span></h2>
     <div class="tl-grid">
-<article class="tl-card tl-feature" data-cat="cloud">
-  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
+<article class="tl-card tl-feature" data-cat="patch">
+  <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
-    <h3 class="tl-title">Ivanti breach update: attackers added their own keys to Microsoft 365 apps</h3>
-    <p class="tl-why">Microsoft says the group behind the Ivanti cloud service desk breach added new secrets and certificates to other apps in some tenants, so access can outlast rotating the Ivanti login. Ivanti&#x27;s ITSM cloud is still suspended.</p>
-    <p class="tl-do"><strong>Do this:</strong> Check every Entra app for secrets, certificates or owners added since Dec. 17, delete any you did not add, save sign-in logs now, and change passwords found in searched mailboxes.</p>
-    <a class="tl-src" href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">Microsoft warns of an unpatched Windows file-sharing (SMB) signing flaw</h3>
+    <p class="tl-why">A flaw in SMB signing on Windows 11 (23H2 to 26H2) and Windows Server 2022 and 2025 lets someone who can intercept traffic read, change or delete files the user can reach. No patch yet; Microsoft says it is not exploited.</p>
+    <p class="tl-do"><strong>Do this:</strong> Block TCP port 445 at the internet edge, limit it to trusted internal segments, and turn on required SMB encryption on file servers until Microsoft ships the fix.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+  </div>
+</article>
+<article class="tl-card tl-feature" data-cat="ransomware">
+  <div class="tl-art tl-art-md" style="--c:#FF5C7A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="21" width="24" height="19" rx="3"/><path d="M17 21v-5a7 7 0 0 1 14 0v5"/><path d="M24 28v5"/></svg></div>
+  <div class="tl-body">
+    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#FF5C7A">Ransomware</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">Omaha confirms a ransomware attack that stole residents&#x27; data</h3>
+    <p class="tl-why">The INC group claimed the attack, which began Dec 13, took down city networks, phones and police systems, and threatens to leak data. Kansas separately says its unemployment hack exposed claimants&#x27; Social Security numbers.</p>
+    <p class="tl-do"><strong>Do this:</strong> Keep offline, tested backups and a printed contact and phone plan so you can keep operating if your network and phones go down.</p>
+    <a class="tl-src" href="https://therecord.media/omaha-cyberattack-ransomware-nebraska" target="_blank" rel="noopener noreferrer">The Record &rarr;</a>
   </div>
 </article>
 <article class="tl-card tl-feature" data-cat="breach">
   <div class="tl-art tl-art-md" style="--c:#8B5CF6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v12c0 3 6 5 13 5s13-2 13-5V12"/><path d="M11 24v10c0 3 6 5 13 5"/><path d="M33 31l6 6M39 31l-6 6"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">USPS confirms a cyberattack after an extortion group posts stolen data</h3>
-    <p class="tl-why">The Postal Service says it found and contained suspicious server activity after a new group, the Cabal, posted a data sample. USPS says mail and online services are running normally through the holidays.</p>
-    <p class="tl-do"><strong>Do this:</strong> Expect fake USPS delivery texts and emails this week; remind staff to track packages only by typing usps.com themselves, never through a message link.</p>
-    <a class="tl-src" href="https://therecord.media/usps-contained-cyberattack-after-suspicious-activity" target="_blank" rel="noopener noreferrer">The Record &rarr;</a>
-  </div>
-</article>
-<article class="tl-card tl-feature" data-cat="phishing">
-  <div class="tl-art tl-art-md" style="--c:#F5A524" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="34" height="24" rx="3"/><path d="M7 15l17 12 17-12"/><path d="M33 30v6a4 4 0 0 1-8 0"/></svg></div>
-  <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#F5A524">Phishing</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">New phishing kit takes over Microsoft 365 accounts even when MFA is on</h3>
-    <p class="tl-why">The Demon Cookies kit sends fake Adobe Sign requests with a funding agreement and a calendar invite, shows a fake verification code, then steals the Microsoft 365 login session.</p>
-    <p class="tl-do"><strong>Do this:</strong> Warn staff that a code on a document-signing page proves nothing, and move admins and finance users to phishing-resistant sign-in such as passkeys.</p>
-    <a class="tl-src" href="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">Redis confirms stolen credentials were used to get into its systems</h3>
+    <p class="tl-why">After a breach of its development systems, Redis says exposed credentials were used for access and attempts continue. Backup data from 26 small customer databases was taken; Redis found no tampering with its software.</p>
+    <p class="tl-do"><strong>Do this:</strong> Replace the old packages.redis.io signing key before your next Redis update, and turn on MFA or SSO with a unique password for Redis Cloud accounts.</p>
+    <a class="tl-src" href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
 </article>
     </div>

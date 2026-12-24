@@ -1,59 +1,35 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
-    {
-      "title": "Ivanti breach update: attackers added their own keys to Microsoft 365 apps",
-      "why": "Microsoft says the group behind the Ivanti cloud service desk breach added new secrets and certificates to other apps in some tenants, so access can outlast rotating the Ivanti login. Ivanti's ITSM cloud is still suspended.",
-      "action": "Check every Entra app for secrets, certificates or owners added since Dec. 17, delete any you did not add, save sign-in logs now, and change passwords found in searched mailboxes.",
-      "heat": 5,
-      "cat": "cloud",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
-    },
-    {
-      "title": "USPS confirms a cyberattack after an extortion group posts stolen data",
-      "why": "The Postal Service says it found and contained suspicious server activity after a new group, the Cabal, posted a data sample. USPS says mail and online services are running normally through the holidays.",
-      "action": "Expect fake USPS delivery texts and emails this week; remind staff to track packages only by typing usps.com themselves, never through a message link.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-      "heat": 4,
-      "cat": "breach"
-    },
-    {
-      "title": "New phishing kit takes over Microsoft 365 accounts even when MFA is on",
-      "why": "The Demon Cookies kit sends fake Adobe Sign requests with a funding agreement and a calendar invite, shows a fake verification code, then steals the Microsoft 365 login session.",
-      "action": "Warn staff that a code on a document-signing page proves nothing, and move admins and finance users to phishing-resistant sign-in such as passkeys.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "heat": 4,
-      "cat": "phishing"
-    },
-    {
-      "title": "Orlando Health is restoring systems after a cyberattack cut electronic systems and phones",
-      "why": "The health system, with 28 hospitals in Florida, Alabama and Puerto Rico, reported a cyber event on Dec. 21 that disrupted electronic systems and phone lines. It has not said which sites are affected.",
-      "action": "Write down how your business would take calls, orders and payments for a week without your main systems, and keep that plan on paper.",
-      "heat": 3,
-      "cat": "breach",
-      "source_name": "Becker's Hospital Review",
-      "source_url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-healths-electronic-systems-disrupted-by-cyber-event/"
-    },
-    {
-      "title": "Hacked news sites served iPhone attacks that steal passwords, messages and crypto wallets",
-      "why": "Researchers found nine news sites loading hidden code that attacked older iOS 18 versions to steal Keychain passwords, chat messages and wallet data. Current iOS 26 devices were not targeted.",
-      "action": "Update every company iPhone to the latest iOS, turn on automatic updates, and consider Lockdown Mode for staff who handle money or sensitive accounts.",
-      "heat": 3,
-      "cat": "browser",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
-    },
-    {
-      "title": "Trellix HX endpoint appliances were hacked through critical flaws before a fix",
-      "why": "Trellix confirmed zero-day attacks on internet-facing HX appliances that can be taken over without a login. Patches and automatic updates went out from Dec. 7 to Dec. 12.",
-      "action": "If you run Trellix HX, confirm the update is installed, ask Trellix for its indicators and cleanup tools, and keep the console off the open internet.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "heat": 3,
-      "cat": "patch"
-    }
+    {"title": "Microsoft warns of an unpatched Windows file-sharing (SMB) signing flaw",
+     "why": "A flaw in SMB signing on Windows 11 (23H2 to 26H2) and Windows Server 2022 and 2025 lets someone who can intercept traffic read, change or delete files the user can reach. No patch yet; Microsoft says it is not exploited.",
+     "action": "Block TCP port 445 at the internet edge, limit it to trusted internal segments, and turn on required SMB encryption on file servers until Microsoft ships the fix.",
+     "heat": 4, "cat": "patch", "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"},
+    {"title": "Omaha confirms a ransomware attack that stole residents' data",
+     "why": "The INC group claimed the attack, which began Dec 13, took down city networks, phones and police systems, and threatens to leak data. Kansas separately says its unemployment hack exposed claimants' Social Security numbers.",
+     "action": "Keep offline, tested backups and a printed contact and phone plan so you can keep operating if your network and phones go down.",
+     "heat": 4, "cat": "ransomware", "source_name": "The Record",
+     "source_url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"},
+    {"title": "Redis confirms stolen credentials were used to get into its systems",
+     "why": "After a breach of its development systems, Redis says exposed credentials were used for access and attempts continue. Backup data from 26 small customer databases was taken; Redis found no tampering with its software.",
+     "action": "Replace the old packages.redis.io signing key before your next Redis update, and turn on MFA or SSO with a unique password for Redis Cloud accounts.",
+     "heat": 4, "cat": "breach", "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"},
+    {"title": "CISA adds four exploited flaws in Quantum CatDV and Movable Type",
+     "why": "Attackers used CatDV media server flaws to create admin accounts, and Japan's JVN reports attacks on the Movable Type website platform. CISA gave federal agencies until Dec 26 to fix them.",
+     "action": "Upgrade CatDV Server to 10.8.1 (offline until then) and Movable Type to 9.3.3, 9.0.13 or 8.8.9; delete mt-wizard.cgi if you can't patch today.",
+     "heat": 3, "cat": "patch", "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"},
+    {"title": "Hacked game and software download sites served remote-control malware",
+     "why": "An attacker swapped downloads on five free download sites, including Windows10Download and Vimm's Lair, for a loader that installs a remote access bot and adds Microsoft Defender exclusions.",
+     "action": "Block staff from installing software from free download sites, and check Defender's exclusion list on PCs for entries nobody added on purpose.",
+     "heat": 3, "cat": "malware", "source_name": "The Hacker News",
+     "source_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"},
+    {"title": "Yazio calorie app breach reportedly affects 26.5 million users",
+     "why": "Attackers used stolen technical credentials to reach an analytics system holding names, emails, birth dates, fitness profiles and invoice details. Yazio says passwords and full card numbers were not exposed.",
+     "action": "Remind staff that breach data fuels convincing phishing, and audit any analytics or data warehouse logins for shared or long-lived credentials.",
+     "heat": 3, "cat": "breach", "source_name": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"}
   ]
 }
