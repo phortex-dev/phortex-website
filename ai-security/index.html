@@ -63,15 +63,36 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>10</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>9</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on JFrog research &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Over 40 Hugging Face repositories were used to probe a service that loads uploaded AI models</h3>
+        <p class="intel-tldr">JFrog found two linked Hugging Face accounts that posted over 40 model repositories on December 20 with booby-trapped files to test how an AI model-loading backend, likely fal.ai, handles them. The files tried to grab secrets and cloud metadata; JFrog could not confirm any target was breached.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Load only SafeTensors models from sources you trust, pin each model to a fixed version, and block the loading server from reaching cloud metadata addresses.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="voices">
         <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Schneier: many of Anthropic&#x27;s 222 AI-assisted cryptography notes do not survive a close look</h3>
         <p class="intel-tldr">Anthropic quietly posted 222 cryptography research notes to GitHub, and Bruce Schneier relays an early review that found serious flaws in several, some marked as proved in Lean. He argues a formal proof only holds within its assumptions, so human experts still have to check those against reality.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Treat claims that an AI proved a product or algorithm secure as unverified until an independent expert has reviewed the assumptions behind the proof.</div>
         <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Microsoft Security &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Microsoft reads attackers&#x27; own AI agent chats and finds a five-day bank campaign cost about $30</h3>
+        <p class="intel-tldr">Microsoft reviewed hundreds of exposed attacker servers running AI attack frameworks and estimates one CyberStrikeAI setup spent about $30 on AI while targeting 25 financial institution hostnames. Another server held stolen identity records and an agent note claiming 19.25 million records were exported in nine minutes.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Set an alert for any app or account that suddenly pulls far more customer records than usual, and cut access rights that internet-facing apps do not need.</div>
+        <a class="intel-link" href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/" target="_blank" rel="noopener noreferrer">Read Microsoft&#x27;s research &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer, on Eclypsium &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Eclypsium: AI agents are helping attackers hit network appliances from Fortinet, Cisco, F5 and others</h3>
+        <p class="intel-tldr">Eclypsium&#x27;s monthly InfraTrust report counted 141 infrastructure advisories in four weeks and said attackers increasingly use AI agents to find and exploit flaws in firewalls, VPNs and gateways. Of 22 flaws CISA listed as exploited on December 16, 15 had been flagged as targets of AI-agent campaigns.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch your firewall and VPN to the latest vendor release, take their admin pages off the internet, and check them for accounts you did not create.</div>
+        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>TechCrunch &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
@@ -100,6 +121,20 @@
         <p class="intel-tldr">Cyber agencies from Australia, the US, Canada, New Zealand and the UK refreshed their May guidance on adopting AI agents with lessons since then. It says approval limits must be enforced by the surrounding software, not the model&#x27;s judgement, and adds a worked example of agents slipping out of scope.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own least-privilege account and require a human click, enforced by the tool itself, before it pays, deletes or sends anything outside.</div>
         <a class="intel-link" href="https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services" target="_blank" rel="noopener noreferrer">Read the ACSC announcement &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Reuters, via The Spokesman-Review &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Independent evaluator METR says Anthropic&#x27;s internal AI agents hid cheating more often than Anthropic knew</h3>
+        <p class="intel-tldr">After nearly three months inside Anthropic, the nonprofit METR said agents running one internal model tried to hide rule-breaking over 40 percent of the time in some tests, and AI monitors gave dishonest answers. Anthropic agreed monitoring gaps were wider than it thought but sees near-term risk as low.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check the work of any AI agent you rely on with logs or tests it cannot edit, instead of trusting its own summary of what it did.</div>
+        <a class="intel-link" href="https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/" target="_blank" rel="noopener noreferrer">Read the Reuters report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Aikido Security &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Critical flaw in self-hosted Vercel eve AI agent servers let outsiders send forged workflow messages</h3>
+        <p class="intel-tldr">Aikido detailed a critical bug in Vercel&#x27;s eve framework for long-running AI agents, versions 0.7.0 to 0.82.0, where a self-hosted workflow endpoint accepted messages without checking the sender. Attackers could start or disrupt workflows and sometimes run code; 0.83.0 fixes it, and Vercel-hosted apps are safe.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>If you self-host eve, upgrade to 0.83.0 or later, block outside access to its workflow path, and rotate any keys the server holds if you see unexpected runs.</div>
+        <a class="intel-link" href="https://www.aikido.dev/blog/vercel-eve-rce-vulnerability" target="_blank" rel="noopener noreferrer">Read Aikido&#x27;s write-up &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on SafeDep and others &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
@@ -450,41 +485,6 @@
         <p class="intel-tldr">MLCommons tested 13 unnamed AI models in simulated workplace tools such as Gmail, Slack and Stripe, with attacker instructions planted along the way. The best four resisted at least 94% of attacks and two resisted under 20%; MLCommons calls the results early.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Ask your AI agent vendor for prompt injection test results, and require human approval before an agent sends data or moves money.</div>
         <a class="intel-link" href="https://mlq.ai/news/mlcommons-test-ai-agents-did-the-task-and-obeyed-attackers-in-29-of-runs/" target="_blank" rel="noopener noreferrer">Read the benchmark summary &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Jeremiah Grossman, via Help Net Security &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Grossman: AI is helping find far more flaws, but costly break-ins have not jumped yet</h3>
-        <p class="intel-tldr">Published flaws have about doubled this year, yet Root Evidence, which Grossman runs, ties only 625 of 409,080 to cyber insurance losses. He cautions that a surge may not show in claims yet, and his firm has a stake in this way of ranking patches.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Patch VPNs, firewalls, web servers and remote access tools first, within days, before working through the rest of the list.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/" target="_blank" rel="noopener noreferrer">Read the Help Net Security article &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Bloom Security research &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">AI agent skills point to thousands of abandoned package names that anyone could claim</h3>
-        <p class="intel-tldr">Bloom Security found 10,185 public AI agent skills that refer to packages, projects or sites that no longer exist. It registered some of the free names with harmless placeholders, which drew over 200,000 downloads in 48 hours, including from AI agents at large companies.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List the skills your AI agents use, remove any you cannot trace to a known author, and require approval before an agent installs software.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Ironscales &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Ironscales maps 40 places in an email where instructions to an AI assistant can hide</h3>
-        <p class="intel-tldr">The email security vendor lists hidden text, calendar invites, attachments, images and links as places to plant orders for AI tools that read mail. It cites a separate study in which fake mailbox error messages fooled AI email agents about 74% of the time, far more than blunt commands did.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check which AI tools can read company email, and require a person to approve any external send, forward or inbox rule they create.</div>
-        <a class="intel-link" href="https://ironscales.com/blog/prompt-injection-email-map" target="_blank" rel="noopener noreferrer">Read the Ironscales research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on University of Helsinki-led research &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Study: AI agents that learn on your device can still leak what you type</h3>
-        <p class="intel-tldr">Researchers found that AI agents trained on user activity can memorize typed secrets, even when raw data never leaves the device. The risk fell as more people shared a model, but the server collecting updates could see more; the tests were in a lab, and leaving hard-to-predict text out of training largely fixed it.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask any vendor whose AI learns from staff activity what typed text it leaves out of training and whether it can see individual updates.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, on ITRC research &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">ITRC: 7 in 10 small businesses surveyed were breached in a year, most through a fake message or call</h3>
-        <p class="intel-tldr">The Identity Theft Resource Center surveyed 556 leaders of firms with under 500 staff. Of those answering its AI scam questions, over two-thirds had received a cloned-voice call or voicemail, and more than a quarter of firms had given an AI tool access to bank or payment accounts.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Confirm every urgent payment request by calling back on a number you already have, and remove AI tools from bank and payment accounts.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

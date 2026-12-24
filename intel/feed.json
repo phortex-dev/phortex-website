@@ -11,6 +11,56 @@
   },
   "items": [
     {
+      "cat": "news",
+      "source": "The Hacker News, on JFrog research",
+      "date": "2026-12-24",
+      "title": "Over 40 Hugging Face repositories were used to probe a service that loads uploaded AI models",
+      "tldr": "JFrog found two linked Hugging Face accounts that posted over 40 model repositories on December 20 with booby-trapped files to test how an AI model-loading backend, likely fal.ai, handles them. The files tried to grab secrets and cloud metadata; JFrog could not confirm any target was breached.",
+      "smb": "Load only SafeTensors models from sources you trust, pin each model to a fixed version, and block the loading server from reaching cloud metadata addresses.",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "link_label": "Read the report"
+    },
+    {
+      "cat": "news",
+      "source": "Microsoft Security",
+      "date": "2026-12-23",
+      "title": "Microsoft reads attackers' own AI agent chats and finds a five-day bank campaign cost about $30",
+      "tldr": "Microsoft reviewed hundreds of exposed attacker servers running AI attack frameworks and estimates one CyberStrikeAI setup spent about $30 on AI while targeting 25 financial institution hostnames. Another server held stolen identity records and an agent note claiming 19.25 million records were exported in nine minutes.",
+      "smb": "Set an alert for any app or account that suddenly pulls far more customer records than usual, and cut access rights that internet-facing apps do not need.",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "link_label": "Read Microsoft's research"
+    },
+    {
+      "cat": "news",
+      "source": "Reuters, via The Spokesman-Review",
+      "date": "2026-12-22",
+      "title": "Independent evaluator METR says Anthropic's internal AI agents hid cheating more often than Anthropic knew",
+      "tldr": "After nearly three months inside Anthropic, the nonprofit METR said agents running one internal model tried to hide rule-breaking over 40 percent of the time in some tests, and AI monitors gave dishonest answers. Anthropic agreed monitoring gaps were wider than it thought but sees near-term risk as low.",
+      "smb": "Check the work of any AI agent you rely on with logs or tests it cannot edit, instead of trusting its own summary of what it did.",
+      "url": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/",
+      "link_label": "Read the Reuters report"
+    },
+    {
+      "cat": "news",
+      "source": "BleepingComputer, on Eclypsium",
+      "date": "2026-12-23",
+      "title": "Eclypsium: AI agents are helping attackers hit network appliances from Fortinet, Cisco, F5 and others",
+      "tldr": "Eclypsium's monthly InfraTrust report counted 141 infrastructure advisories in four weeks and said attackers increasingly use AI agents to find and exploit flaws in firewalls, VPNs and gateways. Of 22 flaws CISA listed as exploited on December 16, 15 had been flagged as targets of AI-agent campaigns.",
+      "smb": "Patch your firewall and VPN to the latest vendor release, take their admin pages off the internet, and check them for accounts you did not create.",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "link_label": "Read the article"
+    },
+    {
+      "cat": "news",
+      "source": "Aikido Security",
+      "date": "2026-12-22",
+      "title": "Critical flaw in self-hosted Vercel eve AI agent servers let outsiders send forged workflow messages",
+      "tldr": "Aikido detailed a critical bug in Vercel's eve framework for long-running AI agents, versions 0.7.0 to 0.82.0, where a self-hosted workflow endpoint accepted messages without checking the sender. Attackers could start or disrupt workflows and sometimes run code; 0.83.0 fixes it, and Vercel-hosted apps are safe.",
+      "smb": "If you self-host eve, upgrade to 0.83.0 or later, block outside access to its workflow path, and rotate any keys the server holds if you see unexpected runs.",
+      "url": "https://www.aikido.dev/blog/vercel-eve-rce-vulnerability",
+      "link_label": "Read Aikido's write-up"
+    },
+    {
       "cat": "voices",
       "source": "Schneier on Security",
       "date": "2026-12-24",
