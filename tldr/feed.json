@@ -13,6 +13,16 @@
     },
     {
       "date": "2026-12-24",
+      "title": "Card skimmers found on 300+ payment pages, including newspaper and tax portals",
+      "why": "Researchers say one operation hid card-stealing code in shared checkout forms and third-party scripts on news, retail, pizza-ordering and government payment pages, sending card data out over WebRTC to avoid detection.",
+      "action": "Ask your website or payment provider to review every third-party script on checkout pages, pin library versions, and use a hosted payment page so card data never touches your site.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-24",
       "title": "Omaha confirms a ransomware attack that stole residents' data",
       "why": "The INC group claimed the attack, which began Dec 13, took down city networks, phones and police systems, and threatens to leak data. Kansas separately says its unemployment hack exposed claimants' Social Security numbers.",
       "action": "Keep offline, tested backups and a printed contact and phone plan so you can keep operating if your network and phones go down.",
@@ -33,6 +43,16 @@
     },
     {
       "date": "2026-12-24",
+      "title": "CISA orders urgent patching of a ServiceNow flaw exploited before a fix",
+      "why": "A critical sandbox escape in the ServiceNow AI Platform lets an unauthenticated attacker run code on an instance. ServiceNow saw limited exploitation and patched hosted instances; self-hosted customers must update.",
+      "action": "Apply ServiceNow's latest security update on any self-hosted instance now, and if you use a managed ServiceNow, confirm with your provider that the fix is in place.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-24",
       "title": "CISA adds four exploited flaws in Quantum CatDV and Movable Type",
       "why": "Attackers used CatDV media server flaws to create admin accounts, and Japan's JVN reports attacks on the Movable Type website platform. CISA gave federal agencies until Dec 26 to fix them.",
       "action": "Upgrade CatDV Server to 10.8.1 (offline until then) and Movable Type to 9.3.3, 9.0.13 or 8.8.9; delete mt-wizard.cgi if you can't patch today.",
@@ -40,26 +60,6 @@
       "source_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
       "heat": 3,
       "cat": "patch"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Hacked game and software download sites served remote-control malware",
-      "why": "An attacker swapped downloads on five free download sites, including Windows10Download and Vimm's Lair, for a loader that installs a remote access bot and adds Microsoft Defender exclusions.",
-      "action": "Block staff from installing software from free download sites, and check Defender's exclusion list on PCs for entries nobody added on purpose.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "heat": 3,
-      "cat": "malware"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Yazio calorie app breach reportedly affects 26.5 million users",
-      "why": "Attackers used stolen technical credentials to reach an analytics system holding names, emails, birth dates, fitness profiles and invoice details. Yazio says passwords and full card numbers were not exposed.",
-      "action": "Remind staff that breach data fuels convincing phishing, and audit any analytics or data warehouse logins for shared or long-lived credentials.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "heat": 3,
-      "cat": "breach"
     },
     {
       "date": "2026-12-23",
