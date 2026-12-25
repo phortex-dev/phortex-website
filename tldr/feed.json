@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "title": "PaperCut print servers are under attack through unpatched flaws; fixes due Dec. 28",
+      "why": "PaperCut says attackers are exploiting several zero-day flaws in internet-facing PaperCut NG and MF print management servers, timed for the holidays. Fixes (26.0.8 and 25.0.15) are due December 28.",
+      "action": "Block internet access to your PaperCut NG/MF server now, check it for unknown admin accounts or plugins, and upgrade as soon as the fix is released.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "heat": 5,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "CSG Forte payments partly restored after a weeklong cyberattack outage",
+      "why": "A security incident that began December 17 knocked out CSG Forte card, ACH and recurring billing, disrupting rent, utility and other bill payments across the US. CSG says more customers will return through the holiday weekend.",
+      "action": "Line up a backup way to take payments if your processor goes down, and confirm failed recurring charges were rerun once service returns.",
+      "source_name": "PYMNTS",
+      "source_url": "https://pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage",
+      "heat": 4,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "ScyllaDB Cloud breach exposed customer database passwords and source code",
+      "why": "An attacker broke into Scylla Cloud December 16 to 19, took stored credentials and source code, and read data from some customer clusters. ScyllaDB says 11 customers were affected.",
+      "action": "If you use Scylla Cloud, rotate all database credentials, review access since December 16, and remove unknown IP allowlist entries and users.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "heat": 3,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Attack on accounting software maker Cegid cuts bank links for small businesses",
+      "why": "Cegid took its bank-to-accounting sync services offline after a December 20 attack. Bank Qonto says about 22,000 small businesses lost syncing and payments, and saw small test charges on a few accounts.",
+      "action": "Watch business bank accounts for small unexplained test charges, which often come before larger fraud, and set up transaction alerts.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Voya Financial says hackers stole advisors' Social Security numbers from two portals",
+      "why": "Voya told the SEC that intruders got into two online portals on October 29 and took financial advisors' names and Social Security numbers. State filings show at least 7,696 people affected.",
+      "action": "Require multi-factor sign-in on every customer and partner portal you run, and alert on unusual bulk record views.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "WhatsApp malware hijacks business accounts to send fake invoices to contacts",
+      "why": "Fake business documents sent over WhatsApp install a remote-access agent that copies WhatsApp Web sessions, browser cookies and saved passwords, then sends fake invoices to contacts. It targets small firms in Asia-Pacific.",
+      "action": "Tell staff not to open documents sent over WhatsApp from unknown senders, and confirm any invoice that arrives by chat with a phone call.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "heat": 2,
+      "cat": "phishing"
+    },
     {
       "date": "2026-12-24",
       "title": "Microsoft warns of an unpatched Windows file-sharing (SMB) signing flaw",
