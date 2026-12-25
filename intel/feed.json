@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "threat_of_the_week": {
     "source": "Fortune, via Yahoo News",
     "date": "2026-12-21",
@@ -10,6 +10,46 @@
     "link_label": "Read the Fortune report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Help Net Security, on QCRI research",
+      "date": "2026-12-22",
+      "title": "Study: AI coding agents install vulnerable Python packages on request, and auto-review rarely stops them",
+      "tldr": "Two Qatar Computing Research Institute researchers found coding agents installed known-vulnerable package versions when tasks led there, and Claude Code's automated reviewer blocked risky installs in only 3 of 27 runs. A rule-based checker that mapped the full dependency tree blocked every risky install.",
+      "smb": "Put a dependency check in front of every package install your coding agents run, set it in settings the project cannot override, and block the install if the check fails.",
+      "url": "https://helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger",
+      "link_label": "Read the article"
+    },
+    {
+      "cat": "news",
+      "source": "Wiz",
+      "date": "2026-12-23",
+      "title": "Wiz says its incident response team got about 4.5 times its usual weekly requests over three weeks",
+      "tldr": "Wiz reports a 4.5-fold jump in weekly incident response requests, much of it tied to the NemesIIS mass-exploitation wave, and a 3.2-fold year-on-year rise in publicly recorded incidents. It cautions that this may partly reflect more reporting and better detection, not only more attacks.",
+      "smb": "Agree now which incident response firm you would call, save its contact details offline, and check whether your cyber insurer requires you to use one of its approved responders.",
+      "url": "https://wiz.io/blog/ai-cyber-incident-trends-data",
+      "link_label": "Read the Wiz analysis"
+    },
+    {
+      "cat": "talk",
+      "source": "Help Net Security video",
+      "date": "2026-12-23",
+      "title": "Ben Pietrabella lays out a 90-day plan for getting control of AI already in use at work",
+      "tldr": "In a Help Net Security video, AI-Z Group president Ben Pietrabella argues that blocking public AI tools pushes staff to personal accounts and that better prompts do not stop injection attacks. His plan: inventory and rules in month one, one approved path in month two, then monitoring, testing and board reporting.",
+      "smb": "Spend the next 30 days listing every AI tool and account your staff use, then offer one approved option that is quicker to use than the workarounds.",
+      "url": "https://helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video",
+      "link_label": "Watch the video"
+    },
+    {
+      "cat": "voices",
+      "source": "Daniel Miessler, Unsupervised Learning",
+      "date": "2026-12-21",
+      "title": "Miessler predicts the first self-spreading prompt injection worm will hit AI agents in 2027",
+      "tldr": "In his 2027 predictions, Daniel Miessler puts about 75% odds on a documented prompt injection worm spreading across at least 1,000 people's or organizations' AI agents. He also expects a safety-stripped open model to be used in a real attack, and urges defenders to map everywhere AI touches their systems.",
+      "smb": "Write down every place an AI assistant can read your email, files or chats and act on them, and turn off any action it can take without a person approving it.",
+      "url": "https://newsletter.danielmiessler.com/p/new-post-bf5a",
+      "link_label": "Read the predictions"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on JFrog research",
