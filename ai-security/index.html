@@ -67,6 +67,13 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on PaperCut &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">PaperCut says attackers are using AI-built attack chains against unpatched print servers over the holidays</h3>
+        <p class="intel-tldr">PaperCut warned that several unpatched flaws in internet-facing NG/MF print servers are being exploited, and says Anthropic&#x27;s security lab helped confirm the AI-driven attack chain. Fixes in 26.0.8 and 25.0.15 are due around December 28, and version 24 and older will not get them.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Take your PaperCut NG/MF server off the public internet today, check it for unknown admin accounts, and install 26.0.8 or 25.0.15 as soon as it ships.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on JFrog research &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Over 40 Hugging Face repositories were used to probe a service that loads uploaded AI models</h3>
         <p class="intel-tldr">JFrog found two linked Hugging Face accounts that posted over 40 model repositories on December 20 with booby-trapped files to test how an AI model-loading backend, likely fal.ai, handles them. The files tried to grab secrets and cloud metadata; JFrog could not confirm any target was breached.</p>
@@ -220,6 +227,13 @@
         <div class="intel-smb"><span>SMB takeaway</span>List the AI tools your business relies on and what they cost, and plan for prices going up next year.</div>
         <a class="intel-link" href="https://www.troyhunt.com/weekly-update-535/" target="_blank" rel="noopener noreferrer">Read the update &rarr;</a>
       </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The New Stack, on JFrog research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">A fake uncensored Qwen4 model on Hugging Face told AI agents to download and run spyware</h3>
+        <p class="intel-tldr">JFrog found a repackaged Qwen4 model, downloaded about 2,200 times, whose chat template slipped a hidden instruction into the first prompt telling tool-using agents to fetch and run a Windows program. The program mined crypto and stole passwords, keystrokes and browser data; Hugging Face has disabled the repository.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Set coding agents and local model tools to ask before running any shell command, and only load models from the original publisher&#x27;s account.</div>
+        <a class="intel-link" href="https://thenewstack.io/qwen4-hugging-face-malware" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="voices">
         <div class="intel-meta"><span class="tag">Voices</span><span>Daniel Miessler, Unsupervised Learning &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Miessler predicts the first self-spreading prompt injection worm will hit AI agents in 2027</h3>
@@ -368,6 +382,20 @@
         <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Push Security &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Fake install pages for Claude Code, Codex CLI, Ollama and other AI tools rank high in Bing results</h3>
+        <p class="intel-tldr">Push Security traced a campaign running since April that copies install pages for at least 12 developer and AI tools and swaps in a command that installs an infostealer on Windows. Victims arrive from ordinary Bing search results, and new pages for Qwen Code and Hermes Agent appeared this month.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Give staff a short list of official install links for the AI tools you allow, and tell them never to paste install commands found through search.</div>
+        <a class="intel-link" href="https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning" target="_blank" rel="noopener noreferrer">Read the research &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Tom Uren, Lawfare &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Uren: AI hacking tools mean breaches cannot be stopped, so plan for recovery instead</h3>
+        <p class="intel-tldr">Tom Uren argues that AI models and agent frameworks now let attackers run many intrusions at once, and that this will get worse as open models improve. He urges governments to accept a steady stream of breaches and invest in coordinated response, pointing to Australia&#x27;s model.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write a one-page plan for running the business for a week without your main systems, and test that your backups restore.</div>
+        <a class="intel-link" href="https://www.lawfaremedia.org/article/brace-for-impact" target="_blank" rel="noopener noreferrer">Read the column &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Record, on Chainalysis research &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Chainalysis: crypto theft passed $10 billion in 2026, and AI tools appear to be raising the attack rate</h3>
         <p class="intel-tldr">Chainalysis counted more than $10 billion in stolen crypto this year, most of it tied to North Korean groups, including a $6.4 billion Binance theft that began with a fake job offer. Its research head said AI tools seem to be lifting the baseline rate of attacks.</p>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">Schneier shares one person&#x27;s account of an AI model rebuilding four cross-cut shredded documents from a scan in about 20 minutes. The test is small and unverified, but he notes that the technique is not new and is now within ordinary reach.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Use a micro-cut shredder or a bonded destruction service for payroll, customer and bank records, and mix shreds from many pages.</div>
         <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Okta Threat Intelligence &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Okta: AI-driven intruders used stolen admin logins at chipmakers and media firms, where MFA was not required</h3>
-        <p class="intel-tldr">Okta tracked a group using ARTEX and similar AI tools against mostly US semiconductor and media organizations, and says it is likely aligned with Chinese state interests. Some break-ins worked, most often through a stolen login for a powerful account, and wherever a password got them in, MFA was not required.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Require MFA on every admin and service account, and replace long-lived API tokens or limit them to known network addresses.</div>
-        <a class="intel-link" href="https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers/" target="_blank" rel="noopener noreferrer">Read the Okta research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Joe Marshall, Cisco Talos &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Marshall: incident responders are booked up, and 30 days to patch is now far too long</h3>
-        <p class="intel-tldr">Joe Marshall of Cisco Talos writes that AI attack tools scan and collect passwords around the clock and look for machines without endpoint protection. He says incident response retainers are booked up across the industry, so companies should get the basics in order before they need help.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Confirm now who would respond to a break-in and whether they have capacity, then check that every computer and server has endpoint protection.</div>
-        <a class="intel-link" href="https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/" target="_blank" rel="noopener noreferrer">Read the Talos newsletter &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Node.js project &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Researcher working with Claude finds a critical Node.js 26 flaw that can crash or take over servers</h3>
-        <p class="intel-tldr">A malformed piece of JSON data can corrupt memory in Node.js 26, software that runs many web apps. The project confirmed a takeover under specific conditions and says other setups can still be crashed; versions 22 and 24 are not affected.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask your developers which Node.js version you run, move any 26 release to 26.15.1 or later, and restart every Node.js process.</div>
-        <a class="intel-link" href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability" target="_blank" rel="noopener noreferrer">Read the Node.js advisory &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SentinelOne &middot; <time datetime="2026-12-17">Dec 17, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">SentinelOne test: the ARTEX AI attack tool did worse, cost more and set off more alerts than a plain setup</h3>
-        <p class="intel-tldr">Across 168 test runs on seven simulated company networks, ARTEX reached about 20% of attacker goals, against about 37% for the same AI models using a basic command line. ARTEX also set off far more alerts per machine; SentinelOne sells the detection product used in the test.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Put behavior-based detection on every computer and server, and patch anything that faces the internet first.</div>
-        <a class="intel-link" href="https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming" target="_blank" rel="noopener noreferrer">Read SentinelOne&#x27;s post &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
@@ -590,6 +590,11 @@
         <div class="intel-voice-name">Ricardo Amper</div>
         <div class="intel-voice-outlet">Incode</div>
         <p>Identity verification and controlling what AI agents are allowed to do</p>
+      </a>
+      <a class="card intel-voice" href="https://www.lawfaremedia.org" target="_blank" rel="noopener noreferrer">
+        <div class="intel-voice-name">Tom Uren</div>
+        <div class="intel-voice-outlet">Lawfare</div>
+        <p>Cyber policy and how governments should respond to AI-driven attacks</p>
       </a>
     </div>
   </div>

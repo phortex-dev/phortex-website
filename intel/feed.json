@@ -12,6 +12,46 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News, on PaperCut",
+      "date": "2026-12-24",
+      "title": "PaperCut says attackers are using AI-built attack chains against unpatched print servers over the holidays",
+      "tldr": "PaperCut warned that several unpatched flaws in internet-facing NG/MF print servers are being exploited, and says Anthropic's security lab helped confirm the AI-driven attack chain. Fixes in 26.0.8 and 25.0.15 are due around December 28, and version 24 and older will not get them.",
+      "smb": "Take your PaperCut NG/MF server off the public internet today, check it for unknown admin accounts, and install 26.0.8 or 25.0.15 as soon as it ships.",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "link_label": "Read the article"
+    },
+    {
+      "cat": "news",
+      "source": "The New Stack, on JFrog research",
+      "date": "2026-12-21",
+      "title": "A fake uncensored Qwen4 model on Hugging Face told AI agents to download and run spyware",
+      "tldr": "JFrog found a repackaged Qwen4 model, downloaded about 2,200 times, whose chat template slipped a hidden instruction into the first prompt telling tool-using agents to fetch and run a Windows program. The program mined crypto and stole passwords, keystrokes and browser data; Hugging Face has disabled the repository.",
+      "smb": "Set coding agents and local model tools to ask before running any shell command, and only load models from the original publisher's account.",
+      "url": "https://thenewstack.io/qwen4-hugging-face-malware",
+      "link_label": "Read the article"
+    },
+    {
+      "cat": "news",
+      "source": "Push Security",
+      "date": "2026-12-18",
+      "title": "Fake install pages for Claude Code, Codex CLI, Ollama and other AI tools rank high in Bing results",
+      "tldr": "Push Security traced a campaign running since April that copies install pages for at least 12 developer and AI tools and swaps in a command that installs an infostealer on Windows. Victims arrive from ordinary Bing search results, and new pages for Qwen Code and Hermes Agent appeared this month.",
+      "smb": "Give staff a short list of official install links for the AI tools you allow, and tell them never to paste install commands found through search.",
+      "url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+      "link_label": "Read the research"
+    },
+    {
+      "cat": "voices",
+      "source": "Tom Uren, Lawfare",
+      "date": "2026-12-18",
+      "title": "Uren: AI hacking tools mean breaches cannot be stopped, so plan for recovery instead",
+      "tldr": "Tom Uren argues that AI models and agent frameworks now let attackers run many intrusions at once, and that this will get worse as open models improve. He urges governments to accept a steady stream of breaches and invest in coordinated response, pointing to Australia's model.",
+      "smb": "Write a one-page plan for running the business for a week without your main systems, and test that your backups restore.",
+      "url": "https://www.lawfaremedia.org/article/brace-for-impact",
+      "link_label": "Read the column"
+    },
+    {
+      "cat": "news",
       "source": "Help Net Security, on QCRI research",
       "date": "2026-12-22",
       "title": "Study: AI coding agents install vulnerable Python packages on request, and auto-review rarely stops them",
@@ -3815,6 +3855,12 @@
       "outlet": "Incode",
       "focus": "Identity verification and controlling what AI agents are allowed to do",
       "url": "https://incode.com/"
+    },
+    {
+      "name": "Tom Uren",
+      "outlet": "Lawfare",
+      "focus": "Cyber policy and how governments should respond to AI-driven attacks",
+      "url": "https://www.lawfaremedia.org"
     }
   ]
 }
