@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "threat_of_the_week": {
     "source": "Fortune, via Yahoo News",
     "date": "2026-12-21",
@@ -10,6 +10,36 @@
     "link_label": "Read the Fortune report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Al Jazeera, on the Korea Customs Service",
+      "date": "2026-12-25",
+      "title": "South Korea's customs agency says a suspected AI-assisted hack exposed data on about 860,000 travellers",
+      "tldr": "The Korea Customs Service said attackers reached its online traveller declaration system, exposing names, birth dates, partial passport numbers and declaration details for about 860,000 people. It detected the access on December 22, suspects AI was used, and has not named who was behind it.",
+      "smb": "Watch for login attempts that reuse leaked personal details, and turn on lockouts and multi-factor sign-in for any customer-facing portal you run.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+      "link_label": "Read the article"
+    },
+    {
+      "cat": "news",
+      "source": "Politico, via Yahoo News",
+      "date": "2026-12-24",
+      "title": "Politico: thin holiday staffing and AI-driven attacks leave governments and companies exposed this week",
+      "tldr": "Politico reports that AI-assisted attacks have hit European ministries, a state energy firm, US state unemployment sites and airlines and rail operators in recent weeks. Experts say reduced holiday staffing means slower patching and less oversight just as attacks speed up.",
+      "smb": "Name who is on call between now and January 4, give them a written contact list, and confirm they can disable remote access quickly if something looks wrong.",
+      "url": "https://www.yahoo.com/news/us/articles/perfect-storm-holiday-cyberattacks-ai-170000400.html",
+      "link_label": "Read the article"
+    },
+    {
+      "cat": "news",
+      "source": "DefenseScoop",
+      "date": "2026-12-24",
+      "title": "The Pentagon's new cyber strategy says AI is shortening attack timelines and leans on industry for defense",
+      "tldr": "The US Department of War released a summary of its 2026 cyber strategy, which says AI helps attackers automate exploitation and calls for machine-speed defenses and protection of frontier AI models. It also says the department cannot act alone and wants closer, outcome-based work with private companies.",
+      "smb": "If you sell to the defense sector, review your contracts and security plan now, since closer threat-sharing and faster reporting expectations are likely to follow.",
+      "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "link_label": "Read the article"
+    },
     {
       "cat": "news",
       "source": "The Hacker News, on PaperCut",
