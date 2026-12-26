@@ -20,6 +20,15 @@
       "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     },
     {
+      "title": "Blackboard takes its learning platform offline worldwide over a security incident",
+      "why": "New this evening: Blackboard shut its cloud LMS early on December 26 while it investigates, cutting off courses at many of the 980+ institutions that use it. It has not said what happened, whether data was taken, or when service returns.",
+      "action": "List the cloud services your business can't run without, write down how you would keep working for a few days if one went offline, and test that plan.",
+      "heat": 4,
+      "cat": "cloud",
+      "source_name": "ForeThreat",
+      "source_url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
+    },
+    {
       "title": "SOURCEKIT phishing service steals signed-in Gmail and Outlook sessions",
       "why": "A researcher found the sales portal and panels for a browser-in-the-middle kit that relays victims through an attacker-controlled browser to capture their session, which can let attackers in without another MFA prompt.",
       "action": "If a mailbox may be compromised, revoke all its sessions, not just the password, check forwarding rules, and move key staff to passkeys or security keys.",
@@ -45,15 +54,6 @@
       "cat": "malware",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-    },
-    {
-      "title": "INTERPOL operation seizes $142 million from scams including business email fraud",
-      "why": "Operation HAECHI-VII ran across 48 jurisdictions from July to November, identified 5,760 suspects and blocked about 163,000 bank accounts tied to phone scams, investment fraud and business email compromise.",
-      "action": "Confirm any change to a vendor's payment details by calling a number you already have on file, and report fraudulent wire transfers to your bank and the FBI's IC3 quickly.",
-      "heat": 2,
-      "cat": "policy",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
     }
   ]
 }
