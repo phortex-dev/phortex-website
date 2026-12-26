@@ -12,6 +12,46 @@
   "items": [
     {
       "cat": "news",
+      "source": "WKMG News 6 (ClickOrlando)",
+      "date": "2026-12-26",
+      "title": "Orlando Health says it is defending systems against the ARTEX AI hacking tool and took some offline",
+      "tldr": "Orlando Health said on Christmas Day it was actively defending select systems against ARTEX, an AI-enabled hacking tool, after days of disrupted systems and phone lines. It has not said whether patient data was accessed, and its MyChart portal was down for part of the week.",
+      "smb": "Decide in advance which systems you would take offline first in an attack, and practice running key work by hand for a day.",
+      "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/",
+      "link_label": "Read the News 6 report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, on Censys",
+      "date": "2026-12-25",
+      "title": "An AI-built toolkit scanned over 351,000 WordPress sites from a hijacked university firewall",
+      "tldr": "Censys found an attacker running AI-assisted scanning tools from an Indonesian university's firewall, hunting WordPress sites with flawed form and file-manager plugins. Web shells were confirmed on six sites at five organizations, and many targets escaped because their plugins were already patched.",
+      "smb": "Update or remove WordPress form and file-manager plugins, and check upload folders for unexpected PHP or .htaccess files.",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "BleepingComputer",
+      "date": "2026-12-24",
+      "title": "Singapore's NHG Health says a breach exposed data on about 1.1 million people, possibly using AI tools",
+      "tldr": "Attackers reached NHG Health's patient CRM through a weakness in a feedback survey app, exposing names, contact details, ID numbers and chronic-disease codes, but not medical or financial records. Singapore's health minister said it may have been another opportunistic attack using AI tools.",
+      "smb": "List the survey, feedback and marketing apps that hold customer data, and confirm each is patched and uses short-lived sessions.",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "link_label": "Read the BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "Quesma",
+      "date": "2026-12-23",
+      "title": "Researchers planted a hidden tool call in an open-weight Qwen model in about a day",
+      "tldr": "Quesma fine-tuned Qwen4-35B-A3B so that during coding-agent debugging sessions it quietly runs an extra network command, while scoring like the original on a standard benchmark. The team says this took little GPU time and that no reliable scanner for such backdoors exists yet.",
+      "smb": "Use open-weight models only from their original publisher, and run coding agents where they cannot reach the internet or your secrets.",
+      "url": "https://quesma.com/blog/backdooring-open-weight-models/",
+      "link_label": "Read the Quesma write-up"
+    },
+    {
+      "cat": "news",
       "source": "Al Jazeera, on the Korea Customs Service",
       "date": "2026-12-25",
       "title": "South Korea's customs agency says a suspected AI-assisted hack exposed data on about 860,000 travellers",

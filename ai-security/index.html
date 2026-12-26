@@ -67,11 +67,32 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>WKMG News 6 (ClickOrlando) &middot; <time datetime="2026-12-26">Dec 26, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Orlando Health says it is defending systems against the ARTEX AI hacking tool and took some offline</h3>
+        <p class="intel-tldr">Orlando Health said on Christmas Day it was actively defending select systems against ARTEX, an AI-enabled hacking tool, after days of disrupted systems and phone lines. It has not said whether patient data was accessed, and its MyChart portal was down for part of the week.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Decide in advance which systems you would take offline first in an attack, and practice running key work by hand for a day.</div>
+        <a class="intel-link" href="https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/" target="_blank" rel="noopener noreferrer">Read the News 6 report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Censys &middot; <time datetime="2026-12-25">Dec 25, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">An AI-built toolkit scanned over 351,000 WordPress sites from a hijacked university firewall</h3>
+        <p class="intel-tldr">Censys found an attacker running AI-assisted scanning tools from an Indonesian university&#x27;s firewall, hunting WordPress sites with flawed form and file-manager plugins. Web shells were confirmed on six sites at five organizations, and many targets escaped because their plugins were already patched.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Update or remove WordPress form and file-manager plugins, and check upload folders for unexpected PHP or .htaccess files.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Al Jazeera, on the Korea Customs Service &middot; <time datetime="2026-12-25">Dec 25, 2026</time></span></div>
         <h3 class="heading-sm intel-title">South Korea&#x27;s customs agency says a suspected AI-assisted hack exposed data on about 860,000 travellers</h3>
         <p class="intel-tldr">The Korea Customs Service said attackers reached its online traveller declaration system, exposing names, birth dates, partial passport numbers and declaration details for about 860,000 people. It detected the access on December 22, suspects AI was used, and has not named who was behind it.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Watch for login attempts that reuse leaked personal details, and turn on lockouts and multi-factor sign-in for any customer-facing portal you run.</div>
         <a class="intel-link" href="https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Singapore&#x27;s NHG Health says a breach exposed data on about 1.1 million people, possibly using AI tools</h3>
+        <p class="intel-tldr">Attackers reached NHG Health&#x27;s patient CRM through a weakness in a feedback survey app, exposing names, contact details, ID numbers and chronic-disease codes, but not medical or financial records. Singapore&#x27;s health minister said it may have been another opportunistic attack using AI tools.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List the survey, feedback and marketing apps that hold customer data, and confirm each is patched and uses short-lived sessions.</div>
+        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Politico, via Yahoo News &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
@@ -107,6 +128,13 @@
         <p class="intel-tldr">Anthropic quietly posted 222 cryptography research notes to GitHub, and Bruce Schneier relays an early review that found serious flaws in several, some marked as proved in Lean. He argues a formal proof only holds within its assumptions, so human experts still have to check those against reality.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Treat claims that an AI proved a product or algorithm secure as unverified until an independent expert has reviewed the assumptions behind the proof.</div>
         <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Quesma &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Researchers planted a hidden tool call in an open-weight Qwen model in about a day</h3>
+        <p class="intel-tldr">Quesma fine-tuned Qwen4-35B-A3B so that during coding-agent debugging sessions it quietly runs an extra network command, while scoring like the original on a standard benchmark. The team says this took little GPU time and that no reliable scanner for such backdoors exists yet.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Use open-weight models only from their original publisher, and run coding agents where they cannot reach the internet or your secrets.</div>
+        <a class="intel-link" href="https://quesma.com/blog/backdooring-open-weight-models/" target="_blank" rel="noopener noreferrer">Read the Quesma write-up &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Wiz &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
@@ -457,34 +485,6 @@
         <p class="intel-tldr">NIST is asking forensic examiners how they detect manipulated images, video and audio, so that findings can hold up in court. Responses are due February 16, 2027, and a test kit for examiners is expected in 2027.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Keep the original files and call logs if you suspect a faked voice or video, since edited or forwarded copies are harder to examine.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">LiteLLM flaws let anyone with a basic key take over the AI gateway and read its provider keys</h3>
-        <p class="intel-tldr">LiteLLM, a gateway that companies use to connect apps to AI models, disclosed five flaws; the worst exposes AI provider keys and the master key to any key holder. Version 1.114.0 is still affected, a working demonstration is public, and no attacks had been reported as of December 18.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Update LiteLLM to 1.108.33, 1.112.9, 1.113.7 or 1.114.1, then check for unknown admin accounts and replace keys if anything looks off.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">ServiceNow says attackers used an AI Platform flaw before its fix was released</h3>
-        <p class="intel-tldr">The flaw, CVE-2026-138442, lets someone without a login escape a script sandbox and run code on a ServiceNow instance. ServiceNow reported limited attacks, has updated the instances it hosts and notified customers it identified as affected, but has not said how many there were.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask whoever runs your ServiceNow whether it is self-hosted, and if so install the patched release now.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">1Password traces its November breach to a fake job interview and suspects the attacker used AI</h3>
-        <p class="intel-tldr">A 1Password developer ran a fake recruiter&#x27;s coding test on a personal computer, which led to a stolen GitHub token and some US customers&#x27; names and emails being taken. The company says vaults were not accessed, and SecurityWeek reports it suspects AI help, based partly on the attack&#x27;s speed.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Tell staff never to run a recruiter&#x27;s coding test on any computer that can reach work systems.</div>
-        <a class="intel-link" href="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">15 of 22 flaws CISA just marked as exploited also appear on Italy&#x27;s list of AI agent attack targets</h3>
-        <p class="intel-tldr">CISA&#x27;s December 16 update covers products such as F5 BIG-IP, Veeam, Grafana and Next.js, and some fixes are years old. Italy had tied 15 of the flaws to campaigns where AI agents hit many systems within hours, though neither agency has said how each one was used.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check CISA&#x27;s December 16 additions against the software you run, and patch or disconnect any match before the holidays.</div>
-        <a class="intel-link" href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek roundup &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
