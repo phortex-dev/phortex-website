@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "date": "2026-12-26",
+      "title": "Attackers mass-scan WordPress sites for file upload plugin flaws to plant backdoors",
+      "why": "Censys found a campaign that scanned over 351,000 sites for unauthenticated upload flaws in plugins like Ninja Forms File Uploads, Contact Form 7 drag-and-drop upload, Forminator and Elementor Pro, then installed web shells.",
+      "action": "Update every form and upload plugin on your WordPress sites, staging included, and check upload folders for unexpected PHP files; patching does not remove a backdoor.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Payment processor Nexi says card data from about 42,000 transactions was stolen",
+      "why": "The European payments company detected the intrusion on December 10. Card details were taken, CVV codes in some cases and contact details in fewer. Nexi says it has told card networks and contacted affected customers.",
+      "action": "Review card statements for charges you don't recognize and report them to your bank right away; ask your card processor how it would notify you of a breach.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "SOURCEKIT phishing service steals signed-in Gmail and Outlook sessions",
+      "why": "A researcher found the sales portal and panels for a browser-in-the-middle kit that relays victims through an attacker-controlled browser to capture their session, which can let attackers in without another MFA prompt.",
+      "action": "If a mailbox may be compromised, revoke all its sessions, not just the password, check forwarding rules, and move key staff to passkeys or security keys.",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/new-sourcekit/",
+      "heat": 3,
+      "cat": "phishing"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Leaked signing key let an attacker alter a Temurin Java download listing",
+      "why": "Eclipse Adoptium secrets were exposed in public build logs, and on December 24 the Temurin 17 Linux download link was briefly pointed elsewhere. Adoptium rotated secrets and took its download API offline.",
+      "action": "If you downloaded Temurin 17 for Linux on December 24, verify its checksum and signature against the official GitHub release, and pause updates from packages.adoptium.net for now.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "heat": 3,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Google finds a backdoor hidden in the anacron scheduler on Debian and Ubuntu",
+      "why": "A December 2025 code change disguised as a hash check lets a specially crafted file run code as root. Anacron versions 2.3-46 through 2.3-53 are affected, including Ubuntu 26.10; Debian and Ubuntu have shipped fixes.",
+      "action": "Update anacron on Debian and Ubuntu machines to the fixed package (2.3-53.1 on Debian, 2.3-50ubuntu1.1 on Ubuntu 26.10).",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "heat": 3,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "INTERPOL operation seizes $142 million from scams including business email fraud",
+      "why": "Operation HAECHI-VII ran across 48 jurisdictions from July to November, identified 5,760 suspects and blocked about 163,000 bank accounts tied to phone scams, investment fraud and business email compromise.",
+      "action": "Confirm any change to a vendor's payment details by calling a number you already have on file, and report fraudulent wire transfers to your bank and the FBI's IC3 quickly.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "heat": 2,
+      "cat": "policy"
+    },
     {
       "date": "2026-12-25",
       "title": "Coinbase says attackers used a deposit processing bug to take corporate funds",

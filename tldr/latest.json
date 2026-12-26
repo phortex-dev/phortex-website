@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "title": "Coinbase says attackers used a deposit processing bug to take corporate funds",
-      "why": "Coinbase found and patched the bug on December 25 and says customer funds and accounts were not touched. It has not said how much was taken; blockchain trackers estimate about $80 million moved.",
-      "action": "Keep business crypto holdings in accounts you control with withdrawal allowlists, and treat any exchange balance as exposed to that platform's own failures.",
-      "heat": 5,
-      "cat": "crypto",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    },
-    {
-      "title": "PaperCut print servers are under attack through unpatched flaws; fixes due Dec. 28",
-      "why": "PaperCut says attackers are exploiting several zero-day flaws in internet-facing PaperCut NG and MF print management servers, timed for the holidays. Fixes (26.0.8 and 25.0.15) are due December 28.",
-      "action": "Block internet access to your PaperCut NG/MF server now, check it for unknown admin accounts or plugins, and upgrade as soon as the fix is released.",
+      "title": "Attackers mass-scan WordPress sites for file upload plugin flaws to plant backdoors",
+      "why": "Censys found a campaign that scanned over 351,000 sites for unauthenticated upload flaws in plugins like Ninja Forms File Uploads, Contact Form 7 drag-and-drop upload, Forminator and Elementor Pro, then installed web shells.",
+      "action": "Update every form and upload plugin on your WordPress sites, staging included, and check upload folders for unexpected PHP files; patching does not remove a backdoor.",
       "heat": 4,
       "cat": "patch",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
     },
     {
-      "title": "CSG Forte payments partly restored after a weeklong cyberattack outage",
-      "why": "A security incident that began December 17 knocked out CSG Forte card, ACH and recurring billing, disrupting rent, utility and other bill payments across the US. CSG says more customers will return through the holiday weekend.",
-      "action": "Line up a backup way to take payments if your processor goes down, and confirm failed recurring charges were rerun once service returns.",
+      "title": "Payment processor Nexi says card data from about 42,000 transactions was stolen",
+      "why": "The European payments company detected the intrusion on December 10. Card details were taken, CVV codes in some cases and contact details in fewer. Nexi says it has told card networks and contacted affected customers.",
+      "action": "Review card statements for charges you don't recognize and report them to your bank right away; ask your card processor how it would notify you of a breach.",
       "heat": 4,
-      "cat": "cloud",
-      "source_name": "PYMNTS",
-      "source_url": "https://pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage"
-    },
-    {
-      "title": "Attack on accounting software maker Cegid cuts bank links for small businesses",
-      "why": "Cegid took its bank-to-accounting sync services offline after a December 20 attack. Bank Qonto says about 22,000 small businesses lost syncing and payments, and saw small test charges on a few accounts.",
-      "action": "Watch business bank accounts for small unexplained test charges, which often come before larger fraud, and set up transaction alerts.",
-      "heat": 3,
       "cat": "breach",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
     },
     {
-      "title": "Apple TLS fix from this week also closes a no-tap AirDrop attack on iPhones",
-      "why": "Researchers showed the certificate flaw Apple patched this week let a nearby attacker push a file that opens without a tap, even with AirDrop on Contacts Only. No attacks have been reported.",
-      "action": "Update company iPhones to iOS 27.3.1 (or 18.7.13 on older models), and set AirDrop to Receiving Off on any device that cannot be updated.",
+      "title": "SOURCEKIT phishing service steals signed-in Gmail and Outlook sessions",
+      "why": "A researcher found the sales portal and panels for a browser-in-the-middle kit that relays victims through an attacker-controlled browser to capture their session, which can let attackers in without another MFA prompt.",
+      "action": "If a mailbox may be compromised, revoke all its sessions, not just the password, check forwarding rules, and move key staff to passkeys or security keys.",
       "heat": 3,
-      "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+      "cat": "phishing",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/new-sourcekit/"
     },
     {
-      "title": "Critical Adminer flaw lets anyone run code from the login page; official Docker image lags",
-      "why": "Every Adminer release through 6.3.3 lets an attacker without an account run code on the server, and a working proof of concept is public. The official Docker image still shipped a vulnerable version at publication.",
-      "action": "Upgrade Adminer to 6.3.4 and delete old copies, or block public access to it, and recreate any Adminer containers after checking the version inside.",
+      "title": "Leaked signing key let an attacker alter a Temurin Java download listing",
+      "why": "Eclipse Adoptium secrets were exposed in public build logs, and on December 24 the Temurin 17 Linux download link was briefly pointed elsewhere. Adoptium rotated secrets and took its download API offline.",
+      "action": "If you downloaded Temurin 17 for Linux on December 24, verify its checksum and signature against the official GitHub release, and pause updates from packages.adoptium.net for now.",
       "heat": 3,
-      "cat": "patch",
+      "cat": "malware",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+      "source_url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+      "title": "Google finds a backdoor hidden in the anacron scheduler on Debian and Ubuntu",
+      "why": "A December 2025 code change disguised as a hash check lets a specially crafted file run code as root. Anacron versions 2.3-46 through 2.3-53 are affected, including Ubuntu 26.10; Debian and Ubuntu have shipped fixes.",
+      "action": "Update anacron on Debian and Ubuntu machines to the fixed package (2.3-53.1 on Debian, 2.3-50ubuntu1.1 on Ubuntu 26.10).",
+      "heat": 3,
+      "cat": "malware",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+      "title": "INTERPOL operation seizes $142 million from scams including business email fraud",
+      "why": "Operation HAECHI-VII ran across 48 jurisdictions from July to November, identified 5,760 suspects and blocked about 163,000 bank accounts tied to phone scams, investment fraud and business email compromise.",
+      "action": "Confirm any change to a vendor's payment details by calling a number you already have on file, and report fraudulent wire transfers to your bank and the FBI's IC3 quickly.",
+      "heat": 2,
+      "cat": "policy",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
     }
   ]
 }
