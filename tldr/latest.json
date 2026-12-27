@@ -1,59 +1,50 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "items": [
     {
-      "title": "Attackers mass-scan WordPress sites for file upload plugin flaws to plant backdoors",
-      "why": "Censys found a campaign that scanned over 351,000 sites for unauthenticated upload flaws in plugins like Ninja Forms File Uploads, Contact Form 7 drag-and-drop upload, Forminator and Elementor Pro, then installed web shells.",
-      "action": "Update every form and upload plugin on your WordPress sites, staging included, and check upload folders for unexpected PHP files; patching does not remove a backdoor.",
+      "title": "Orlando Health: attack used the ARTEX AI tool; lawsuits say patient data was taken",
+      "why": "Update: Orlando Health now says it is defending systems against ARTEX, an AI-enabled hacking tool. Two lawsuits say the Vortex extortion group claims 11 GB of stolen files. Records, refills and billing are still disrupted.",
+      "action": "Write down how your business would run for a week without its main system: paper forms, a phone list and who can approve restoring from backup.",
       "heat": 4,
-      "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+      "cat": "ransomware",
+      "source_name": "FOX 35 Orlando",
+      "source_url": "https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
     },
     {
-      "title": "Payment processor Nexi says card data from about 42,000 transactions was stolen",
-      "why": "The European payments company detected the intrusion on December 10. Card details were taken, CVV codes in some cases and contact details in fewer. Nexi says it has told card networks and contacted affected customers.",
-      "action": "Review card statements for charges you don't recognize and report them to your bank right away; ask your card processor how it would notify you of a breach.",
-      "heat": 4,
+      "title": "AI-driven attacks on 50+ Chinese payment firms used ERP systems to send fake transfers",
+      "why": "Attackers got in through accounting (ERP) and office software, then changed the links between those systems and the banks to push fraudulent payments. Some firms lost millions of yuan, Caixin reports.",
+      "action": "Require a second person to approve outgoing payments, limit them to a saved list of payees, and set daily transfer caps with your bank.",
+      "heat": 3,
+      "cat": "ai",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+    },
+    {
+      "title": "Card skimmer hidden in a third-party script hit 32,000 Supré shoppers for six weeks",
+      "why": "The Australian retailer's checkout showed a fake payment window from Nov. 10 to Dec. 24. The skimmer came through tampered outside scripts such as analytics tags, not the store itself; Electrolux stores were hit the same way.",
+      "action": "List every outside script and tag on your checkout page, remove the ones you don't need, and ask your web developer to monitor the rest for changes.",
+      "heat": 3,
       "cat": "breach",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+      "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
     },
     {
-      "title": "Blackboard takes its learning platform offline worldwide over a security incident",
-      "why": "New this evening: Blackboard shut its cloud LMS early on December 26 while it investigates, cutting off courses at many of the 980+ institutions that use it. It has not said what happened, whether data was taken, or when service returns.",
-      "action": "List the cloud services your business can't run without, write down how you would keep working for a few days if one went offline, and test that plan.",
-      "heat": 4,
-      "cat": "cloud",
-      "source_name": "ForeThreat",
-      "source_url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
-    },
-    {
-      "title": "SOURCEKIT phishing service steals signed-in Gmail and Outlook sessions",
-      "why": "A researcher found the sales portal and panels for a browser-in-the-middle kit that relays victims through an attacker-controlled browser to capture their session, which can let attackers in without another MFA prompt.",
-      "action": "If a mailbox may be compromised, revoke all its sessions, not just the password, check forwarding rules, and move key staff to passkeys or security keys.",
+      "title": "Public exploit chains old Linux network bugs to take over a server remotely",
+      "why": "A researcher published working code that uses flaws in how Linux handles network connections to get root on a server with no login. It was shown on an old Debian kernel; how many current systems are exposed is not yet clear.",
+      "action": "Apply your Linux kernel updates and reboot, and ask the vendors of your routers, NAS and other appliances whether their firmware includes the fixes.",
       "heat": 3,
-      "cat": "phishing",
-      "source_name": "Cyber Security News",
-      "source_url": "https://cybersecuritynews.com/new-sourcekit/"
+      "cat": "patch",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html"
     },
     {
-      "title": "Leaked signing key let an attacker alter a Temurin Java download listing",
-      "why": "Eclipse Adoptium secrets were exposed in public build logs, and on December 24 the Temurin 17 Linux download link was briefly pointed elsewhere. Adoptium rotated secrets and took its download API offline.",
-      "action": "If you downloaded Temurin 17 for Linux on December 24, verify its checksum and signature against the official GitHub release, and pause updates from packages.adoptium.net for now.",
+      "title": "North Korea's Lazarus uses fake job offers to plant malware that steals saved passwords",
+      "why": "A rewritten BLINDINGCAN backdoor, sent in documents posing as job postings, logs keystrokes and can unlock passwords and cookies saved in Chrome and Edge. Recent victims were in Japan and the Philippines.",
+      "action": "Keep work passwords in a password manager rather than the browser, and treat unexpected job offers with attachments as suspicious.",
       "heat": 3,
       "cat": "malware",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-    },
-    {
-      "title": "Google finds a backdoor hidden in the anacron scheduler on Debian and Ubuntu",
-      "why": "A December 2025 code change disguised as a hash check lets a specially crafted file run code as root. Anacron versions 2.3-46 through 2.3-53 are affected, including Ubuntu 26.10; Debian and Ubuntu have shipped fixes.",
-      "action": "Update anacron on Debian and Ubuntu machines to the fixed package (2.3-53.1 on Debian, 2.3-50ubuntu1.1 on Ubuntu 26.10).",
-      "heat": 3,
-      "cat": "malware",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+      "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
     }
   ]
 }

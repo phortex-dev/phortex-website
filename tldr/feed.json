@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "title": "Orlando Health: attack used the ARTEX AI tool; lawsuits say patient data was taken",
+      "why": "Update: Orlando Health now says it is defending systems against ARTEX, an AI-enabled hacking tool. Two lawsuits say the Vortex extortion group claims 11 GB of stolen files. Records, refills and billing are still disrupted.",
+      "action": "Write down how your business would run for a week without its main system: paper forms, a phone list and who can approve restoring from backup.",
+      "source_name": "FOX 35 Orlando",
+      "source_url": "https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft",
+      "heat": 4,
+      "cat": "ransomware"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "AI-driven attacks on 50+ Chinese payment firms used ERP systems to send fake transfers",
+      "why": "Attackers got in through accounting (ERP) and office software, then changed the links between those systems and the banks to push fraudulent payments. Some firms lost millions of yuan, Caixin reports.",
+      "action": "Require a second person to approve outgoing payments, limit them to a saved list of payees, and set daily transfer caps with your bank.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "heat": 3,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Card skimmer hidden in a third-party script hit 32,000 Supré shoppers for six weeks",
+      "why": "The Australian retailer's checkout showed a fake payment window from Nov. 10 to Dec. 24. The skimmer came through tampered outside scripts such as analytics tags, not the store itself; Electrolux stores were hit the same way.",
+      "action": "List every outside script and tag on your checkout page, remove the ones you don't need, and ask your web developer to monitor the rest for changes.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "heat": 3,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Public exploit chains old Linux network bugs to take over a server remotely",
+      "why": "A researcher published working code that uses flaws in how Linux handles network connections to get root on a server with no login. It was shown on an old Debian kernel; how many current systems are exposed is not yet clear.",
+      "action": "Apply your Linux kernel updates and reboot, and ask the vendors of your routers, NAS and other appliances whether their firmware includes the fixes.",
+      "source_name": "Security Affairs",
+      "source_url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+      "heat": 3,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "North Korea's Lazarus uses fake job offers to plant malware that steals saved passwords",
+      "why": "A rewritten BLINDINGCAN backdoor, sent in documents posing as job postings, logs keystrokes and can unlock passwords and cookies saved in Chrome and Edge. Recent victims were in Japan and the Philippines.",
+      "action": "Keep work passwords in a password manager rather than the browser, and treat unexpected job offers with attachments as suspicious.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "heat": 3,
+      "cat": "malware"
+    },
     {
       "date": "2026-12-26",
       "title": "Attackers mass-scan WordPress sites for file upload plugin flaws to plant backdoors",
