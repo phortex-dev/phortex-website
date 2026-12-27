@@ -11,6 +11,56 @@
   },
   "items": [
     {
+      "cat": "talk",
+      "source": "40th Chaos Communication Congress (40C3)",
+      "date": "2026-12-27",
+      "title": "40C3 talk: a researcher shows how to strip safety filters from a large open model running locally",
+      "tldr": "In a Day 1 talk at 40C3 in Hamburg, Gabriela Bogk said cloud AI guardrails often refuse defensive work, such as writing a firewall rule for a new flaw. The abstract describes an open-source tool that steers a big open-weight model past its refusals and bakes the change into its weights.",
+      "smb": "Assume attackers can run capable AI models with no safety filters, and judge your defenses on that basis rather than on what public chatbots refuse.",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-2617-we-don-t-need-mythos-we-have-mythos-at-home-ablating-frontier-moe-llm-models-for-security-research/",
+      "link_label": "Read the talk abstract"
+    },
+    {
+      "cat": "talk",
+      "source": "40th Chaos Communication Congress (40C3)",
+      "date": "2026-12-27",
+      "title": "Mozilla's 40C3 talk: AI bug hunting became the top source of Firefox security bugs in 2026",
+      "tldr": "Mozilla's Frederik Braun and Christian Holler will tell 40C3 on December 30 that AI-driven bug finding became Firefox's largest source of security bugs, with reports up over sevenfold. The abstract says the flood strained every step from triage to release, so Mozilla built more tooling while people still review fixes.",
+      "smb": "Turn on automatic browser updates for every staff device and restart browsers weekly, since vendors now ship far more security fixes per release.",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms/",
+      "link_label": "Read the talk abstract"
+    },
+    {
+      "cat": "news",
+      "source": "Dark Reading",
+      "date": "2026-12-23",
+      "title": "Carnegie Mellon and Duke cut off outside access after a wave of attacks their security chiefs tie to AI",
+      "tldr": "Carnegie Mellon shut remote access to its internet-facing services on December 18 during a fast-moving campaign, and Duke took store and business-school systems offline and moved up its block-by-default plan. Both security chiefs said AI tools make attacks faster; CMU reports no sign of data theft.",
+      "smb": "Write down which internet-facing services you could switch off or put behind a VPN within an hour, and who has the authority to do it.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "link_label": "Read the Dark Reading report"
+    },
+    {
+      "cat": "news",
+      "source": "Dark Reading",
+      "date": "2026-12-23",
+      "title": "Coalition for Health AI publishes defensive and offensive playbooks for AI-era attacks on healthcare",
+      "tldr": "The Coalition for Health AI released two playbooks: one for defending health organizations against AI-driven phishing, deepfakes and ransomware, and one for using AI agents in security work. Both say AI should act alone only on low-risk, reversible steps, with a named person approving anything that could affect care.",
+      "smb": "Require a named person to approve any AI agent action that can't be undone, such as deleting data, moving money or changing access.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "link_label": "Read the Dark Reading report"
+    },
+    {
+      "cat": "news",
+      "source": "Tom's Hardware",
+      "date": "2026-12-23",
+      "title": "PewDiePie's self-hosted Odysseus AI agent can be steered by planted text in RSS feeds and calendar invites",
+      "tldr": "Endor Labs researcher Peyton Kennedy found that Odysseus, an open-source self-hosted AI agent, feeds RSS titles, calendar invites and notes into its prompts as if they were instructions. The fix is only in a developer build so far, and the stable release stays unpatched.",
+      "smb": "Keep any AI agent that reads email, feeds or calendars from installing software or running commands without a person approving each step.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet",
+      "link_label": "Read the Tom's Hardware report"
+    },
+    {
       "cat": "news",
       "source": "The Next Web, citing The Wall Street Journal",
       "date": "2026-12-26",

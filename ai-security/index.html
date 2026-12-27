@@ -63,9 +63,23 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>1</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>8</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>3</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="talk">
+        <div class="intel-meta"><span class="tag">Talks</span><span>40th Chaos Communication Congress (40C3) &middot; <time datetime="2026-12-27">Dec 27, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">40C3 talk: a researcher shows how to strip safety filters from a large open model running locally</h3>
+        <p class="intel-tldr">In a Day 1 talk at 40C3 in Hamburg, Gabriela Bogk said cloud AI guardrails often refuse defensive work, such as writing a firewall rule for a new flaw. The abstract describes an open-source tool that steers a big open-weight model past its refusals and bakes the change into its weights.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Assume attackers can run capable AI models with no safety filters, and judge your defenses on that basis rather than on what public chatbots refuse.</div>
+        <a class="intel-link" href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-2617-we-don-t-need-mythos-we-have-mythos-at-home-ablating-frontier-moe-llm-models-for-security-research/" target="_blank" rel="noopener noreferrer">Read the talk abstract &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="talk">
+        <div class="intel-meta"><span class="tag">Talks</span><span>40th Chaos Communication Congress (40C3) &middot; <time datetime="2026-12-27">Dec 27, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Mozilla&#x27;s 40C3 talk: AI bug hunting became the top source of Firefox security bugs in 2026</h3>
+        <p class="intel-tldr">Mozilla&#x27;s Frederik Braun and Christian Holler will tell 40C3 on December 30 that AI-driven bug finding became Firefox&#x27;s largest source of security bugs, with reports up over sevenfold. The abstract says the flood strained every step from triage to release, so Mozilla built more tooling while people still review fixes.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Turn on automatic browser updates for every staff device and restart browsers weekly, since vendors now ship far more security fixes per release.</div>
+        <a class="intel-link" href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms/" target="_blank" rel="noopener noreferrer">Read the talk abstract &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Next Web, citing The Wall Street Journal &middot; <time datetime="2026-12-26">Dec 26, 2026</time></span></div>
         <h3 class="heading-sm intel-title">North Korea&#x27;s FaceStealer crew leaned on Gemini, ChatGPT, Claude and Grok for a year of crypto theft</h3>
@@ -149,6 +163,27 @@
         <p class="intel-tldr">Anthropic quietly posted 222 cryptography research notes to GitHub, and Bruce Schneier relays an early review that found serious flaws in several, some marked as proved in Lean. He argues a formal proof only holds within its assumptions, so human experts still have to check those against reality.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Treat claims that an AI proved a product or algorithm secure as unverified until an independent expert has reviewed the assumptions behind the proof.</div>
         <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Dark Reading &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Carnegie Mellon and Duke cut off outside access after a wave of attacks their security chiefs tie to AI</h3>
+        <p class="intel-tldr">Carnegie Mellon shut remote access to its internet-facing services on December 18 during a fast-moving campaign, and Duke took store and business-school systems offline and moved up its block-by-default plan. Both security chiefs said AI tools make attacks faster; CMU reports no sign of data theft.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write down which internet-facing services you could switch off or put behind a VPN within an hour, and who has the authority to do it.</div>
+        <a class="intel-link" href="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks" target="_blank" rel="noopener noreferrer">Read the Dark Reading report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Dark Reading &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Coalition for Health AI publishes defensive and offensive playbooks for AI-era attacks on healthcare</h3>
+        <p class="intel-tldr">The Coalition for Health AI released two playbooks: one for defending health organizations against AI-driven phishing, deepfakes and ransomware, and one for using AI agents in security work. Both say AI should act alone only on low-risk, reversible steps, with a named person approving anything that could affect care.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Require a named person to approve any AI agent action that can&#x27;t be undone, such as deleting data, moving money or changing access.</div>
+        <a class="intel-link" href="https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks" target="_blank" rel="noopener noreferrer">Read the Dark Reading report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Tom&#x27;s Hardware &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">PewDiePie&#x27;s self-hosted Odysseus AI agent can be steered by planted text in RSS feeds and calendar invites</h3>
+        <p class="intel-tldr">Endor Labs researcher Peyton Kennedy found that Odysseus, an open-source self-hosted AI agent, feeds RSS titles, calendar invites and notes into its prompts as if they were instructions. The fix is only in a developer build so far, and the stable release stays unpatched.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Keep any AI agent that reads email, feeds or calendars from installing software or running commands without a person approving each step.</div>
+        <a class="intel-link" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepies-uncensored-odysseus-ai-agent-hit-by-critical-prompt-injection-flaw-rss-headlines-and-calendar-invites-can-execute-malicious-commands-with-no-stable-patch-yet" target="_blank" rel="noopener noreferrer">Read the Tom&#x27;s Hardware report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Quesma &middot; <time datetime="2026-12-23">Dec 23, 2026</time></span></div>
@@ -450,41 +485,6 @@
         <p class="intel-tldr">Attackers answered GitHub bug reports for OpenAI Codex, Claude Code and other projects with made-up fixes that ask people to run a PowerShell command, which downloads malware. A researcher counted 50 such comments across 45 projects, and at least one person appears to have run the command.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Tell staff not to run commands from issue comments; if someone did, treat that PC as compromised and change its passwords and tokens from a clean one.</div>
         <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Push Security &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Fake install pages for Claude Code, Codex CLI, Ollama and other AI tools rank high in Bing results</h3>
-        <p class="intel-tldr">Push Security traced a campaign running since April that copies install pages for at least 12 developer and AI tools and swaps in a command that installs an infostealer on Windows. Victims arrive from ordinary Bing search results, and new pages for Qwen Code and Hermes Agent appeared this month.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Give staff a short list of official install links for the AI tools you allow, and tell them never to paste install commands found through search.</div>
-        <a class="intel-link" href="https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning" target="_blank" rel="noopener noreferrer">Read the research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Tom Uren, Lawfare &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Uren: AI hacking tools mean breaches cannot be stopped, so plan for recovery instead</h3>
-        <p class="intel-tldr">Tom Uren argues that AI models and agent frameworks now let attackers run many intrusions at once, and that this will get worse as open models improve. He urges governments to accept a steady stream of breaches and invest in coordinated response, pointing to Australia&#x27;s model.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Write a one-page plan for running the business for a week without your main systems, and test that your backups restore.</div>
-        <a class="intel-link" href="https://www.lawfaremedia.org/article/brace-for-impact" target="_blank" rel="noopener noreferrer">Read the column &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Record, on Chainalysis research &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Chainalysis: crypto theft passed $10 billion in 2026, and AI tools appear to be raising the attack rate</h3>
-        <p class="intel-tldr">Chainalysis counted more than $10 billion in stolen crypto this year, most of it tied to North Korean groups, including a $6.4 billion Binance theft that began with a fake job offer. Its research head said AI tools seem to be lifting the baseline rate of attacks.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Treat job offers or test tasks that ask staff to run files as a threat, and keep company crypto or payment keys off everyday work laptops.</div>
-        <a class="intel-link" href="https://therecord.media/crypto-thefts-hit-record-ten-billion" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>CyberScoop &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Microsoft moves its post-quantum encryption deadline up to the end of 2027, citing AI-found attacks</h3>
-        <p class="intel-tldr">Microsoft now plans to move its critical products and services to hybrid post-quantum cryptography by the end of 2027, two years early, because AI labs showed AI can find new attacks on today&#x27;s encryption. It also joined an industry alliance on post-quantum encryption and will publish a roadmap in January.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List the systems and vendors that handle your encrypted data, and ask each one when it will support post-quantum or hybrid encryption.</div>
-        <a class="intel-link" href="https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/" target="_blank" rel="noopener noreferrer">Read the CyberScoop report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>AWS Security Blog &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">AWS: leaked access keys opened the door in nearly half of the incidents it has handled since August</h3>
-        <p class="intel-tldr">AWS reviewed customer incidents since August and found nearly half began with a long-lived access key left somewhere public, such as a code repository. About a third used credentials taken from a server, often one still allowing an older metadata setting, as tools like ARTEX hit familiar gaps faster.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Replace long-lived AWS access keys with short-lived roles, require IMDSv2 on every server, and turn on GuardDuty in all accounts and regions.</div>
-        <a class="intel-link" href="https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/" target="_blank" rel="noopener noreferrer">Read the AWS guidance &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
