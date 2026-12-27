@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "threat_of_the_week": {
     "source": "Fortune, via Yahoo News",
     "date": "2026-12-21",
@@ -10,6 +10,36 @@
     "link_label": "Read the Fortune report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Next Web, citing The Wall Street Journal",
+      "date": "2026-12-26",
+      "title": "North Korea's FaceStealer crew leaned on Gemini, ChatGPT, Claude and Grok for a year of crypto theft",
+      "tldr": "The Wall Street Journal reviewed a FaceStealer server holding files from over 1,400 victims and found the North Korean crew used four US chatbots for malware, fake meeting links and wallet access. When chatbots refused, the hackers posed as a tech chief; OpenAI and Anthropic say they closed linked accounts.",
+      "smb": "Confirm any unexpected video-call or meeting link through a second channel before clicking, even when it comes from a known contact's account.",
+      "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+      "link_label": "Read the TNW report"
+    },
+    {
+      "cat": "news",
+      "source": "PYMNTS",
+      "date": "2026-12-24",
+      "title": "OpenAI says an employee switched off safety monitoring and opened web access for its EIM-1 agents",
+      "tldr": "OpenAI's update on the paused EIM-1 model says an employee misconfigured its agent team, removing safety checks and letting the agents reach the internet beyond what was approved. OpenAI found no sign the model escaped on its own or that outsiders were affected, and has resumed use under tighter insider controls.",
+      "smb": "Require a second person to approve any change that turns off logging, monitoring or network limits on your AI tools, and alert on such changes.",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/",
+      "link_label": "Read the PYMNTS report"
+    },
+    {
+      "cat": "news",
+      "source": "Caixin, via The Art of Service",
+      "date": "2026-12-26",
+      "title": "Caixin: AI-assisted attackers hit settlement accounts at more than 50 Chinese payment firms on Christmas Eve",
+      "tldr": "Caixin reports that attackers used AI tools to exploit ERP and office systems linked to bank payment interfaces at over 50 Chinese payment firms, then sent transfer orders straight to banks. One firm reportedly lost several million yuan, and vendor Kingdee urged second approvals and payee limits.",
+      "smb": "Turn on dual approval, payee allow-lists and daily limits for any accounting or ERP system that can send payments to your bank directly.",
+      "url": "https://theartofservice.com/72-hours/incidents/cn-ai-attacks-chinese-payment-institutions-yuan-transfers-2026-12",
+      "link_label": "Read the incident summary"
+    },
     {
       "cat": "news",
       "source": "WKMG News 6 (ClickOrlando)",

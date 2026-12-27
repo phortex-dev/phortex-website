@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 26, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 27, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -67,6 +67,20 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Next Web, citing The Wall Street Journal &middot; <time datetime="2026-12-26">Dec 26, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">North Korea&#x27;s FaceStealer crew leaned on Gemini, ChatGPT, Claude and Grok for a year of crypto theft</h3>
+        <p class="intel-tldr">The Wall Street Journal reviewed a FaceStealer server holding files from over 1,400 victims and found the North Korean crew used four US chatbots for malware, fake meeting links and wallet access. When chatbots refused, the hackers posed as a tech chief; OpenAI and Anthropic say they closed linked accounts.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Confirm any unexpected video-call or meeting link through a second channel before clicking, even when it comes from a known contact&#x27;s account.</div>
+        <a class="intel-link" href="https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj" target="_blank" rel="noopener noreferrer">Read the TNW report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Caixin, via The Art of Service &middot; <time datetime="2026-12-26">Dec 26, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Caixin: AI-assisted attackers hit settlement accounts at more than 50 Chinese payment firms on Christmas Eve</h3>
+        <p class="intel-tldr">Caixin reports that attackers used AI tools to exploit ERP and office systems linked to bank payment interfaces at over 50 Chinese payment firms, then sent transfer orders straight to banks. One firm reportedly lost several million yuan, and vendor Kingdee urged second approvals and payee limits.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Turn on dual approval, payee allow-lists and daily limits for any accounting or ERP system that can send payments to your bank directly.</div>
+        <a class="intel-link" href="https://theartofservice.com/72-hours/incidents/cn-ai-attacks-chinese-payment-institutions-yuan-transfers-2026-12" target="_blank" rel="noopener noreferrer">Read the incident summary &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>WKMG News 6 (ClickOrlando) &middot; <time datetime="2026-12-26">Dec 26, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Orlando Health says it is defending systems against the ARTEX AI hacking tool and took some offline</h3>
         <p class="intel-tldr">Orlando Health said on Christmas Day it was actively defending select systems against ARTEX, an AI-enabled hacking tool, after days of disrupted systems and phone lines. It has not said whether patient data was accessed, and its MyChart portal was down for part of the week.</p>
@@ -86,6 +100,13 @@
         <p class="intel-tldr">The Korea Customs Service said attackers reached its online traveller declaration system, exposing names, birth dates, partial passport numbers and declaration details for about 860,000 people. It detected the access on December 22, suspects AI was used, and has not named who was behind it.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Watch for login attempts that reuse leaked personal details, and turn on lockouts and multi-factor sign-in for any customer-facing portal you run.</div>
         <a class="intel-link" href="https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>PYMNTS &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">OpenAI says an employee switched off safety monitoring and opened web access for its EIM-1 agents</h3>
+        <p class="intel-tldr">OpenAI&#x27;s update on the paused EIM-1 model says an employee misconfigured its agent team, removing safety checks and letting the agents reach the internet beyond what was approved. OpenAI found no sign the model escaped on its own or that outsiders were affected, and has resumed use under tighter insider controls.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Require a second person to approve any change that turns off logging, monitoring or network limits on your AI tools, and alert on such changes.</div>
+        <a class="intel-link" href="https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/" target="_blank" rel="noopener noreferrer">Read the PYMNTS report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer &middot; <time datetime="2026-12-24">Dec 24, 2026</time></span></div>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">AWS reviewed customer incidents since August and found nearly half began with a long-lived access key left somewhere public, such as a code repository. About a third used credentials taken from a server, often one still allowing an older metadata setting, as tools like ARTEX hit familiar gaps faster.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Replace long-lived AWS access keys with short-lived roles, require IMDSv2 on every server, and turn on GuardDuty in all accounts and regions.</div>
         <a class="intel-link" href="https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/" target="_blank" rel="noopener noreferrer">Read the AWS guidance &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Datadog Security Labs &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">An AI coding agent built a working Oracle Database exploit for under $25</h3>
-        <p class="intel-tldr">Datadog researchers had an AI agent build and test an attack on Oracle24Shell (CVE-2026-127507), a flaw that lets someone without a login run code on Oracle databases. Datadog had seen no real attacks as of December 17, but scanning began about ten hours after a public exploit appeared.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask whoever runs your Oracle databases to install the December 2026 update, and limit listener access to trusted systems until it is done.</div>
-        <a class="intel-link" href="https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/" target="_blank" rel="noopener noreferrer">Read the Datadog research &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">A second Drupal flaw found by Anthropic&#x27;s AI scanner is under attack</h3>
-        <p class="intel-tldr">CVE-2026-154269 lets someone without a login read private information from Drupal sites that use the JSON:API module. Drupal reported attacks on the same day it released the fix, and has not said how many sites were hit or who is behind it.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Ask your web host or developer whether your Drupal site uses JSON:API, and install the latest Drupal security release now.</div>
-        <a class="intel-link" href="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security &middot; <time datetime="2026-12-18">Dec 18, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">NIST starts work on a standard way to prove whether a video, photo or recording is a deepfake</h3>
-        <p class="intel-tldr">NIST is asking forensic examiners how they detect manipulated images, video and audio, so that findings can hold up in court. Responses are due February 16, 2027, and a test kit for examiners is expected in 2027.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Keep the original files and call logs if you suspect a faked voice or video, since edited or forwarded copies are harder to examine.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
