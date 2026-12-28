@@ -2,13 +2,31 @@
   "date": "2026-12-28",
   "items": [
     {
-      "title": "Public no-login exploit for HaloPSA; Halo takes all hosted instances offline",
-      "why": "A researcher released an exploit chain on Dec. 27 that can run code on HaloPSA servers without a login. Halo shut down hosted instances worldwide while it ships fixes; self-hosted servers have no fixed version yet. No attacks reported so far.",
-      "action": "If you self-host HaloPSA, block POST requests to /api/tickets and /api/kbarticle/vote or take it offline until a fix ships, then check for unknown admin API apps.",
+      "title": "HaloPSA no-login exploit: hosted servers patched and back; self-hosted fix files out",
+      "why": "After a public exploit chain let attackers run code on HaloPSA servers without a login, Halo says all hosted instances were patched and back online by early Dec. 28, and fix files were posted for self-hosted customers. No attacks reported so far.",
+      "action": "If you self-host HaloPSA, install Halo's fix files now and ask Halo to confirm your build has every fix; until then, block POST requests to /api/tickets and /api/kbarticle/vote.",
       "heat": 5,
       "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+      "source_name": "CloudNews",
+      "source_url": "https://cloudnews.tech/halopsa-halo2shell-hosted-platform-offline-timeline-self-hosted/"
+    },
+    {
+      "title": "PaperCut fixes for attacked print servers due tonight; version 24 gets no patch",
+      "why": "PaperCut said fixes for zero-day exploit chains hitting internet-facing NG/MF servers would ship as 26.0.8 and 25.0.15 at 6 PM ET on Dec. 28. Version 24 and older will not be patched. Anthropic researchers reported the flaws.",
+      "action": "Install PaperCut NG/MF 26.0.8 or 25.0.15 as soon as it is out and move version 24 servers to 26. Keep servers off the internet until patched; check PaperCut's indicators.",
+      "heat": 4,
+      "cat": "patch",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    },
+    {
+      "title": "CISA confirms attacks on a SonicWall SMA1000 remote-access login bypass",
+      "why": "CISA added a SonicWall SMA1000 flaw to its exploited list on Dec. 28. It lets an attacker with network access to the management API view settings and change security controls without a login. Models 6210, 7210 and 8200v are affected.",
+      "action": "Update SMA1000 appliances to firmware 12.4.3-04052 or later, limit access to ports 8443 and 22 to trusted addresses, and check logs for SonicWall's published indicators.",
+      "heat": 4,
+      "cat": "vpn",
+      "source_name": "WindowsForum",
+      "source_url": "https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/"
     },
     {
       "title": "MSPbots breach: attackers used its Microsoft 365 app access to reach MSPs and clients",
@@ -36,24 +54,6 @@
       "cat": "patch",
       "source_name": "The Hacker News",
       "source_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-    },
-    {
-      "title": "Mistral AI says an intruder got into some Vibe coding sandboxes in November",
-      "why": "Sandboxes created Nov. 3 and 4 may have held customers' GitHub code, uploaded files and session history. Mistral contained the access and revoked credentials but can't say what was copied or how the intruder got in.",
-      "action": "If your team used Mistral Vibe in early November, rotate any secrets those tasks could reach and trim the Mistral GitHub App's repository access.",
-      "heat": 3,
-      "cat": "ai",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
-    },
-    {
-      "title": "Vodafone UK breach exposes bank details for some of up to 25,000 customers",
-      "why": "Vodafone UK says an intruder got into parts of its systems on Dec. 22. Contact details, partial card numbers and, for some customers, bank account numbers and sort codes may be exposed. Passwords and PINs were not.",
-      "action": "Expect phishing that uses leaked account details. Remind staff to verify any payment or account change request by calling a known number, not replying to the message.",
-      "heat": 2,
-      "cat": "breach",
-      "source_name": "Cyber Security News",
-      "source_url": "https://cybersecuritynews.com/vodafone-uk-data-breach/"
     }
   ]
 }

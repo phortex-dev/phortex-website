@@ -152,30 +152,30 @@
   <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
-    <h3 class="tl-title">Public no-login exploit for HaloPSA; Halo takes all hosted instances offline</h3>
-    <p class="tl-why">A researcher released an exploit chain on Dec. 27 that can run code on HaloPSA servers without a login. Halo shut down hosted instances worldwide while it ships fixes; self-hosted servers have no fixed version yet. No attacks reported so far.</p>
-    <p class="tl-do"><strong>Do this:</strong> If you self-host HaloPSA, block POST requests to /api/tickets and /api/kbarticle/vote or take it offline until a fix ships, then check for unknown admin API apps.</p>
-    <a class="tl-src" href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
-  </div>
-</article>
-<article class="tl-card tl-feature" data-cat="breach">
-  <div class="tl-art tl-art-md" style="--c:#8B5CF6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v12c0 3 6 5 13 5s13-2 13-5V12"/><path d="M11 24v10c0 3 6 5 13 5"/><path d="M33 31l6 6M39 31l-6 6"/></svg></div>
-  <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">MSPbots breach: attackers used its Microsoft 365 app access to reach MSPs and clients</h3>
-    <p class="tl-why">The MSP reporting tool says attackers abused its Entra apps and a stored app secret to get into Microsoft 365 tenants and IT Glue; at one MSP, 450+ stored passwords were read. Current and former customers are told to revoke all access.</p>
-    <p class="tl-do"><strong>Do this:</strong> Ask your MSP whether it used MSPbots. If so, remove MSPbots apps from every Microsoft 365 tenant, revoke its API keys and rotate passwords kept in documentation tools.</p>
-    <a class="tl-src" href="https://smtpedia.com/mspbots-breach-revoke-api-keys-microsoft-365-entra-apps/" target="_blank" rel="noopener noreferrer">SMTPedia &rarr;</a>
+    <h3 class="tl-title">HaloPSA no-login exploit: hosted servers patched and back; self-hosted fix files out</h3>
+    <p class="tl-why">After a public exploit chain let attackers run code on HaloPSA servers without a login, Halo says all hosted instances were patched and back online by early Dec. 28, and fix files were posted for self-hosted customers. No attacks reported so far.</p>
+    <p class="tl-do"><strong>Do this:</strong> If you self-host HaloPSA, install Halo&#x27;s fix files now and ask Halo to confirm your build has every fix; until then, block POST requests to /api/tickets and /api/kbarticle/vote.</p>
+    <a class="tl-src" href="https://cloudnews.tech/halopsa-halo2shell-hosted-platform-offline-timeline-self-hosted/" target="_blank" rel="noopener noreferrer">CloudNews &rarr;</a>
   </div>
 </article>
 <article class="tl-card tl-feature" data-cat="patch">
   <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 3 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Notable</span></div>
-    <h3 class="tl-title">Critical Apache ActiveMQ flaw lets anyone run code on brokers with WebSockets on</h3>
-    <p class="tl-why">Apache fixed a flaw that lets an attacker run code on an ActiveMQ Classic broker with a reachable WebSocket connector, even with passwords set. Versions 5.14.0 to 5.19.12 and 6.0.0 to 6.4.0 are affected. No attacks reported yet.</p>
-    <p class="tl-do"><strong>Do this:</strong> Upgrade ActiveMQ Classic to 5.19.13 or 6.4.1. Until then, turn off unused WS/WSS connectors (often port 61614) or limit who can reach them.</p>
-    <a class="tl-src" href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">PaperCut fixes for attacked print servers due tonight; version 24 gets no patch</h3>
+    <p class="tl-why">PaperCut said fixes for zero-day exploit chains hitting internet-facing NG/MF servers would ship as 26.0.8 and 25.0.15 at 6 PM ET on Dec. 28. Version 24 and older will not be patched. Anthropic researchers reported the flaws.</p>
+    <p class="tl-do"><strong>Do this:</strong> Install PaperCut NG/MF 26.0.8 or 25.0.15 as soon as it is out and move version 24 servers to 26. Keep servers off the internet until patched; check PaperCut&#x27;s indicators.</p>
+    <a class="tl-src" href="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
+  </div>
+</article>
+<article class="tl-card tl-feature" data-cat="vpn">
+  <div class="tl-art tl-art-md" style="--c:#00D4F0" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l14 5v11c0 9-6 16-14 20-8-4-14-11-14-20V11z"/><path d="M17 24h14M17 18h14M17 30h14M24 18v6M20 24v6M28 24v6"/></svg></div>
+  <div class="tl-body">
+    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#00D4F0">Firewall &amp; VPN</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">CISA confirms attacks on a SonicWall SMA1000 remote-access login bypass</h3>
+    <p class="tl-why">CISA added a SonicWall SMA1000 flaw to its exploited list on Dec. 28. It lets an attacker with network access to the management API view settings and change security controls without a login. Models 6210, 7210 and 8200v are affected.</p>
+    <p class="tl-do"><strong>Do this:</strong> Update SMA1000 appliances to firmware 12.4.3-04052 or later, limit access to ports 8443 and 22 to trusted addresses, and check logs for SonicWall&#x27;s published indicators.</p>
+    <a class="tl-src" href="https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/" target="_blank" rel="noopener noreferrer">WindowsForum &rarr;</a>
   </div>
 </article>
     </div>
