@@ -1,15 +1,45 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "threat_of_the_week": {
-    "source": "Fortune, via Yahoo News",
-    "date": "2026-12-21",
-    "title": "Australia's government and big retailers report new break-ins as attackers turn to swarms of AI agents",
-    "tldr": "Australia's Home Affairs department disclosed a contained breach of a public-facing system, and Kmart said order details leaked through its provider Yotpo, after incidents at Woolworths, Aldi and Australia Post. Okta's threat lead says attackers use swarms of AI agents that get in through neglected side systems.",
-    "smb": "List the side systems you rarely touch, such as old portals, test sites and vendor plugins, then patch them, put them behind a login or switch them off.",
-    "url": "https://www.yahoo.com/news/world/articles/swarms-ai-agents-drive-australia-084816656.html",
-    "link_label": "Read the Fortune report"
+    "source": "The Hacker News",
+    "date": "2026-12-28",
+    "title": "Mistral says an intruder got into some Vibe coding sandboxes and cannot say what customer code was copied",
+    "tldr": "Mistral AI told customers an intruder reached Vibe coding sandboxes created on November 3 and 4, which could hold source code from GitHub, uploaded files and session history. Mistral says it contained the access within hours but cannot confirm what was taken, and asked users to replace stored secrets.",
+    "smb": "Rotate any keys, tokens or passwords your team has pasted into or connected to cloud AI coding tools, and review which code repositories those tools are allowed to read.",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Business Standard",
+      "date": "2026-12-28",
+      "title": "Asia-Pacific banks and hospitals report a run of holiday-week attacks as Singapore raises its alert level",
+      "tldr": "Bank of India, CSB Bank, Maybank Singapore, Mount Alvernia Hospital and Electrolux Australia disclosed incidents around Christmas; Maybank will repay about S$227,000 taken from 138 customers. Singapore raised its cyber threat level, saying AI makes small organisations cheaper to attack.",
+      "smb": "Turn on transaction alerts and dual approval for outgoing payments on your business bank accounts, and confirm whom to call at your bank if something looks wrong.",
+      "url": "https://www.business-standard.com/technology/tech-news/from-banking-to-healthcare-asia-pacific-faces-rising-cybersecurity-threats-126122800645_1.html",
+      "link_label": "Read the Business Standard report"
+    },
+    {
+      "cat": "news",
+      "source": "The Decoder",
+      "date": "2026-12-27",
+      "title": "Google DeepMind adds safeguards so its newest Gemini models refuse help breaking widely used encryption",
+      "tldr": "Google DeepMind is rolling out safeguards on Gemini Carbon and Neon that refuse requests to break common encryption or weaken the maths behind it, with a matching policy change. Defensive work, teaching and moves to quantum-resistant encryption stay allowed, though some legitimate requests may be refused.",
+      "smb": "Ask your software and cloud vendors when they plan to support quantum-resistant encryption, and note the answers in your vendor risk records.",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "link_label": "Read The Decoder report"
+    },
+    {
+      "cat": "talk",
+      "source": "40th Chaos Communication Congress (40C3)",
+      "date": "2026-12-27",
+      "title": "40C3 talk: teaching chatbots a made-up language got them to break their own system-prompt rules",
+      "tldr": "Ben Herzog's Day 1 talk at 40C3 says common one-shot tricks such as poems, other languages or encoded text failed against current Claude and ChatGPT models told to keep secrets or cap discounts. After the models were taught an invented language from a 5KB file, the abstract reports rule-breaking in up to 68% of tries.",
+      "smb": "Keep passwords, discount limits and other hard rules out of chatbot instructions, and enforce them in the systems behind the bot instead.",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-3192-i-broke-your-secure-agent-by-teaching-it-a-novel-conlang/",
+      "link_label": "Read the talk abstract"
+    },
     {
       "cat": "talk",
       "source": "40th Chaos Communication Congress (40C3)",
