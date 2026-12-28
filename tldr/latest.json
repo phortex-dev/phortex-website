@@ -1,50 +1,59 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "title": "Orlando Health: attack used the ARTEX AI tool; lawsuits say patient data was taken",
-      "why": "Update: Orlando Health now says it is defending systems against ARTEX, an AI-enabled hacking tool. Two lawsuits say the Vortex extortion group claims 11 GB of stolen files. Records, refills and billing are still disrupted.",
-      "action": "Write down how your business would run for a week without its main system: paper forms, a phone list and who can approve restoring from backup.",
-      "heat": 4,
-      "cat": "ransomware",
-      "source_name": "FOX 35 Orlando",
-      "source_url": "https://fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
-    },
-    {
-      "title": "AI-driven attacks on 50+ Chinese payment firms used ERP systems to send fake transfers",
-      "why": "Attackers got in through accounting (ERP) and office software, then changed the links between those systems and the banks to push fraudulent payments. Some firms lost millions of yuan, Caixin reports.",
-      "action": "Require a second person to approve outgoing payments, limit them to a saved list of payees, and set daily transfer caps with your bank.",
-      "heat": 3,
-      "cat": "ai",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
-    },
-    {
-      "title": "Card skimmer hidden in a third-party script hit 32,000 Supré shoppers for six weeks",
-      "why": "The Australian retailer's checkout showed a fake payment window from Nov. 10 to Dec. 24. The skimmer came through tampered outside scripts such as analytics tags, not the store itself; Electrolux stores were hit the same way.",
-      "action": "List every outside script and tag on your checkout page, remove the ones you don't need, and ask your web developer to monitor the rest for changes.",
-      "heat": 3,
-      "cat": "breach",
+      "title": "Public no-login exploit for HaloPSA; Halo takes all hosted instances offline",
+      "why": "A researcher released an exploit chain on Dec. 27 that can run code on HaloPSA servers without a login. Halo shut down hosted instances worldwide while it ships fixes; self-hosted servers have no fixed version yet. No attacks reported so far.",
+      "action": "If you self-host HaloPSA, block POST requests to /api/tickets and /api/kbarticle/vote or take it offline until a fix ships, then check for unknown admin API apps.",
+      "heat": 5,
+      "cat": "patch",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+      "source_url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
     },
     {
-      "title": "Public exploit chains old Linux network bugs to take over a server remotely",
-      "why": "A researcher published working code that uses flaws in how Linux handles network connections to get root on a server with no login. It was shown on an old Debian kernel; how many current systems are exposed is not yet clear.",
-      "action": "Apply your Linux kernel updates and reboot, and ask the vendors of your routers, NAS and other appliances whether their firmware includes the fixes.",
+      "title": "MSPbots breach: attackers used its Microsoft 365 app access to reach MSPs and clients",
+      "why": "The MSP reporting tool says attackers abused its Entra apps and a stored app secret to get into Microsoft 365 tenants and IT Glue; at one MSP, 450+ stored passwords were read. Current and former customers are told to revoke all access.",
+      "action": "Ask your MSP whether it used MSPbots. If so, remove MSPbots apps from every Microsoft 365 tenant, revoke its API keys and rotate passwords kept in documentation tools.",
+      "heat": 4,
+      "cat": "breach",
+      "source_name": "SMTPedia",
+      "source_url": "https://smtpedia.com/mspbots-breach-revoke-api-keys-microsoft-365-entra-apps/"
+    },
+    {
+      "title": "Critical Apache ActiveMQ flaw lets anyone run code on brokers with WebSockets on",
+      "why": "Apache fixed a flaw that lets an attacker run code on an ActiveMQ Classic broker with a reachable WebSocket connector, even with passwords set. Versions 5.14.0 to 5.19.12 and 6.0.0 to 6.4.0 are affected. No attacks reported yet.",
+      "action": "Upgrade ActiveMQ Classic to 5.19.13 or 6.4.1. Until then, turn off unused WS/WSS connectors (often port 61614) or limit who can reach them.",
       "heat": 3,
       "cat": "patch",
-      "source_name": "Security Affairs",
-      "source_url": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html"
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
     },
     {
-      "title": "North Korea's Lazarus uses fake job offers to plant malware that steals saved passwords",
-      "why": "A rewritten BLINDINGCAN backdoor, sent in documents posing as job postings, logs keystrokes and can unlock passwords and cookies saved in Chrome and Edge. Recent victims were in Japan and the Philippines.",
-      "action": "Keep work passwords in a password manager rather than the browser, and treat unexpected job offers with attachments as suspicious.",
+      "title": "Unpatched Cacti flaw lets attackers create admin accounts on some nginx setups",
+      "why": "A critical bug in the Cacti network monitor (1.2.0 to 1.2.31) lets anyone create a lasting admin account when nginx passes requests to PHP without checking the file exists. Proof-of-concept code is public and no fixed release exists yet.",
+      "action": "Set cgi.fix_pathinfo=0 in PHP-FPM or add a file-exists check to nginx PHP blocks, and keep the Cacti web interface off the internet.",
       "heat": 3,
-      "cat": "malware",
+      "cat": "patch",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+      "source_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    },
+    {
+      "title": "Mistral AI says an intruder got into some Vibe coding sandboxes in November",
+      "why": "Sandboxes created Nov. 3 and 4 may have held customers' GitHub code, uploaded files and session history. Mistral contained the access and revoked credentials but can't say what was copied or how the intruder got in.",
+      "action": "If your team used Mistral Vibe in early November, rotate any secrets those tasks could reach and trim the Mistral GitHub App's repository access.",
+      "heat": 3,
+      "cat": "ai",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "title": "Vodafone UK breach exposes bank details for some of up to 25,000 customers",
+      "why": "Vodafone UK says an intruder got into parts of its systems on Dec. 22. Contact details, partial card numbers and, for some customers, bank account numbers and sort codes may be exposed. Passwords and PINs were not.",
+      "action": "Expect phishing that uses leaked account details. Remind staff to verify any payment or account change request by calling a known number, not replying to the message.",
+      "heat": 2,
+      "cat": "breach",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/vodafone-uk-data-breach/"
     }
   ]
 }
