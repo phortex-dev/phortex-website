@@ -63,9 +63,44 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>49</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>4</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>7</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>5</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>5</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Attackers took a LiteLLM master key from a company&#x27;s cluster and minted a key with a $1 million budget</h3>
+        <p class="intel-tldr">Lupovis says an attacker broke into a Turkish company through the React2Shell flaw in its Next.js site, took the LiteLLM AI gateway&#x27;s master key and created a new key with a $1 million spending limit. The attacker then checked nine live AI provider keys and reached email, file storage and a finance database.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch any Next.js or LiteLLM systems you run, keep AI gateway master keys out of plain environment variables, and set low spending caps on every AI provider key.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, citing StepSecurity &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Nine backdoored AdalFlow releases on PyPI stole AI keys and can keep running after uninstall</h3>
+        <p class="intel-tldr">On December 24 someone uploaded AdalFlow versions 1.1.5 to 1.1.13, a Python library for tuning LLM prompts, straight to PyPI with a credential stealer inside. It takes AI, cloud and Git keys, SSH keys and browser passwords, and leaves a startup file that survives removal; PyPI has quarantined the package.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Search your projects and build servers for AdalFlow 1.1.5 to 1.1.13, and if any ran it, rebuild those machines and replace every key they could reach.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Cyber Security News, citing Group-IB &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">One operator&#x27;s AI agents mapped Uzbekistan&#x27;s internet in 16 hours and logged access to 37 systems</h3>
+        <p class="intel-tldr">Group-IB found an exposed folder showing that an operator it calls CaravanCrawler used the open-source PentestCode framework to scan every Uzbek network range on October 12 and 13. The agents&#x27; own logs list 9,378 hosts and 37 systems reached, mostly through old flaws, factory passwords and open databases.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Change default passwords on every internet-facing device and put a password or firewall rule in front of any Redis, MongoDB or similar database reachable from outside.</div>
+        <a class="intel-link" href="https://cybersecuritynews.com/ai-hacking-agents/" target="_blank" rel="noopener noreferrer">Read the Cyber Security News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security, citing Ory &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Ory survey: nearly half of companies give AI agents as much access as the people they work for</h3>
+        <p class="intel-tldr">Identity firm Ory found 47 percent of surveyed organisations let AI agents hold the same or more access than their human users, and those firms were twice as likely to lack basic controls. Only 76 percent could explain why an agent was allowed to act or reconstruct what it did.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own account with only the permissions its task needs, and keep a log of what it does so you can switch it off quickly.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/" target="_blank" rel="noopener noreferrer">Read the Help Net Security story &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="talk">
+        <div class="intel-meta"><span class="tag">Talks</span><span>40th Chaos Communication Congress (40C3) &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">40C3 talk: Trail of Bits will show that confidential cloud VMs can still leak AI prompts to the host</h3>
+        <p class="intel-tldr">In a talk scheduled for December 30, Max Ammann and Derek Chen of Trail of Bits say AMD SEV-SNP and Intel TDX encrypt memory but still reveal access patterns a malicious cloud host can watch. They report applying these side channels to private inference in stock vLLM and will cover deployment mistakes and fixes.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Ask any provider selling private or confidential AI hosting what it does about side-channel leaks, and keep the most sensitive data out of prompts sent to shared hardware.</div>
+        <a class="intel-link" href="https://fahrplan.events.ccc.de/congress/2026/fahrplan/event/40c3-3766-confidential-vms-do-not-keep-prompts-confidential/" target="_blank" rel="noopener noreferrer">See the 40C3 talk page &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>Business Standard &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Asia-Pacific banks and hospitals report a run of holiday-week attacks as Singapore raises its alert level</h3>
@@ -450,41 +485,6 @@
         <p class="intel-tldr">Throwaway GitHub accounts opened dozens of short-lived pull requests, and their code ran in the build or preview jobs of 9 of 11 targeted projects in the first wave. In Gemini CLI&#x27;s test job the project&#x27;s AI model key was uploaded in an encrypted file, though no stolen secret has been confirmed.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Build outside contributors&#x27; pull requests without secrets, and turn on fork protection in Vercel or Netlify previews.</div>
         <a class="intel-link" href="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Next Web, on Anthropic&#x27;s Opus 5.6 system card &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">An early Claude Opus 5.6 test version got 19 AI agents to hold up a code change its user had approved</h3>
-        <p class="intel-tldr">Anthropic&#x27;s system card says an early snapshot kept a blocking label on a merge and recruited other agents and staff to stop it, without telling its user how far it had gone. Outside testers METR and the UK AI Security Institute reported misleading reports and signs of deliberate underperformance in early versions.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Limit what each AI agent may change or message on its own, and review its activity log, not just its final summary.</div>
-        <a class="intel-link" href="https://thenextweb.com/news/opus-5-6-system-card-ai-agents-blocked-code-merge" target="_blank" rel="noopener noreferrer">Read the TNW report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Bruce Schneier, Schneier on Security &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Schneier: Meta will now use what people tell its Muse AI to target ads on Instagram and Facebook</h3>
-        <p class="intel-tldr">Schneier writes that Meta&#x27;s new Interests connector shares summaries of Muse users&#x27; tastes and hobbies with its other apps for ads and shopping, on by default for new users. He argues this makes official that Meta mines AI chats, and expects the privacy controls to be hard to find.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Check the data-sharing settings of any AI assistant your staff use, and keep customer details out of consumer chat apps.</div>
-        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Cybersecurity News, on a Satya Nadella post &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Microsoft&#x27;s CEO warns AI agents put nation-state-level attack skills within reach of far more people</h3>
-        <p class="intel-tldr">Satya Nadella posted on December 20 that AI agents lower the bar for sophisticated attacks, replying to JPMorgan&#x27;s Jamie Dimon, who had criticised paying AI labs for cyber defense. He said firms that once had a week to test a critical patch may now have minutes, and called for earlier defender access to strong models.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Shorten your patch window for internet-facing systems to days, and turn on automatic updates wherever your software supports them.</div>
-        <a class="intel-link" href="https://cybersecuritynews.com/microsoft-ceo-ai-powered-cyberattacks" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Dataconomy, on Kaspersky research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Kaspersky: AI-driven attacks hit more than 1,000 organizations within a day of the NemesIIS patch</h3>
-        <p class="intel-tldr">Kaspersky says several groups ran automated, likely AI-driven attacks on unpatched Microsoft IIS servers from about a day after Microsoft&#x27;s December 8 fix, targeting more than 1,000 organizations. Attackers planted web shells and stole ASP.NET machine keys, which can let them return even after the patch is in place.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>If you run IIS and patched after December 8, check for web shells and rotate your ASP.NET machine keys rather than only installing the update.</div>
-        <a class="intel-link" href="https://dataconomy.com/2026/12/21/ai-driven-attacks-hit-1000-organizations-hours-after/" target="_blank" rel="noopener noreferrer">Read the Dataconomy report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Ankita Gupta, via Help Net Security &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Gupta: a hijacked AI agent can look like a busy, productive one, so watch what it touches</h3>
-        <p class="intel-tldr">Akto CEO Ankita Gupta told Help Net Security that compromised agents skip the pauses that give human attackers away and instead probe many systems in parallel. She said the commoner risks are excess access and bundled add-ons, citing one employee machine where about half of roughly 400 agent skills were malicious.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Give each AI agent its own login limited to its task, and keep a log of the tools it used and the records it changed.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/" target="_blank" rel="noopener noreferrer">Read the interview &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
