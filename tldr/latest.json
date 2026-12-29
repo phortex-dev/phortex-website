@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
-      "title": "HaloPSA no-login exploit: hosted servers patched and back; self-hosted fix files out",
-      "why": "After a public exploit chain let attackers run code on HaloPSA servers without a login, Halo says all hosted instances were patched and back online by early Dec. 28, and fix files were posted for self-hosted customers. No attacks reported so far.",
-      "action": "If you self-host HaloPSA, install Halo's fix files now and ask Halo to confirm your build has every fix; until then, block POST requests to /api/tickets and /api/kbarticle/vote.",
+      "title": "Citrix says a hacker copied customer data and secrets from its Endpoint Management cloud",
+      "why": "An attacker broke into a Citrix Endpoint Management cloud server on Dec. 24 through an old Apache Axis flaw and copied customer databases, backups and stored credentials. Notified cloud customers are affected; self-hosted XenMobile is not.",
+      "action": "If you use Citrix Endpoint Management cloud, replace every secret stored there: certificates, API keys, Active Directory and Entra ID accounts, and VPN and Wi-Fi passwords.",
       "heat": 5,
-      "cat": "patch",
-      "source_name": "CloudNews",
-      "source_url": "https://cloudnews.tech/halopsa-halo2shell-hosted-platform-offline-timeline-self-hosted/"
+      "cat": "cloud",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
     },
     {
-      "title": "PaperCut fixes for attacked print servers due tonight; version 24 gets no patch",
-      "why": "PaperCut said fixes for zero-day exploit chains hitting internet-facing NG/MF servers would ship as 26.0.8 and 25.0.15 at 6 PM ET on Dec. 28. Version 24 and older will not be patched. Anthropic researchers reported the flaws.",
-      "action": "Install PaperCut NG/MF 26.0.8 or 25.0.15 as soon as it is out and move version 24 servers to 26. Keep servers off the internet until patched; check PaperCut's indicators.",
+      "title": "Halo confirms attacks on unpatched self-hosted HaloPSA servers",
+      "why": "New since yesterday: Halo says attackers began exploiting the no-login Halo2Shell flaw in the wild. Hosted instances are patched with no sign of compromise, but self-hosted servers stay exposed until owners install the fix.",
+      "action": "Update self-hosted HaloPSA to 2.250.115 (or beta 2.264.9) now, then check the server against Halo's published indicators, since patching does not undo an earlier break-in.",
       "heat": 4,
       "cat": "patch",
       "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+      "source_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
     },
     {
-      "title": "CISA confirms attacks on a SonicWall SMA1000 remote-access login bypass",
-      "why": "CISA added a SonicWall SMA1000 flaw to its exploited list on Dec. 28. It lets an attacker with network access to the management API view settings and change security controls without a login. Models 6210, 7210 and 8200v are affected.",
-      "action": "Update SMA1000 appliances to firmware 12.4.3-04052 or later, limit access to ports 8443 and 22 to trusted addresses, and check logs for SonicWall's published indicators.",
+      "title": "PaperCut releases fixes for print server flaws attackers chained together",
+      "why": "New since yesterday: PaperCut shipped NG/MF 26.0.8 and 25.0.15, fixing seven flaws after attackers chained up to four of them to take over internet-facing servers. All Windows, Linux and macOS installs are affected.",
+      "action": "Upgrade PaperCut NG/MF to 26.0.8 or 25.0.15 today, then review the server against PaperCut's indicators of compromise even after upgrading.",
       "heat": 4,
-      "cat": "vpn",
-      "source_name": "WindowsForum",
-      "source_url": "https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/"
+      "cat": "patch",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
     },
     {
-      "title": "MSPbots breach: attackers used its Microsoft 365 app access to reach MSPs and clients",
-      "why": "The MSP reporting tool says attackers abused its Entra apps and a stored app secret to get into Microsoft 365 tenants and IT Glue; at one MSP, 450+ stored passwords were read. Current and former customers are told to revoke all access.",
-      "action": "Ask your MSP whether it used MSPbots. If so, remove MSPbots apps from every Microsoft 365 tenant, revoke its API keys and rotate passwords kept in documentation tools.",
+      "title": "Attacked mailcow webmail flaw can expose every mailbox on a server",
+      "why": "mailcow says a SOGo webmail bug lets anyone read files on the server without logging in, giving a path into every mailbox, and reports say it is being exploited. Default installs with SOGo enabled are affected.",
+      "action": "Update mailcow to 2026-12b now and change DOVECOT_MASTER_PASS if set; if you cannot update today, set SKIP_SOGO=y or add mailcow's nginx workaround.",
       "heat": 4,
-      "cat": "breach",
-      "source_name": "SMTPedia",
-      "source_url": "https://smtpedia.com/mspbots-breach-revoke-api-keys-microsoft-365-entra-apps/"
+      "cat": "patch",
+      "source_name": "mailcow",
+      "source_url": "https://mailcow.email/posts/2026/release-2026-12/"
     },
     {
-      "title": "Critical Apache ActiveMQ flaw lets anyone run code on brokers with WebSockets on",
-      "why": "Apache fixed a flaw that lets an attacker run code on an ActiveMQ Classic broker with a reachable WebSocket connector, even with passwords set. Versions 5.14.0 to 5.19.12 and 6.0.0 to 6.4.0 are affected. No attacks reported yet.",
-      "action": "Upgrade ActiveMQ Classic to 5.19.13 or 6.4.1. Until then, turn off unused WS/WSS connectors (often port 61614) or limit who can reach them.",
+      "title": "Phoenix Contact hit by a cyberattack that stole data and looked like ransomware prep",
+      "why": "German industrial automation maker Phoenix Contact took IT systems offline after attackers stole data in what it says looked like preparation for ransomware. It expects disruption through the end of the week.",
+      "action": "Ask key suppliers how they would keep orders and support running during an outage, and keep offline contacts and backup ordering steps for them.",
       "heat": 3,
-      "cat": "patch",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+      "cat": "ransomware",
+      "source_name": "SecurityWeek",
+      "source_url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack"
     },
     {
-      "title": "Unpatched Cacti flaw lets attackers create admin accounts on some nginx setups",
-      "why": "A critical bug in the Cacti network monitor (1.2.0 to 1.2.31) lets anyone create a lasting admin account when nginx passes requests to PHP without checking the file exists. Proof-of-concept code is public and no fixed release exists yet.",
-      "action": "Set cgi.fix_pathinfo=0 in PHP-FPM or add a file-exists check to nginx PHP blocks, and keep the Cacti web interface off the internet.",
+      "title": "Ansible Galaxy breach planted code that went after users' GitHub tokens",
+      "why": "Attackers uploaded collections to Ansible Galaxy from Dec. 7 that ran code on its servers, gathering cloud keys and querying for users' GitHub OAuth tokens. Galaxy is offline; no token theft is confirmed yet.",
+      "action": "If your team uses Ansible, revoke the Ansible Galaxy app in GitHub's authorized OAuth apps, rotate Galaxy API tokens and list collections pulled since Dec. 7.",
       "heat": 3,
-      "cat": "patch",
+      "cat": "malware",
       "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+      "source_url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
     }
   ]
 }

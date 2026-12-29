@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "Citrix says a hacker copied customer data and secrets from its Endpoint Management cloud",
+      "why": "An attacker broke into a Citrix Endpoint Management cloud server on Dec. 24 through an old Apache Axis flaw and copied customer databases, backups and stored credentials. Notified cloud customers are affected; self-hosted XenMobile is not.",
+      "action": "If you use Citrix Endpoint Management cloud, replace every secret stored there: certificates, API keys, Active Directory and Entra ID accounts, and VPN and Wi-Fi passwords.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "heat": 5,
+      "cat": "cloud"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Halo confirms attacks on unpatched self-hosted HaloPSA servers",
+      "why": "New since yesterday: Halo says attackers began exploiting the no-login Halo2Shell flaw in the wild. Hosted instances are patched with no sign of compromise, but self-hosted servers stay exposed until owners install the fix.",
+      "action": "Update self-hosted HaloPSA to 2.250.115 (or beta 2.264.9) now, then check the server against Halo's published indicators, since patching does not undo an earlier break-in.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "PaperCut releases fixes for print server flaws attackers chained together",
+      "why": "New since yesterday: PaperCut shipped NG/MF 26.0.8 and 25.0.15, fixing seven flaws after attackers chained up to four of them to take over internet-facing servers. All Windows, Linux and macOS installs are affected.",
+      "action": "Upgrade PaperCut NG/MF to 26.0.8 or 25.0.15 today, then review the server against PaperCut's indicators of compromise even after upgrading.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Attacked mailcow webmail flaw can expose every mailbox on a server",
+      "why": "mailcow says a SOGo webmail bug lets anyone read files on the server without logging in, giving a path into every mailbox, and reports say it is being exploited. Default installs with SOGo enabled are affected.",
+      "action": "Update mailcow to 2026-12b now and change DOVECOT_MASTER_PASS if set; if you cannot update today, set SKIP_SOGO=y or add mailcow's nginx workaround.",
+      "source_name": "mailcow",
+      "source_url": "https://mailcow.email/posts/2026/release-2026-12/",
+      "heat": 4,
+      "cat": "patch"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Phoenix Contact hit by a cyberattack that stole data and looked like ransomware prep",
+      "why": "German industrial automation maker Phoenix Contact took IT systems offline after attackers stole data in what it says looked like preparation for ransomware. It expects disruption through the end of the week.",
+      "action": "Ask key suppliers how they would keep orders and support running during an outage, and keep offline contacts and backup ordering steps for them.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+      "heat": 3,
+      "cat": "ransomware"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Ansible Galaxy breach planted code that went after users' GitHub tokens",
+      "why": "Attackers uploaded collections to Ansible Galaxy from Dec. 7 that ran code on its servers, gathering cloud keys and querying for users' GitHub OAuth tokens. Galaxy is offline; no token theft is confirmed yet.",
+      "action": "If your team uses Ansible, revoke the Ansible Galaxy app in GitHub's authorized OAuth apps, rotate Galaxy API tokens and list collections pulled since Dec. 7.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "heat": 3,
+      "cat": "malware"
+    },
     {
       "date": "2026-12-28",
       "title": "HaloPSA no-login exploit: hosted servers patched and back; self-hosted fix files out",
@@ -3100,36 +3160,6 @@
       "source_url": "https://bleepingcomputer.com/news/security/chrome-extensions-with-134-million-installs-caught-hijacking-searches",
       "heat": 3,
       "cat": "browser"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "SafePay ransomware has hit 600+ organizations",
-      "why": "A new FBI and CISA advisory says SafePay gets in through stolen or guessed passwords, VPN access and unpatched edge devices, then encrypts everything it can reach.",
-      "action": "Turn on MFA for every account, starting with VPN and remote access, and keep an offline backup you have actually restored from.",
-      "source_name": "Infosecurity Magazine",
-      "source_url": "https://www.infosecurity-magazine.com/news/safepay-compromised-critical/",
-      "heat": 4,
-      "cat": "ransomware"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Critical flaw in Veeam Backup & Replication 13",
-      "why": "An unauthenticated attacker can bypass authorization checks in Veeam's backup server. Backups are the first thing ransomware crews go after.",
-      "action": "Update to 13.1.2 or 13.0.3 now. Version 12 is not affected.",
-      "source_name": "Cybersecurity News",
-      "source_url": "https://cybersecuritynews.com/veeam-patches-authorization-bypass-vulnerability/",
-      "heat": 4,
-      "cat": "patch"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Microsoft ships emergency .NET security updates",
-      "why": "Out-of-band fixes for .NET 8, 9 and 10 close a memory flaw and cover fixes the October patch release missed.",
-      "action": "Update .NET on your servers, then rebuild any self-contained apps, since they carry their own copy.",
-      "source_name": "Security Magazine",
-      "source_url": "https://www.securitymagazine.com/articles/102699-microsoft-releases-emergency-net-patches",
-      "heat": 3,
-      "cat": "patch"
     }
   ]
 }

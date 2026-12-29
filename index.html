@@ -145,37 +145,37 @@
 <!-- TLDR:START -->
 <section class="compact" id="tldr" aria-labelledby="tldr-heading">
   <div class="container">
-    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-28">December 28, 2026</time></div>
+    <div class="eyebrow">Security TL;DR &middot; <time datetime="2026-12-29">December 29, 2026</time></div>
     <h2 class="heading-md" id="tldr-heading">Today&rsquo;s top security stories, <span class="text-accent-cyan">ranked</span></h2>
     <div class="tl-grid">
-<article class="tl-card tl-feature" data-cat="patch">
-  <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
+<article class="tl-card tl-feature" data-cat="cloud">
+  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
-    <h3 class="tl-title">HaloPSA no-login exploit: hosted servers patched and back; self-hosted fix files out</h3>
-    <p class="tl-why">After a public exploit chain let attackers run code on HaloPSA servers without a login, Halo says all hosted instances were patched and back online by early Dec. 28, and fix files were posted for self-hosted customers. No attacks reported so far.</p>
-    <p class="tl-do"><strong>Do this:</strong> If you self-host HaloPSA, install Halo&#x27;s fix files now and ask Halo to confirm your build has every fix; until then, block POST requests to /api/tickets and /api/kbarticle/vote.</p>
-    <a class="tl-src" href="https://cloudnews.tech/halopsa-halo2shell-hosted-platform-offline-timeline-self-hosted/" target="_blank" rel="noopener noreferrer">CloudNews &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
+    <h3 class="tl-title">Citrix says a hacker copied customer data and secrets from its Endpoint Management cloud</h3>
+    <p class="tl-why">An attacker broke into a Citrix Endpoint Management cloud server on Dec. 24 through an old Apache Axis flaw and copied customer databases, backups and stored credentials. Notified cloud customers are affected; self-hosted XenMobile is not.</p>
+    <p class="tl-do"><strong>Do this:</strong> If you use Citrix Endpoint Management cloud, replace every secret stored there: certificates, API keys, Active Directory and Entra ID accounts, and VPN and Wi-Fi passwords.</p>
+    <a class="tl-src" href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
   </div>
 </article>
 <article class="tl-card tl-feature" data-cat="patch">
   <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
     <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">PaperCut fixes for attacked print servers due tonight; version 24 gets no patch</h3>
-    <p class="tl-why">PaperCut said fixes for zero-day exploit chains hitting internet-facing NG/MF servers would ship as 26.0.8 and 25.0.15 at 6 PM ET on Dec. 28. Version 24 and older will not be patched. Anthropic researchers reported the flaws.</p>
-    <p class="tl-do"><strong>Do this:</strong> Install PaperCut NG/MF 26.0.8 or 25.0.15 as soon as it is out and move version 24 servers to 26. Keep servers off the internet until patched; check PaperCut&#x27;s indicators.</p>
-    <a class="tl-src" href="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
+    <h3 class="tl-title">Halo confirms attacks on unpatched self-hosted HaloPSA servers</h3>
+    <p class="tl-why">New since yesterday: Halo says attackers began exploiting the no-login Halo2Shell flaw in the wild. Hosted instances are patched with no sign of compromise, but self-hosted servers stay exposed until owners install the fix.</p>
+    <p class="tl-do"><strong>Do this:</strong> Update self-hosted HaloPSA to 2.250.115 (or beta 2.264.9) now, then check the server against Halo&#x27;s published indicators, since patching does not undo an earlier break-in.</p>
+    <a class="tl-src" href="https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
   </div>
 </article>
-<article class="tl-card tl-feature" data-cat="vpn">
-  <div class="tl-art tl-art-md" style="--c:#00D4F0" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l14 5v11c0 9-6 16-14 20-8-4-14-11-14-20V11z"/><path d="M17 24h14M17 18h14M17 30h14M24 18v6M20 24v6M28 24v6"/></svg></div>
+<article class="tl-card tl-feature" data-cat="patch">
+  <div class="tl-art tl-art-md" style="--c:#10D98A" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34L34 14"/><rect x="9" y="19" width="30" height="10" rx="5" transform="rotate(-45 24 24)"/><path d="M21 24h.01M24 21h.01M27 24h.01M24 27h.01"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#00D4F0">Firewall &amp; VPN</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">CISA confirms attacks on a SonicWall SMA1000 remote-access login bypass</h3>
-    <p class="tl-why">CISA added a SonicWall SMA1000 flaw to its exploited list on Dec. 28. It lets an attacker with network access to the management API view settings and change security controls without a login. Models 6210, 7210 and 8200v are affected.</p>
-    <p class="tl-do"><strong>Do this:</strong> Update SMA1000 appliances to firmware 12.4.3-04052 or later, limit access to ports 8443 and 22 to trusted addresses, and check logs for SonicWall&#x27;s published indicators.</p>
-    <a class="tl-src" href="https://windowsforum.com/news/cisa-adds-exploited-movable-type-sonicwall-sma1000-and-rocket-terminal-emulator-flaws-to-kev.458883/" target="_blank" rel="noopener noreferrer">WindowsForum &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#10D98A">Patch now</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">PaperCut releases fixes for print server flaws attackers chained together</h3>
+    <p class="tl-why">New since yesterday: PaperCut shipped NG/MF 26.0.8 and 25.0.15, fixing seven flaws after attackers chained up to four of them to take over internet-facing servers. All Windows, Linux and macOS installs are affected.</p>
+    <p class="tl-do"><strong>Do this:</strong> Upgrade PaperCut NG/MF to 26.0.8 or 25.0.15 today, then review the server against PaperCut&#x27;s indicators of compromise even after upgrading.</p>
+    <a class="tl-src" href="https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/" target="_blank" rel="noopener noreferrer">SecurityWeek &rarr;</a>
   </div>
 </article>
     </div>
