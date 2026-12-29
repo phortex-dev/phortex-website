@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "threat_of_the_week": {
     "source": "The Hacker News",
     "date": "2026-12-28",
@@ -10,6 +10,46 @@
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "Huntress",
+      "date": "2026-12-29",
+      "title": "Huntress survey: about one in five smaller US firms say their AI systems were attacked this year",
+      "tldr": "Huntress surveyed IT staff at US companies with up to 2,500 employees and found 19% said their AI infrastructure was attacked in the past year. A third said sensitive data had gone into an unapproved AI tool, and confidence in spotting advanced attacks fell to 37% from 57%.",
+      "smb": "Write down which AI tools staff may use with company data, block or flag the rest, and review AI tool sign-ins alongside your other accounts.",
+      "url": "https://www.huntress.com/blog/cybercrime-trends-2027",
+      "link_label": "Read the Huntress report"
+    },
+    {
+      "cat": "news",
+      "source": "Cyber Security News, citing AhnLab",
+      "date": "2026-12-29",
+      "title": "AhnLab sees suspected AI-assisted intruders turning one exposed server into cloud-wide data theft",
+      "tldr": "AhnLab says attackers broke into internet-facing servers, took the cloud credentials stored on them and used normal cloud APIs to find and copy company data within a few days. Bursts of parallel queries and heavily commented scripts suggest AI help, though AhnLab says this is not proven.",
+      "smb": "Give each server only the cloud permissions it needs, replace long-lived access keys with temporary credentials, and turn on data-read logging for cloud storage.",
+      "url": "https://cybersecuritynews.com/ai-assisted-attacks/",
+      "link_label": "Read the Cyber Security News report"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security",
+      "date": "2026-12-29",
+      "title": "Defused CEO: attacking AI agents leave repeatable traces and fall for decoys",
+      "tldr": "In an interview with Help Net Security, Defused CEO Simo Kohonen says AI agents that attack its decoy systems tend to be noisy, with fixed user-agent formats, probes of obviously fake paths and regular timing. He argues defenders can catch and slow them, but warns that single clues can mislead.",
+      "smb": "Place a few cheap decoys, such as a fake admin login or a canary file, where only an intruder would look, and alert on any touch.",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+      "link_label": "Read the Help Net Security interview"
+    },
+    {
+      "cat": "news",
+      "source": "CSO Online",
+      "date": "2026-12-28",
+      "title": "CSO Online counts 12 AI-discovered flaws that attackers exploited in 2026, some within days",
+      "tldr": "CSO Online reviewed 2026 and lists 12 serious flaws found with AI help, in products such as FortiWeb, WordPress, PHP, BeyondTrust and JFrog Artifactory, that attackers went on to exploit. Several were attacked within days of a patch, showing that faster discovery has not meant faster fixing.",
+      "smb": "Shorten your patch window for internet-facing software to days, starting with web servers, CMS plugins, VPNs and remote access tools.",
+      "url": "https://www.csoonline.com/article/4265401/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026.html",
+      "link_label": "Read the CSO Online review"
+    },
     {
       "cat": "news",
       "source": "The Hacker News",
