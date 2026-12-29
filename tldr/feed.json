@@ -13,6 +13,16 @@
     },
     {
       "date": "2026-12-29",
+      "title": "Google says a hacker used an employee login to steal code for two Gemini 4 AI models",
+      "why": "Google disclosed that an attacker exploited a flaw involving an employee credential to get into a standalone Gemini testing environment on Dec. 24-25 and copy model code. It found no sign customer, user or training data was reached.",
+      "action": "Require phishing-resistant MFA (passkeys or security keys) on staff accounts that reach sensitive systems, and remove access to test and cloud environments people no longer need.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "heat": 4,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-29",
       "title": "Halo confirms attacks on unpatched self-hosted HaloPSA servers",
       "why": "New since yesterday: Halo says attackers began exploiting the no-login Halo2Shell flaw in the wild. Hosted instances are patched with no sign of compromise, but self-hosted servers stay exposed until owners install the fix.",
       "action": "Update self-hosted HaloPSA to 2.250.115 (or beta 2.264.9) now, then check the server against Halo's published indicators, since patching does not undo an earlier break-in.",
@@ -43,23 +53,13 @@
     },
     {
       "date": "2026-12-29",
-      "title": "Phoenix Contact hit by a cyberattack that stole data and looked like ransomware prep",
-      "why": "German industrial automation maker Phoenix Contact took IT systems offline after attackers stole data in what it says looked like preparation for ransomware. It expects disruption through the end of the week.",
-      "action": "Ask key suppliers how they would keep orders and support running during an outage, and keep offline contacts and backup ordering steps for them.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+      "title": "CISA confirms attacks on GLPI help desk flaws, including one fixed back in 2020",
+      "why": "CISA added four exploited flaws to its catalog on Dec. 29. Two hit the GLPI IT help desk and asset tool: one exposes protected files, and one in the GenericObject plugin lets attackers inject code.",
+      "action": "If you run GLPI, update the core and the GenericObject plugin (2.14.15 or later), confirm the /files/ folder is still protected, and end any sessions you don't recognize.",
+      "source_name": "WindowsForum",
+      "source_url": "https://windowsforum.com/news/cisa-adds-four-actively-exploited-glpi-carel-boss-and-nu-validator-flaws-to-kev.459053/",
       "heat": 3,
-      "cat": "ransomware"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Ansible Galaxy breach planted code that went after users' GitHub tokens",
-      "why": "Attackers uploaded collections to Ansible Galaxy from Dec. 7 that ran code on its servers, gathering cloud keys and querying for users' GitHub OAuth tokens. Galaxy is offline; no token theft is confirmed yet.",
-      "action": "If your team uses Ansible, revoke the Ansible Galaxy app in GitHub's authorized OAuth apps, rotate Galaxy API tokens and list collections pulled since Dec. 7.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "heat": 3,
-      "cat": "malware"
+      "cat": "patch"
     },
     {
       "date": "2026-12-28",
