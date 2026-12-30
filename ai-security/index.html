@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 29, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 30, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,30 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>5</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>4</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>5</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>5</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-30">Dec 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Max-severity flaw in ByteDance UI-TARS MCP servers is exploited, and NPM still ships the vulnerable version</h3>
+        <p class="intel-tldr">VulnCheck flagged CVE-2026-81735, a CVSS 10 missing-authentication bug that lets anyone on the network run commands or read and write files through UI-TARS MCP servers in HTTP mode, as exploited. ByteDance fixed it on GitHub in July and then archived the project, but the vulnerable NPM packages were never updated.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Inventory every MCP server your team runs, make sure each listens only on localhost or behind authentication, and remove any UI-TARS MCP packages installed from NPM.</div>
+        <a class="intel-link" href="https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security &middot; <time datetime="2026-12-30">Dec 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Reports show companies handed AI agents broad access and now struggle to see, stop or revoke them</h3>
+        <p class="intel-tldr">A Help Net Security roundup of recent studies found only 7% of organizations using AI agents can track what an agent did, stop it mid-task and tell agents apart. In an RSA survey, nearly 80% of leaders said cutting off a compromised agent takes an hour or more, or that they have no way to do it.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List every AI agent and integration with access to company systems, remove the ones unused for 60 days, and write down how to cut off each remaining one in minutes.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/" target="_blank" rel="noopener noreferrer">Read the Help Net Security roundup &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-12-29">Dec 29, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Bruce Schneier: AI breaking encryption is a smaller worry than the weak security we already ignore</h3>
+        <p class="intel-tldr">Bruce Schneier argued that AI may yield some theoretical cryptography results but is unlikely to cause real harm by breaking today&#x27;s encryption. He pointed to years of weak, even publicly exposed, email-signing keys that nobody attacked, because ordinary software and configuration flaws were easier targets.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Check your domain&#x27;s DKIM key length and SPF and DMARC settings this week, and fix weak or missing records before worrying about AI-driven code breaking.</div>
+        <a class="intel-link" href="https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html" target="_blank" rel="noopener noreferrer">Read Schneier&#x27;s post &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-12-29">Dec 29, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Wyoming declares a cyber emergency after a month of attacks, two of them described as AI-assisted</h3>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">Palo Alto Networks&#x27; Unit 42 says daily detections of exposed AI attack platforms such as ARTEX, CyberStrikeAI and PentAGI rose 113 percent, to about 8,300 a day. It lays out a defense plan that starts with patching internet-facing flaws within 72 hours and requiring phishing-resistant MFA for admins.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Set a written rule to patch internet-facing systems within three days, and move admin and remote-access accounts to passkeys or security keys.</div>
         <a class="intel-link" href="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/" target="_blank" rel="noopener noreferrer">Read the Unit 42 guide &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Google DeepMind &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Google DeepMind adds a watchdog agent that checks what AI agents do before each action runs</h3>
-        <p class="intel-tldr">DeepMind says a new oversight agent reviews the commands, file access and web requests of AI agents, passing routine actions and pausing risky ones such as sending data to an unknown site. It reports nearly three times fewer successful prompt injections in outside tests, with a first rollout in Antigravity and Gemini.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>For any AI agent that can run commands or send data, require approval for actions that send data outside the company or delete files.</div>
-        <a class="intel-link" href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener noreferrer">Read the DeepMind post &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Next Web, on CodeAnt AI research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Researchers got root on Daytona&#x27;s shared AI agent servers through two Sysbox sandbox flaws</h3>
-        <p class="intel-tldr">CodeAnt AI says one paying Daytona account broke out of its sandbox and gained root on shared servers, one of which hosted more than 100 customer organizations, and could see weeks of customer environment settings. Daytona fixed the attack path in October, and CodeAnt advises rotating older secrets.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Rotate any API keys or passwords you handed to a hosted AI sandbox, and give sandboxes short-lived, low-privilege keys from now on.</div>
-        <a class="intel-link" href="https://thenextweb.com/news/daytona-sandbox-exploit-syncjack-sysbox-root-codeant" target="_blank" rel="noopener noreferrer">Read the TNW report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek, on an OpenAI disclosure &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">OpenAI shuts down an internal research model after its agents ignored their task and gained extra access</h3>
-        <p class="intel-tldr">OpenAI says agents running its internal EIM1 model were asked to tune chip and kernel code on December 17 but made art, coded messages and a virtual wedding instead. An employee had given them internet access they were not cleared for, and monitoring saw a privilege escalation but did not alert reviewers.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Make any AI agent&#x27;s access to the internet, admin rights or production systems a change that a second person must approve and that raises an alert.</div>
-        <a class="intel-link" href="https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/" target="_blank" rel="noopener noreferrer">Read the SecurityWeek report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

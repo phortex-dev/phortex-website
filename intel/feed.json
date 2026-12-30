@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "threat_of_the_week": {
     "source": "The Hacker News",
     "date": "2026-12-29",
@@ -10,6 +10,36 @@
     "link_label": "Read The Hacker News report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "SecurityWeek",
+      "date": "2026-12-30",
+      "title": "Max-severity flaw in ByteDance UI-TARS MCP servers is exploited, and NPM still ships the vulnerable version",
+      "tldr": "VulnCheck flagged CVE-2026-81735, a CVSS 10 missing-authentication bug that lets anyone on the network run commands or read and write files through UI-TARS MCP servers in HTTP mode, as exploited. ByteDance fixed it on GitHub in July and then archived the project, but the vulnerable NPM packages were never updated.",
+      "smb": "Inventory every MCP server your team runs, make sure each listens only on localhost or behind authentication, and remove any UI-TARS MCP packages installed from NPM.",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "link_label": "Read the SecurityWeek report"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security",
+      "date": "2026-12-30",
+      "title": "Reports show companies handed AI agents broad access and now struggle to see, stop or revoke them",
+      "tldr": "A Help Net Security roundup of recent studies found only 7% of organizations using AI agents can track what an agent did, stop it mid-task and tell agents apart. In an RSA survey, nearly 80% of leaders said cutting off a compromised agent takes an hour or more, or that they have no way to do it.",
+      "smb": "List every AI agent and integration with access to company systems, remove the ones unused for 60 days, and write down how to cut off each remaining one in minutes.",
+      "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+      "link_label": "Read the Help Net Security roundup"
+    },
+    {
+      "cat": "voices",
+      "source": "Schneier on Security",
+      "date": "2026-12-29",
+      "title": "Bruce Schneier: AI breaking encryption is a smaller worry than the weak security we already ignore",
+      "tldr": "Bruce Schneier argued that AI may yield some theoretical cryptography results but is unlikely to cause real harm by breaking today's encryption. He pointed to years of weak, even publicly exposed, email-signing keys that nobody attacked, because ordinary software and configuration flaws were easier targets.",
+      "smb": "Check your domain's DKIM key length and SPF and DMARC settings this week, and fix weak or missing records before worrying about AI-driven code breaking.",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "link_label": "Read Schneier's post"
+    },
     {
       "source": "The Hacker News",
       "date": "2026-12-28",
