@@ -1,35 +1,59 @@
 {
-  "date": "2026-12-30",
-  "items": [
-    {"title": "Wyoming becomes the fourth state this month to declare a cyber emergency",
-     "why": "Attackers exploited state web servers and applications in a string of December intrusions and took personal data. Officials say more than 25 states have seen similar AI-assisted attacks, after Maryland, Missouri and Kansas also declared emergencies.",
-     "action": "Patch every internet-facing website, web app and server this week, rotate admin passwords and app secrets, and remove any public site you no longer need.",
-     "heat": 5, "cat": "breach",
-     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"},
-    {"title": "Oscar Health reports three breaches affecting about 8.1 million people",
-     "why": "A hijacked employee account, fake provider accounts on its portal and stolen logins for providers, brokers and members were used to copy member data, including Social Security numbers and claims details. Notices went out December 23.",
-     "action": "Require multi-factor sign-in on every customer, partner and staff portal you run, and watch for bulk downloads or new accounts that request large amounts of data.",
-     "heat": 4, "cat": "breach",
-     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"},
-    {"title": "Thousands of iPhones infected with data-stealing malware from fake video sites",
-     "why": "Researchers say an exploit kit on fake video and book sites, and in some ads, planted the P7 stealer on iPhones in more than 90 countries in late December. Updated phones are protected.",
-     "action": "Update company and personal iPhones to iOS 27.3.1, or iOS 18.7.13 on older models, and check your device management console for phones that are behind.",
-     "heat": 4, "cat": "malware",
-     "source_name": "The Hacker News", "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"},
-    {"title": "Coinbase says a deposit bug let attackers take about $84 million on Christmas Day",
-     "why": "Analysts tracked roughly $84 million in withdrawals from Coinbase hot wallets. Coinbase says only corporate funds were taken through a bug it has now fixed, and customer accounts were not accessed.",
-     "action": "Treat any message about this incident asking you to move crypto or verify your account as a scam, and keep business crypto in accounts with hardware-key sign-in.",
-     "heat": 3, "cat": "crypto",
-     "source_name": "The Record", "source_url": "https://therecord.media/coinbase-crypto-theft-cyberattack"},
-    {"title": "Attackers exploit an unpatched flaw in ByteDance's UI-TARS AI agent tools",
-     "why": "The agent's helper servers can listen on the whole network with no login and run commands or read files. Attacks have been seen, and the fix was never published to npm, so standard installs are still exposed.",
-     "action": "Remove UI-TARS agent servers from staff machines, or rebuild them from the GitHub source and keep them bound to localhost only.",
-     "heat": 3, "cat": "ai",
-     "source_name": "SecurityWeek", "source_url": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"},
-    {"title": "Microsoft: iOS 27 feature can let iPhones open sites Defender says it blocked",
-     "why": "On iOS 27 with Wi-Fi and cellular both on, Apple's Connectivity Assist can switch a request to cellular and load a phishing page that Microsoft Defender reported as blocked. No permanent fix date has been given.",
-     "action": "Turn off Connectivity Assist on managed iPhones in Wi-Fi settings and for each saved network, and keep Defender Web Protection switched on.",
-     "heat": 2, "cat": "phishing",
-     "source_name": "Cyber Security News", "source_url": "https://cybersecuritynews.com/ios-27-defender-phishing-blocks"}
-  ]
+ "date": "2026-12-30",
+ "items": [
+  {
+   "title": "Wyoming becomes the fourth state this month to declare a cyber emergency",
+   "why": "Attackers exploited state web servers and applications in a string of December intrusions and took personal data. Officials say more than 25 states have seen similar AI-assisted attacks, after Maryland, Missouri and Kansas also declared emergencies.",
+   "action": "Patch every internet-facing website, web app and server this week, rotate admin passwords and app secrets, and remove any public site you no longer need.",
+   "heat": 5,
+   "cat": "breach",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+  },
+  {
+   "title": "Attacker pulls live sessions from unpatched Citrix NetScaler gateways in seconds",
+   "why": "A mass scan of about 9,300 NetScaler endpoints on December 24 found 98 still missing Citrix's August fix for a login bypass, and valid session cookies were taken from 94 of them in about eight seconds.",
+   "action": "Confirm every NetScaler ADC and Gateway has Citrix's August 2026 update or later, then end all active sessions and reset passwords for accounts that used the gateway.",
+   "heat": 4,
+   "cat": "vpn",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+  },
+  {
+   "title": "Oscar Health reports three breaches affecting about 8.1 million people",
+   "why": "A hijacked employee account, fake provider accounts on its portal and stolen logins for providers, brokers and members were used to copy member data, including Social Security numbers and claims details. Notices went out December 23.",
+   "action": "Require multi-factor sign-in on every customer, partner and staff portal you run, and watch for bulk downloads or new accounts that request large amounts of data.",
+   "heat": 4,
+   "cat": "breach",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+  },
+  {
+   "title": "Thousands of iPhones infected with data-stealing malware from fake video sites",
+   "why": "Researchers say an exploit kit on fake video and book sites, and in some ads, planted the P7 stealer on iPhones in more than 90 countries in late December. Updated phones are protected.",
+   "action": "Update company and personal iPhones to iOS 27.3.1, or iOS 18.7.13 on older models, and check your device management console for phones that are behind.",
+   "heat": 4,
+   "cat": "malware",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+  },
+  {
+   "title": "ezTaxReturn breach exposes W-2 and Social Security data of 2.6 million people",
+   "why": "Oregon and Wisconsin filings say the online tax service was breached on December 10, exposing names, Social Security numbers, W-2 wage details and other tax documents. How it happened is not yet known.",
+   "action": "Have affected staff request an IRS Identity Protection PIN before filing season, and warn payroll to expect fake W-2 and refund messages in January.",
+   "heat": 3,
+   "cat": "breach",
+   "source_name": "SecurityWeek",
+   "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+  },
+  {
+   "title": "Ubiquiti fixes critical UniFi OS flaws in Dream Machines, gateways and firewalls",
+   "why": "Ten UniFi OS flaws were fixed, three critical, including one that can bypass sign-in under some conditions. Cloud Keys, Dream Machines and Routers, Cloud Gateways, NVRs and Enterprise Firewalls are affected. No attacks reported yet.",
+   "action": "Update UniFi consoles to UniFi OS 6.1.13 or later (Express 7 to 5.2.18, UniFi OS Server to 6.0.27) and turn off remote management you do not use.",
+   "heat": 3,
+   "cat": "patch",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+  }
+ ]
 }
