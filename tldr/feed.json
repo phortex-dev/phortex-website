@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "title": "Wyoming becomes the fourth state this month to declare a cyber emergency",
+      "why": "Attackers exploited state web servers and applications in a string of December intrusions and took personal data. Officials say more than 25 states have seen similar AI-assisted attacks, after Maryland, Missouri and Kansas also declared emergencies.",
+      "action": "Patch every internet-facing website, web app and server this week, rotate admin passwords and app secrets, and remove any public site you no longer need.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "heat": 5,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Oscar Health reports three breaches affecting about 8.1 million people",
+      "why": "A hijacked employee account, fake provider accounts on its portal and stolen logins for providers, brokers and members were used to copy member data, including Social Security numbers and claims details. Notices went out December 23.",
+      "action": "Require multi-factor sign-in on every customer, partner and staff portal you run, and watch for bulk downloads or new accounts that request large amounts of data.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "heat": 4,
+      "cat": "breach"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Thousands of iPhones infected with data-stealing malware from fake video sites",
+      "why": "Researchers say an exploit kit on fake video and book sites, and in some ads, planted the P7 stealer on iPhones in more than 90 countries in late December. Updated phones are protected.",
+      "action": "Update company and personal iPhones to iOS 27.3.1, or iOS 18.7.13 on older models, and check your device management console for phones that are behind.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "heat": 4,
+      "cat": "malware"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Coinbase says a deposit bug let attackers take about $84 million on Christmas Day",
+      "why": "Analysts tracked roughly $84 million in withdrawals from Coinbase hot wallets. Coinbase says only corporate funds were taken through a bug it has now fixed, and customer accounts were not accessed.",
+      "action": "Treat any message about this incident asking you to move crypto or verify your account as a scam, and keep business crypto in accounts with hardware-key sign-in.",
+      "source_name": "The Record",
+      "source_url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "heat": 3,
+      "cat": "crypto"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Attackers exploit an unpatched flaw in ByteDance's UI-TARS AI agent tools",
+      "why": "The agent's helper servers can listen on the whole network with no login and run commands or read files. Attacks have been seen, and the fix was never published to npm, so standard installs are still exposed.",
+      "action": "Remove UI-TARS agent servers from staff machines, or rebuild them from the GitHub source and keep them bound to localhost only.",
+      "source_name": "SecurityWeek",
+      "source_url": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+      "heat": 3,
+      "cat": "ai"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Microsoft: iOS 27 feature can let iPhones open sites Defender says it blocked",
+      "why": "On iOS 27 with Wi-Fi and cellular both on, Apple's Connectivity Assist can switch a request to cellular and load a phishing page that Microsoft Defender reported as blocked. No permanent fix date has been given.",
+      "action": "Turn off Connectivity Assist on managed iPhones in Wi-Fi settings and for each saved network, and keep Defender Web Protection switched on.",
+      "source_name": "Cyber Security News",
+      "source_url": "https://cybersecuritynews.com/ios-27-defender-phishing-blocks",
+      "heat": 2,
+      "cat": "phishing"
+    },
     {
       "date": "2026-12-29",
       "title": "Citrix says a hacker copied customer data and secrets from its Endpoint Management cloud",
@@ -3100,66 +3160,6 @@
       "source_url": "https://therecord.media/florida-warns-5-million-affected-financial-aid-site-breach",
       "heat": 3,
       "cat": "breach"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Binance freezes about $3 billion of the $6.3 billion stolen in its hack",
-      "why": "Update: Binance says it has frozen just under half of the funds taken after a DevOps engineer's laptop was compromised. It will cover customer losses; Chainalysis and TRM Labs link the theft to North Korea.",
-      "action": "Give admin and engineering laptops your strongest protection: phishing-resistant MFA, endpoint protection, and no standing access to production or money-moving systems.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/binance-hit-by-record-6-billion-crypto-hack",
-      "heat": 5,
-      "cat": "crypto"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "PHP2Shell flaws now confirmed exploited, including on firewalls",
-      "why": "Researchers report successful attacks on the two PHP runtime flaws patched October 21, including 24 compromised firewalls, and CISA has added them to its exploited list. Any server running PHP, including WordPress hosts, is in scope.",
-      "action": "Update PHP to 8.5.12, 8.4.27, 8.3.36 or 8.2.35 or later (or ask your host to), restart the web server, and check internet-facing devices for web shells.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/php2shell-successful-exploitation-reports-emerge",
-      "heat": 4,
-      "cat": "patch"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Cisco firewall VPN flaw is being used to knock devices offline",
-      "why": "Cisco patched an actively exploited bug in ASA and FTD firewalls that lets an outside attacker crash the device when the SSL VPN uses secondary authentication.",
-      "action": "Update Cisco ASA or FTD firewalls to Cisco's fixed release for your version, and check every VPN tunnel group, including the default one, for secondary authentication.",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html",
-      "heat": 4,
-      "cat": "vpn"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Ivanti ships more fixes for exploited Connect Secure VPN flaws",
-      "why": "On October 29 Ivanti released patches for the remaining flaws in a chain attackers used to get root on its VPN and steal Active Directory credentials.",
-      "action": "Upgrade Ivanti Connect Secure to 22.8R2.6 or 25.1.1.3, then reset the passwords of accounts the VPN uses to reach Active Directory.",
-      "source_name": "GBHackers",
-      "source_url": "https://gbhackers.com/hackers-exploit-ivanti-connect-secure-zero-day-vulnerabilities/",
-      "heat": 4,
-      "cat": "vpn"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Polymarket users lose about $2.1 million through a compromised website add-on",
-      "why": "Polymarket says a third-party provider was breached; Hudson Rock found wallet-draining code in a DebugBear performance script embedded on the site. Polymarket removed the code and says affected traders will be repaid.",
-      "action": "List every third-party script on your website and checkout pages, remove ones you no longer use, and restrict the rest with a Content Security Policy.",
-      "source_name": "The Record",
-      "source_url": "https://therecord.media/polymarket-confirms-cyberattack-third-party",
-      "heat": 3,
-      "cat": "crypto"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "319 Chrome extensions caught rerouting web searches",
-      "why": "Researchers found extensions posing as PDF converters, safe-search and AI tools, with 13.4 million installs, sending searches through servers that could redirect users to phishing pages.",
-      "action": "Review the Chrome extensions on work computers, remove PDF, search or security add-ons nobody needs, then run a full antivirus scan.",
-      "source_name": "BleepingComputer",
-      "source_url": "https://bleepingcomputer.com/news/security/chrome-extensions-with-134-million-installs-caught-hijacking-searches",
-      "heat": 3,
-      "cat": "browser"
     }
   ]
 }

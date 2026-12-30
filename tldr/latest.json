@@ -1,59 +1,35 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
-    {
-      "title": "Citrix says a hacker copied customer data and secrets from its Endpoint Management cloud",
-      "why": "An attacker broke into a Citrix Endpoint Management cloud server on Dec. 24 through an old Apache Axis flaw and copied customer databases, backups and stored credentials. Notified cloud customers are affected; self-hosted XenMobile is not.",
-      "action": "If you use Citrix Endpoint Management cloud, replace every secret stored there: certificates, API keys, Active Directory and Entra ID accounts, and VPN and Wi-Fi passwords.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "heat": 5,
-      "cat": "cloud"
-    },
-    {
-      "title": "Google says a hacker used an employee login to steal code for two Gemini 4 AI models",
-      "why": "Google disclosed that an attacker exploited a flaw involving an employee credential to get into a standalone Gemini testing environment on Dec. 24-25 and copy model code. It found no sign customer, user or training data was reached.",
-      "action": "Require phishing-resistant MFA (passkeys or security keys) on staff accounts that reach sensitive systems, and remove access to test and cloud environments people no longer need.",
-      "heat": 4,
-      "cat": "ai",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-    },
-    {
-      "title": "Halo confirms attacks on unpatched self-hosted HaloPSA servers",
-      "why": "New since yesterday: Halo says attackers began exploiting the no-login Halo2Shell flaw in the wild. Hosted instances are patched with no sign of compromise, but self-hosted servers stay exposed until owners install the fix.",
-      "action": "Update self-hosted HaloPSA to 2.250.115 (or beta 2.264.9) now, then check the server against Halo's published indicators, since patching does not undo an earlier break-in.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-      "heat": 4,
-      "cat": "patch"
-    },
-    {
-      "title": "PaperCut releases fixes for print server flaws attackers chained together",
-      "why": "New since yesterday: PaperCut shipped NG/MF 26.0.8 and 25.0.15, fixing seven flaws after attackers chained up to four of them to take over internet-facing servers. All Windows, Linux and macOS installs are affected.",
-      "action": "Upgrade PaperCut NG/MF to 26.0.8 or 25.0.15 today, then review the server against PaperCut's indicators of compromise even after upgrading.",
-      "source_name": "SecurityWeek",
-      "source_url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "heat": 4,
-      "cat": "patch"
-    },
-    {
-      "title": "Attacked mailcow webmail flaw can expose every mailbox on a server",
-      "why": "mailcow says a SOGo webmail bug lets anyone read files on the server without logging in, giving a path into every mailbox, and reports say it is being exploited. Default installs with SOGo enabled are affected.",
-      "action": "Update mailcow to 2026-12b now and change DOVECOT_MASTER_PASS if set; if you cannot update today, set SKIP_SOGO=y or add mailcow's nginx workaround.",
-      "source_name": "mailcow",
-      "source_url": "https://mailcow.email/posts/2026/release-2026-12/",
-      "heat": 4,
-      "cat": "patch"
-    },
-    {
-      "title": "CISA confirms attacks on GLPI help desk flaws, including one fixed back in 2020",
-      "why": "CISA added four exploited flaws to its catalog on Dec. 29. Two hit the GLPI IT help desk and asset tool: one exposes protected files, and one in the GenericObject plugin lets attackers inject code.",
-      "action": "If you run GLPI, update the core and the GenericObject plugin (2.14.15 or later), confirm the /files/ folder is still protected, and end any sessions you don't recognize.",
-      "heat": 3,
-      "cat": "patch",
-      "source_name": "WindowsForum",
-      "source_url": "https://windowsforum.com/news/cisa-adds-four-actively-exploited-glpi-carel-boss-and-nu-validator-flaws-to-kev.459053/"
-    }
+    {"title": "Wyoming becomes the fourth state this month to declare a cyber emergency",
+     "why": "Attackers exploited state web servers and applications in a string of December intrusions and took personal data. Officials say more than 25 states have seen similar AI-assisted attacks, after Maryland, Missouri and Kansas also declared emergencies.",
+     "action": "Patch every internet-facing website, web app and server this week, rotate admin passwords and app secrets, and remove any public site you no longer need.",
+     "heat": 5, "cat": "breach",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"},
+    {"title": "Oscar Health reports three breaches affecting about 8.1 million people",
+     "why": "A hijacked employee account, fake provider accounts on its portal and stolen logins for providers, brokers and members were used to copy member data, including Social Security numbers and claims details. Notices went out December 23.",
+     "action": "Require multi-factor sign-in on every customer, partner and staff portal you run, and watch for bulk downloads or new accounts that request large amounts of data.",
+     "heat": 4, "cat": "breach",
+     "source_name": "SecurityWeek", "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"},
+    {"title": "Thousands of iPhones infected with data-stealing malware from fake video sites",
+     "why": "Researchers say an exploit kit on fake video and book sites, and in some ads, planted the P7 stealer on iPhones in more than 90 countries in late December. Updated phones are protected.",
+     "action": "Update company and personal iPhones to iOS 27.3.1, or iOS 18.7.13 on older models, and check your device management console for phones that are behind.",
+     "heat": 4, "cat": "malware",
+     "source_name": "The Hacker News", "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"},
+    {"title": "Coinbase says a deposit bug let attackers take about $84 million on Christmas Day",
+     "why": "Analysts tracked roughly $84 million in withdrawals from Coinbase hot wallets. Coinbase says only corporate funds were taken through a bug it has now fixed, and customer accounts were not accessed.",
+     "action": "Treat any message about this incident asking you to move crypto or verify your account as a scam, and keep business crypto in accounts with hardware-key sign-in.",
+     "heat": 3, "cat": "crypto",
+     "source_name": "The Record", "source_url": "https://therecord.media/coinbase-crypto-theft-cyberattack"},
+    {"title": "Attackers exploit an unpatched flaw in ByteDance's UI-TARS AI agent tools",
+     "why": "The agent's helper servers can listen on the whole network with no login and run commands or read files. Attacks have been seen, and the fix was never published to npm, so standard installs are still exposed.",
+     "action": "Remove UI-TARS agent servers from staff machines, or rebuild them from the GitHub source and keep them bound to localhost only.",
+     "heat": 3, "cat": "ai",
+     "source_name": "SecurityWeek", "source_url": "https://securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"},
+    {"title": "Microsoft: iOS 27 feature can let iPhones open sites Defender says it blocked",
+     "why": "On iOS 27 with Wi-Fi and cellular both on, Apple's Connectivity Assist can switch a request to cellular and load a phishing page that Microsoft Defender reported as blocked. No permanent fix date has been given.",
+     "action": "Turn off Connectivity Assist on managed iPhones in Wi-Fi settings and for each saved network, and keep Defender Web Protection switched on.",
+     "heat": 2, "cat": "phishing",
+     "source_name": "Cyber Security News", "source_url": "https://cybersecuritynews.com/ios-27-defender-phishing-blocks"}
   ]
 }
