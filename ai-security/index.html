@@ -49,11 +49,11 @@
   <div class="container">
     <div class="eyebrow">Threat of the week</div>
     <article class="card intel-threat" style="margin-top:1.25rem; max-width:860px;">
-      <div class="intel-meta"><span>The Hacker News &middot; <time datetime="2026-12-29">Dec 29, 2026</time></span></div>
-      <h2 class="heading-md intel-title">Google says an attacker used an employee credential to copy code from two Gemini 4 models over Christmas</h2>
-      <p class="intel-tldr">Google said an outside attacker got into a standalone cloud testing environment on December 24 and 25 through a flaw involving an employee credential and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it found no access to customer, user or training data and is working with law enforcement.</p>
-      <div class="intel-smb"><span>SMB takeaway</span>Require phishing-resistant sign-in such as passkeys or security keys for every account that can reach test, staging or cloud environments, not just production.</div>
-      <a class="intel-link" href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      <div class="intel-meta"><span>BleepingComputer &middot; <time datetime="2026-12-30">Dec 30, 2026</time></span></div>
+      <h2 class="heading-md intel-title">Five US agencies tell organizations to replace DSA, P-256 and Ed25519 sooner after AI labs found weaknesses</h2>
+      <p class="intel-tldr">ODNI, ONCD, NSA, CISA and NIST said AI labs shared findings that put some public-key cryptography at risk, and named DSA, old Diffie-Hellman groups and pairing-based crypto as most vulnerable. Anthropic and OpenAI found the flaws testing unreleased models; no exploitation has been reported.</p>
+      <div class="intel-smb"><span>SMB takeaway</span>List where your VPNs, SSH keys, certificates and vendors rely on DSA, P-256 or Ed25519, and ask each vendor for its post-quantum migration date.</div>
+      <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
     </article>
   </div>
 </section>
@@ -67,6 +67,20 @@
     </div>
     <div class="intel-grid">
       <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-12-30">Dec 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Singapore HIV nonprofit Action for AIDS gets a ransom demand as AI-aided attacks hit the country</h3>
+        <p class="intel-tldr">Action for AIDS Singapore received an email claiming data was taken from its testing registration systems and demanding a ransom, and it has started warning clients. Singapore&#x27;s cyber agency says AI lets attackers exploit flaws cheaply, so small groups with unpatched systems and weak access controls are now targets.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Patch internet-facing systems and lock down who can reach client registration data, since AI-aided attackers now go after small organizations too.</div>
+        <a class="intel-link" href="https://therecord.media/singapore-cyberattacks-hiv-ai" target="_blank" rel="noopener noreferrer">Read The Record report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Simon Willison &middot; <time datetime="2026-12-30">Dec 30, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Willison and Helen Toner: Google&#x27;s note on the Gemini breach is too vague about whether model weights left</h3>
+        <p class="intel-tldr">Simon Willison called Google&#x27;s announcement of data taken from a testing environment frustratingly vague and highlighted Helen Toner&#x27;s view. She said Google should state plainly if Gemini weights were not stolen, since otherwise it may be the first known weight theft at a leading AI lab.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Write your own breach notice template now so that, if it is ever needed, it says plainly what data was and was not taken.</div>
+        <a class="intel-link" href="https://simonwillison.net/2026/Dec/30/helen-toner/" target="_blank" rel="noopener noreferrer">Read Simon Willison&#x27;s post &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>SecurityWeek &middot; <time datetime="2026-12-30">Dec 30, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Max-severity flaw in ByteDance UI-TARS MCP servers is exploited, and NPM still ships the vulnerable version</h3>
         <p class="intel-tldr">VulnCheck flagged CVE-2026-81735, a CVSS 10 missing-authentication bug that lets anyone on the network run commands or read and write files through UI-TARS MCP servers in HTTP mode, as exploited. ByteDance fixed it on GitHub in July and then archived the project, but the vulnerable NPM packages were never updated.</p>
@@ -79,6 +93,13 @@
         <p class="intel-tldr">A Help Net Security roundup of recent studies found only 7% of organizations using AI agents can track what an agent did, stop it mid-task and tell agents apart. In an RSA survey, nearly 80% of leaders said cutting off a compromised agent takes an hour or more, or that they have no way to do it.</p>
         <div class="intel-smb"><span>SMB takeaway</span>List every AI agent and integration with access to company systems, remove the ones unused for 60 days, and write down how to cut off each remaining one in minutes.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/" target="_blank" rel="noopener noreferrer">Read the Help Net Security roundup &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>BleepingComputer &middot; <time datetime="2026-12-29">Dec 29, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Red Hat takes Ansible Galaxy offline after attackers stole admin credentials and tokens, likely with AI help</h3>
+        <p class="intel-tldr">Security firm Lava says attackers used a zero-day in Galaxy&#x27;s import worker on December 7, uploaded six malicious collections and exposed API and GitHub tokens, an AWS key and the database password. Lava thinks AI likely sped up the attack; Red Hat is rotating credentials and still investigating.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Audit Ansible collections pulled from Galaxy since December 7, rotate Galaxy API tokens, and revoke the Ansible Galaxy app in your GitHub authorized OAuth apps.</div>
+        <a class="intel-link" href="https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/" target="_blank" rel="noopener noreferrer">Read the BleepingComputer report &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="voices">
         <div class="intel-meta"><span class="tag">Voices</span><span>Schneier on Security &middot; <time datetime="2026-12-29">Dec 29, 2026</time></span></div>
@@ -128,6 +149,13 @@
         <p class="intel-tldr">In an interview with Help Net Security, Defused CEO Simo Kohonen says AI agents that attack its decoy systems tend to be noisy, with fixed user-agent formats, probes of obviously fake paths and regular timing. He argues defenders can catch and slow them, but warns that single clues can mislead.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Place a few cheap decoys, such as a fake admin login or a canary file, where only an intruder would look, and alert on any touch.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/" target="_blank" rel="noopener noreferrer">Read the Help Net Security interview &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="voices">
+        <div class="intel-meta"><span class="tag">Voices</span><span>Embrace The Red &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Johann Rehberger used Claude Code to find a flaw chain letting a web page run SQL via Azure Arc</h3>
+        <p class="intel-tldr">Rehberger describes how Claude Code helped him find unchecked token signatures, open CORS and a stored SQL injection in the Azure Arc SQL Server extension, tracked as CVE-2026-62895. A visited site could run T-SQL as the service account; Microsoft patched it in September.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Update the Azure Arc SQL Server extension to 1.1.3518.465 or later and check that its system login has not been given sysadmin rights.</div>
+        <a class="intel-link" href="https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/" target="_blank" rel="noopener noreferrer">Read the Embrace The Red post &rarr;</a>
       </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-28">Dec 28, 2026</time></span></div>
@@ -458,34 +486,6 @@
         <div class="intel-smb"><span>SMB takeaway</span>Take package servers and AI tools such as Artifactory and Open WebUI off the open internet, or limit their admin pages to trusted networks.</div>
         <a class="intel-link" href="https://cybersecuritynews.com/defense-suppliers/" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
       </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Troy Hunt, troyhunt.com &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Hunt: AI coding dominated the Have I Been Pwned team offsite, and cheap AI tokens will not stay cheap</h3>
-        <p class="intel-tldr">Troy Hunt says building code with AI was the main theme of this year&#x27;s Have I Been Pwned team offsite, and he has moved from Copilot in the command line to Codex in the ChatGPT app. He and his readers expect heavily discounted AI usage to rise toward real prices, hitting many organizations sooner than his.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List the AI tools your business relies on and what they cost, and plan for prices going up next year.</div>
-        <a class="intel-link" href="https://www.troyhunt.com/weekly-update-535/" target="_blank" rel="noopener noreferrer">Read the update &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The New Stack, on JFrog research &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">A fake uncensored Qwen4 model on Hugging Face told AI agents to download and run spyware</h3>
-        <p class="intel-tldr">JFrog found a repackaged Qwen4 model, downloaded about 2,200 times, whose chat template slipped a hidden instruction into the first prompt telling tool-using agents to fetch and run a Windows program. The program mined crypto and stole passwords, keystrokes and browser data; Hugging Face has disabled the repository.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set coding agents and local model tools to ask before running any shell command, and only load models from the original publisher&#x27;s account.</div>
-        <a class="intel-link" href="https://thenewstack.io/qwen4-hugging-face-malware" target="_blank" rel="noopener noreferrer">Read the article &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Daniel Miessler, Unsupervised Learning &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Miessler predicts the first self-spreading prompt injection worm will hit AI agents in 2027</h3>
-        <p class="intel-tldr">In his 2027 predictions, Daniel Miessler puts about 75% odds on a documented prompt injection worm spreading across at least 1,000 people&#x27;s or organizations&#x27; AI agents. He also expects a safety-stripped open model to be used in a real attack, and urges defenders to map everywhere AI touches their systems.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Write down every place an AI assistant can read your email, files or chats and act on them, and turn off any action it can take without a person approving it.</div>
-        <a class="intel-link" href="https://newsletter.danielmiessler.com/p/new-post-bf5a" target="_blank" rel="noopener noreferrer">Read the predictions &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Unit 42, Palo Alto Networks &middot; <time datetime="2026-12-21">Dec 21, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Unit 42: internet-facing AI attack frameworks more than doubled between October and December</h3>
-        <p class="intel-tldr">Palo Alto Networks&#x27; Unit 42 says daily detections of exposed AI attack platforms such as ARTEX, CyberStrikeAI and PentAGI rose 113 percent, to about 8,300 a day. It lays out a defense plan that starts with patching internet-facing flaws within 72 hours and requiring phishing-resistant MFA for admins.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Set a written rule to patch internet-facing systems within three days, and move admin and remote-access accounts to passkeys or security keys.</div>
-        <a class="intel-link" href="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/" target="_blank" rel="noopener noreferrer">Read the Unit 42 guide &rarr;</a>
-      </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>
   </div>
@@ -595,6 +595,11 @@
         <div class="intel-voice-name">Tom Uren</div>
         <div class="intel-voice-outlet">Lawfare</div>
         <p>Cyber policy and how governments should respond to AI-driven attacks</p>
+      </a>
+      <a class="card intel-voice" href="https://embracethered.com/" target="_blank" rel="noopener noreferrer">
+        <div class="intel-voice-name">Johann Rehberger</div>
+        <div class="intel-voice-outlet">Embrace The Red</div>
+        <p>Hands-on research on prompt injection and flaws in AI agents and copilots.</p>
       </a>
     </div>
   </div>

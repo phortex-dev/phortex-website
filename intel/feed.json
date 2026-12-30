@@ -1,15 +1,55 @@
 {
   "updated": "2026-12-30",
   "threat_of_the_week": {
-    "source": "The Hacker News",
-    "date": "2026-12-29",
-    "title": "Google says an attacker used an employee credential to copy code from two Gemini 4 models over Christmas",
-    "tldr": "Google said an outside attacker got into a standalone cloud testing environment on December 24 and 25 through a flaw involving an employee credential and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it found no access to customer, user or training data and is working with law enforcement.",
-    "smb": "Require phishing-resistant sign-in such as passkeys or security keys for every account that can reach test, staging or cloud environments, not just production.",
-    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-    "link_label": "Read The Hacker News report"
+    "source": "BleepingComputer",
+    "date": "2026-12-30",
+    "title": "Five US agencies tell organizations to replace DSA, P-256 and Ed25519 sooner after AI labs found weaknesses",
+    "tldr": "ODNI, ONCD, NSA, CISA and NIST said AI labs shared findings that put some public-key cryptography at risk, and named DSA, old Diffie-Hellman groups and pairing-based crypto as most vulnerable. Anthropic and OpenAI found the flaws testing unreleased models; no exploitation has been reported.",
+    "smb": "List where your VPNs, SSH keys, certificates and vendors rely on DSA, P-256 or Ed25519, and ask each vendor for its post-quantum migration date.",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "link_label": "Read the BleepingComputer report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "BleepingComputer",
+      "date": "2026-12-29",
+      "title": "Red Hat takes Ansible Galaxy offline after attackers stole admin credentials and tokens, likely with AI help",
+      "tldr": "Security firm Lava says attackers used a zero-day in Galaxy's import worker on December 7, uploaded six malicious collections and exposed API and GitHub tokens, an AWS key and the database password. Lava thinks AI likely sped up the attack; Red Hat is rotating credentials and still investigating.",
+      "smb": "Audit Ansible collections pulled from Galaxy since December 7, rotate Galaxy API tokens, and revoke the Ansible Galaxy app in your GitHub authorized OAuth apps.",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "link_label": "Read the BleepingComputer report"
+    },
+    {
+      "cat": "news",
+      "source": "The Record",
+      "date": "2026-12-30",
+      "title": "Singapore HIV nonprofit Action for AIDS gets a ransom demand as AI-aided attacks hit the country",
+      "tldr": "Action for AIDS Singapore received an email claiming data was taken from its testing registration systems and demanding a ransom, and it has started warning clients. Singapore's cyber agency says AI lets attackers exploit flaws cheaply, so small groups with unpatched systems and weak access controls are now targets.",
+      "smb": "Patch internet-facing systems and lock down who can reach client registration data, since AI-aided attackers now go after small organizations too.",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "link_label": "Read The Record report"
+    },
+    {
+      "cat": "voices",
+      "source": "Embrace The Red",
+      "date": "2026-12-28",
+      "title": "Johann Rehberger used Claude Code to find a flaw chain letting a web page run SQL via Azure Arc",
+      "tldr": "Rehberger describes how Claude Code helped him find unchecked token signatures, open CORS and a stored SQL injection in the Azure Arc SQL Server extension, tracked as CVE-2026-62895. A visited site could run T-SQL as the service account; Microsoft patched it in September.",
+      "smb": "Update the Azure Arc SQL Server extension to 1.1.3518.465 or later and check that its system login has not been given sysadmin rights.",
+      "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+      "link_label": "Read the Embrace The Red post"
+    },
+    {
+      "cat": "voices",
+      "source": "Simon Willison",
+      "date": "2026-12-30",
+      "title": "Willison and Helen Toner: Google's note on the Gemini breach is too vague about whether model weights left",
+      "tldr": "Simon Willison called Google's announcement of data taken from a testing environment frustratingly vague and highlighted Helen Toner's view. She said Google should state plainly if Gemini weights were not stolen, since otherwise it may be the first known weight theft at a leading AI lab.",
+      "smb": "Write your own breach notice template now so that, if it is ever needed, it says plainly what data was and was not taken.",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "link_label": "Read Simon Willison's post"
+    },
     {
       "cat": "news",
       "source": "SecurityWeek",
@@ -4201,6 +4241,12 @@
       "outlet": "Lawfare",
       "focus": "Cyber policy and how governments should respond to AI-driven attacks",
       "url": "https://www.lawfaremedia.org"
+    },
+    {
+      "name": "Johann Rehberger",
+      "outlet": "Embrace The Red",
+      "focus": "Hands-on research on prompt injection and flaws in AI agents and copilots.",
+      "url": "https://embracethered.com/"
     }
   ]
 }
