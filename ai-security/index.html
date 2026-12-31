@@ -39,7 +39,7 @@
 <div class="page-hero">
   <div class="page-hero-bg"><div class="page-hero-glow"></div></div>
   <div class="container" style="position:relative;">
-    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 30, 2026</div>
+    <div class="eyebrow">AI Security TL;DR &middot; Updated Dec 31, 2026</div>
     <h1 class="heading-xl" style="max-width:820px; margin-bottom:1.25rem;">AI security, <span class="text-accent-cyan">decoded</span></h1>
     <p class="lead" style="max-width:640px;">The AI security news, conference talks and expert voices that matter, each summarized in plain English with one takeaway for small and mid-size businesses. Every item links to its original source.</p>
   </div>
@@ -63,9 +63,30 @@
     <div class="eyebrow">The feed</div>
     <h2 class="heading-lg">Latest in <span class="text-accent-cyan">AI security</span></h2>
     <div class="intel-chips" role="group" aria-label="Filter the feed">
-      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>50</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>5</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>5</span></button>
+      <button type="button" class="intel-chip" aria-pressed="true" data-filter="all">All <span>60</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="news">News <span>51</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="talk">Talks <span>5</span></button><button type="button" class="intel-chip" aria-pressed="false" data-filter="voices">Voices <span>4</span></button>
     </div>
     <div class="intel-grid">
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News &middot; <time datetime="2026-12-31">Dec 31, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Anthropic says it blocked break-in attempts in the same week an intruder copied Google&#x27;s Gemini 4 code</h3>
+        <p class="intel-tldr">Anthropic says it detected and stopped hacking attempts around the time of the Google breach, and found no sign that code, customer data or model weights were taken. Google says an attacker used a flaw involving an employee credential to reach a test environment and copy code from two Gemini 4 models at Christmas.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Review who can sign in to your test and staging environments, require phishing-resistant MFA there, and alert on bulk downloads over holidays.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, citing Lupovis &middot; <time datetime="2026-12-31">Dec 31, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">An AI agent probed HaloPSA help desks 24 days before the Halo2Shell flaw chain was made public</h3>
+        <p class="intel-tldr">Lupovis says an AI agent harness called Numa sent about 1,500 requests to HaloPSA&#x27;s public API on December 3 and filed tickets labelled as authorized tests, weeks before the critical Halo2Shell flaws were disclosed on December 28. A separate crew is exploiting HaloPSA, PaperCut and ActiveMQ to plant a crypto miner.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>Update HaloPSA, keep its anonymous ticket features off until Halo says they are safe, and search tickets since December 1 for numa or authorized assessment.</div>
+        <a class="intel-link" href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html" target="_blank" rel="noopener noreferrer">Read The Hacker News report &rarr;</a>
+      </article>
+      <article class="card intel-item" data-cat="news">
+        <div class="intel-meta"><span class="tag">News</span><span>Help Net Security &middot; <time datetime="2026-12-31">Dec 31, 2026</time></span></div>
+        <h3 class="heading-sm intel-title">Year-end reports: machine and AI-agent identities now dominate, and most of their tokens never expire</h3>
+        <p class="intel-tldr">Help Net Security rounds up identity reports finding that non-human identities make up 91 percent of active identities in sampled cloud setups, and 99 percent of repository access tokens never expire. Surveyed leaders also expect AI rollouts to widen their attack surface and cannot see every AI tool staff use.</p>
+        <div class="intel-smb"><span>SMB takeaway</span>List the API keys, service accounts and AI agent tokens in your code repos and cloud, set expiry dates on them, and remove any no one owns.</div>
+        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/" target="_blank" rel="noopener noreferrer">Read the Help Net Security roundup &rarr;</a>
+      </article>
       <article class="card intel-item" data-cat="news">
         <div class="intel-meta"><span class="tag">News</span><span>The Record &middot; <time datetime="2026-12-30">Dec 30, 2026</time></span></div>
         <h3 class="heading-sm intel-title">Singapore HIV nonprofit Action for AIDS gets a ransom demand as AI-aided attacks hit the country</h3>
@@ -464,27 +485,6 @@
         <p class="intel-tldr">Security lab Irregular tested nine open-weight models as hacking agents and found they solved 70 percent of single-step challenges but only 14 percent of long attack scenarios. The models refused just twice in over 700,000 requests, so their safeguards did little.</p>
         <div class="intel-smb"><span>SMB takeaway</span>Plan as if any attacker can run capable AI hacking tools for a few dollars, and close easy single-step holes such as default passwords and exposed admin pages.</div>
         <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/" target="_blank" rel="noopener noreferrer">Read the Help Net Security report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="voices">
-        <div class="intel-meta"><span class="tag">Voices</span><span>Ricardo Amper, via Help Net Security &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Amper: people approving hundreds of AI requests a day stop really checking, so ask for fewer approvals</h3>
-        <p class="intel-tldr">Incode&#x27;s CEO told Help Net Security that routine human sign-off on AI agent actions turns into a rubber stamp that attackers can exploit, much like MFA fatigue. He argues for keeping approvals for a few critical decisions, auditing samples of the rest, and giving each agent its own limited identity.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>List the few AI agent actions that truly need a human yes, such as payments or data exports, and give every agent its own account with a spending limit.</div>
-        <a class="intel-link" href="https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/" target="_blank" rel="noopener noreferrer">Read the interview &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>The Hacker News, on Microsoft and Ivanti &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Microsoft ties stolen app credentials from Ivanti&#x27;s cloud service to an AI-run campaign it calls Storm-3429</h3>
-        <p class="intel-tldr">Microsoft says attackers used app and service-principal credentials linked to Ivanti&#x27;s cloud IT service to read mailboxes and keep access in Entra ID tenants, with an agentic attack framework doing much of the work. Ivanti took the service offline, found no zero-day and says only a handful of customers may be affected.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Rotate the secrets your vendor apps hold in your Microsoft tenant and review service-principal sign-ins from unfamiliar networks.</div>
-        <a class="intel-link" href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
-      </article>
-      <article class="card intel-item" data-cat="news">
-        <div class="intel-meta"><span class="tag">News</span><span>Cyber Security News, on Hunt.io research &middot; <time datetime="2026-12-22">Dec 22, 2026</time></span></div>
-        <h3 class="heading-sm intel-title">Hunt.io: AI agents scanned 130 defense suppliers and got admin access on 138 Artifactory servers</h3>
-        <p class="intel-tldr">Exposed attacker workspaces show ARTEX and Hermes agents testing 42 of 130 US and European defense and aerospace suppliers, with findings at 26, which does not mean 26 breaches. A wider sweep reported admin access on 138 of about 320 JFrog Artifactory servers, including one at a European aerospace maker.</p>
-        <div class="intel-smb"><span>SMB takeaway</span>Take package servers and AI tools such as Artifactory and Open WebUI off the open internet, or limit their admin pages to trusted networks.</div>
-        <a class="intel-link" href="https://cybersecuritynews.com/defense-suppliers/" target="_blank" rel="noopener noreferrer">Read the report &rarr;</a>
       </article>
     </div>
     <p class="threat-source" style="margin-top:1.5rem;">Summaries are written by Phortex and link to the original source. Not legal or incident-response advice.</p>

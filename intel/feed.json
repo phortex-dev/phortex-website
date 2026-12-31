@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "threat_of_the_week": {
     "source": "BleepingComputer",
     "date": "2026-12-30",
@@ -10,6 +10,36 @@
     "link_label": "Read the BleepingComputer report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Hacker News",
+      "date": "2026-12-31",
+      "title": "Anthropic says it blocked break-in attempts in the same week an intruder copied Google's Gemini 4 code",
+      "tldr": "Anthropic says it detected and stopped hacking attempts around the time of the Google breach, and found no sign that code, customer data or model weights were taken. Google says an attacker used a flaw involving an employee credential to reach a test environment and copy code from two Gemini 4 models at Christmas.",
+      "smb": "Review who can sign in to your test and staging environments, require phishing-resistant MFA there, and alert on bulk downloads over holidays.",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, citing Lupovis",
+      "date": "2026-12-31",
+      "title": "An AI agent probed HaloPSA help desks 24 days before the Halo2Shell flaw chain was made public",
+      "tldr": "Lupovis says an AI agent harness called Numa sent about 1,500 requests to HaloPSA's public API on December 3 and filed tickets labelled as authorized tests, weeks before the critical Halo2Shell flaws were disclosed on December 28. A separate crew is exploiting HaloPSA, PaperCut and ActiveMQ to plant a crypto miner.",
+      "smb": "Update HaloPSA, keep its anonymous ticket features off until Halo says they are safe, and search tickets since December 1 for numa or authorized assessment.",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "Help Net Security",
+      "date": "2026-12-31",
+      "title": "Year-end reports: machine and AI-agent identities now dominate, and most of their tokens never expire",
+      "tldr": "Help Net Security rounds up identity reports finding that non-human identities make up 91 percent of active identities in sampled cloud setups, and 99 percent of repository access tokens never expire. Surveyed leaders also expect AI rollouts to widen their attack surface and cannot see every AI tool staff use.",
+      "smb": "List the API keys, service accounts and AI agent tokens in your code repos and cloud, set expiry dates on them, and remove any no one owns.",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "link_label": "Read the Help Net Security roundup"
+    },
     {
       "cat": "news",
       "source": "BleepingComputer",
