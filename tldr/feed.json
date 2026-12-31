@@ -13,6 +13,16 @@
     },
     {
       "date": "2026-12-31",
+      "title": "ZeroTier breach: company tells hosted network users to rebuild their networks",
+      "why": "Attackers used a suspected zero-day in ZeroTier's Legacy Central platform between December 18 and 22 and may have reached hosted controller keys, which could let them add devices to customer networks. Self-hosted controllers are not affected.",
+      "action": "If you use ZeroTier Central, recreate your networks and move devices over, reset and re-enroll MFA, and remove any devices or admins you don't recognize.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "heat": 4,
+      "cat": "vpn"
+    },
+    {
+      "date": "2026-12-31",
       "title": "Third VMware vCenter flaw in two months confirmed under attack",
       "why": "CISA says attackers are using a command injection flaw in vCenter that Broadcom fixed on December 17. It needs admin access, so it is mainly used after a break-in. There is no workaround.",
       "action": "Update vCenter to 9.1.2.0100, 9.0.2.0400 or 8.0 U3n now, and check that vCenter admin access is limited to a few named accounts with multi-factor sign-in.",
@@ -50,16 +60,6 @@
       "source_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
       "heat": 3,
       "cat": "policy"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "HaloPSA update: attackers probed it weeks early, and a second flaw is fixed",
-      "why": "New research shows an AI-assisted crew abused HaloPSA's anonymous ticket feature on December 3, before the Halo2Shell flaw went public. Halo also found a second no-login flaw in a knowledge base endpoint.",
-      "action": "Update HaloPSA to the latest version, keep anonymous features off, and search tickets since December 1 for \"numa\" or \"authorized assessment\".",
-      "source_name": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "heat": 3,
-      "cat": "patch"
     },
     {
       "date": "2026-12-30",
