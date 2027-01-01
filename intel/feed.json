@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "threat_of_the_week": {
     "source": "BleepingComputer",
     "date": "2026-12-30",
@@ -10,6 +10,56 @@
     "link_label": "Read the BleepingComputer report"
   },
   "items": [
+    {
+      "cat": "news",
+      "source": "The Record",
+      "date": "2026-12-31",
+      "title": "At least 18 European banks cut back online services over two weeks as Italy ties an attack surge to AI",
+      "tldr": "Banks in the Netherlands, Malta, Germany, Italy, Belgium and France restricted online banking after breaches or as a precaution, and an Italian IT provider's outage locked about five million customers out. Italy logged 1,422 incidents from October to late December, up from 137 a year earlier, and blamed agentic AI.",
+      "smb": "Ask your bank and payroll provider how you would pay staff and suppliers if their online service went down for a week, and write that backup plan down.",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "link_label": "Read The Record report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, citing Jamf Threat Labs",
+      "date": "2026-12-30",
+      "title": "Signed macOS RPG Stealer poses as a Chrome update and takes AI coding tool logins",
+      "tldr": "Jamf found a Mac stealer, signed with a now-revoked Apple developer ID, that tricks people into pasting a Terminal command from a fake page. It takes browser and Keychain data, wallets and .env files, plus credentials for Claude Code, Codex, Gemini, Cursor and GitHub Copilot, and gives the operator remote control.",
+      "smb": "Tell staff never to paste commands from a web page into Terminal, and rotate AI tool and cloud keys on any Mac that did.",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "Dark Reading",
+      "date": "2026-12-31",
+      "title": "Dark Reading commentary: AI agents with write access to quotes and contracts act like unvetted insiders",
+      "tldr": "Salesforce product manager Eshaan Jain warns that agents which quote, discount or edit contracts can be steered by planted text in CRM fields or abused with stolen OAuth tokens. He argues their mistakes spread across many deals at once, so they need the same approvals a sales rep gets.",
+      "smb": "Keep any AI agent in your CRM read-only on prices and contract terms, and send its quotes through the same approval step as a person's.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "link_label": "Read the Dark Reading commentary"
+    },
+    {
+      "cat": "talk",
+      "source": "40th Chaos Communication Congress",
+      "date": "2026-12-28",
+      "title": "40C3 talk: fuzzing experts say AI fuzzers fall well short of the demos",
+      "tldr": "Speakers vanHauser and Addison presented tools that show which code a fuzzing harness can never reach and reported bugs in more than 12 OSS-Fuzz projects. The talk description says current AI performs considerably worse at fuzzing than hyped blog posts suggest.",
+      "smb": "Ask vendors who claim AI finds all their bugs what other testing they run, and keep patching on a schedule regardless.",
+      "url": "https://media.ccc.de/v/40c3-2809-fuzzing-is-not-dead",
+      "link_label": "Watch the 40C3 talk"
+    },
+    {
+      "cat": "voices",
+      "source": "Troy Hunt",
+      "date": "2027-01-01",
+      "title": "Troy Hunt and Scott Helme close 2026 calling it an unprecedented year, with AI speeding everything up",
+      "tldr": "In his year-end live update, recorded with Scott Helme, Troy Hunt says AI is accelerating change so fast that the next year is hard to predict. He flags current risks to encryption, the need to move quickly to post-quantum cryptography, and expects many more data breaches.",
+      "smb": "Check your email addresses on Have I Been Pwned and turn on multifactor sign-in for every account that appears there.",
+      "url": "https://www.troyhunt.com/weekly-update-536/",
+      "link_label": "Read Troy Hunt's update"
+    },
     {
       "cat": "news",
       "source": "The Hacker News",
