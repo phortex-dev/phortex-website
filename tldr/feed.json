@@ -23,6 +23,16 @@
     },
     {
       "date": "2027-01-01",
+      "title": "Anthropic says Claude sent chat titles to a fraud-check vendor for over two years",
+      "why": "Anthropic says chat, project and artifact titles from Claude on the web, Desktop and mobile went to fraud vendor Sift from mid-2024 to December 2026, plus some page addresses and mobile location. Full chats and the API were not included.",
+      "action": "Update the Claude mobile app to 1.260709 or later, restart Claude Desktop, and remind staff not to put client names or secrets in prompts, since titles can quote them.",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "heat": 4,
+      "cat": "ai"
+    },
+    {
+      "date": "2027-01-01",
       "title": "ScyllaDB cloud breach reached 11 customers; Crypto.com warns exchange users",
       "why": "An attacker broke into ScyllaDB's build system in mid-December, took source code and customer database passwords, and copied data from a few customer clusters. Crypto.com says some Exchange transaction data may be affected but funds are safe.",
       "action": "If you use Scylla Cloud, rotate all database passwords and remove unknown IPs and users. Everyone: verify any breach notice through a support page you open yourself.",
@@ -50,16 +60,6 @@
       "source_url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
       "heat": 3,
       "cat": "crypto"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Vim flaw lets a crafted text file run commands when opened on Linux or Mac",
-      "why": "Terminal versions of Vim before 9.2.1608 can run commands hidden in a file when it is opened. No attacks are reported yet, but working proof-of-concept code is public. The graphical version is not affected.",
-      "action": "Update Vim to 9.2.1608 or your distribution's patched package on servers and Macs, and avoid opening untrusted files in Vim until you do.",
-      "source_name": "BleepingComputer",
-      "source_url": "https://bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
-      "heat": 2,
-      "cat": "patch"
     },
     {
       "date": "2026-12-31",

@@ -5,55 +5,55 @@
    "title": "Zapier breach exposed customer records and keys typed directly into Zap steps",
    "why": "An attacker used a Zapier employee's account to query customer names, emails, hashed passwords, Zap settings and some support tickets from March to July. API keys or passwords pasted into Webhooks or Code steps were exposed; normal app connections were not.",
    "action": "Run Zapier's credential cleanup tool, rotate any key or password typed into a Zap step, move it into an App Connection, and turn on multi-factor sign-in for every Zapier user.",
-   "heat": 5,
-   "cat": "cloud",
    "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+   "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "heat": 5,
+   "cat": "cloud"
   },
   {
    "title": "Foxit admin console flaw let attackers sign in to about 100 Microsoft 365 tenants",
    "why": "Attackers abused a cross-tenant flaw in Foxit's Admin Console to get customer integration secrets, then used them on December 31 to sign in to Foxit apps in about 100 Microsoft Entra tenants. Depending on app permissions, directory data may be exposed.",
    "action": "If you use Foxit PDF sign-on or directory sync, revoke the app's client secret in Entra, pause the sync, check sign-ins from 149.88.98.71 and save your audit logs.",
-   "heat": 4,
-   "cat": "cloud",
    "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+   "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "heat": 4,
+   "cat": "cloud"
+  },
+  {
+   "title": "Anthropic says Claude sent chat titles to a fraud-check vendor for over two years",
+   "why": "Anthropic says chat, project and artifact titles from Claude on the web, Desktop and mobile went to fraud vendor Sift from mid-2024 to December 2026, plus some page addresses and mobile location. Full chats and the API were not included.",
+   "action": "Update the Claude mobile app to 1.260709 or later, restart Claude Desktop, and remind staff not to put client names or secrets in prompts, since titles can quote them.",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "heat": 4,
+   "cat": "ai"
   },
   {
    "title": "ScyllaDB cloud breach reached 11 customers; Crypto.com warns exchange users",
    "why": "An attacker broke into ScyllaDB's build system in mid-December, took source code and customer database passwords, and copied data from a few customer clusters. Crypto.com says some Exchange transaction data may be affected but funds are safe.",
    "action": "If you use Scylla Cloud, rotate all database passwords and remove unknown IPs and users. Everyone: verify any breach notice through a support page you open yourself.",
-   "heat": 3,
-   "cat": "breach",
    "source_name": "SecurityWeek",
-   "source_url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code"
+   "source_url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+   "heat": 3,
+   "cat": "breach"
   },
   {
    "title": "Rewst and Kaseya tell MSPs to rotate keys after automation platform break-ins",
    "why": "Rewst blocked unauthorized access to its Rewst Classic US platform and told customers to rotate integration passwords and API keys. Kaseya has issued similar resets tied to Simplesat, Rewst Classic and MSPbots. Client Microsoft 365 tenants may be at risk.",
    "action": "Ask your IT provider whether they use Rewst, Simplesat or MSPbots, and confirm they have rotated those keys and checked your Microsoft 365 for new admins or app secrets.",
-   "heat": 3,
-   "cat": "cloud",
    "source_name": "Field Effect",
-   "source_url": "https://fieldeffect.com/blog/rewst-classic-us-security-incident"
+   "source_url": "https://fieldeffect.com/blog/rewst-classic-us-security-incident",
+   "heat": 3,
+   "cat": "cloud"
   },
   {
    "title": "Bittensor loses about $36 million in TAO through a bug fixed two weeks earlier",
    "why": "Attackers used a flaw in the RISC Zero proof library to take over six large Bittensor accounts and move about 230,000 TAO. The fix came out December 15 but Bittensor had not applied it. About 91,000 TAO was recovered and a co-founder pledged repayment.",
    "action": "Track the outside libraries your software depends on and apply critical security fixes within days, not weeks, especially where money or account access is involved.",
-   "heat": 3,
-   "cat": "crypto",
    "source_name": "Cryptonews",
-   "source_url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/"
-  },
-  {
-   "title": "Vim flaw lets a crafted text file run commands when opened on Linux or Mac",
-   "why": "Terminal versions of Vim before 9.2.1608 can run commands hidden in a file when it is opened. No attacks are reported yet, but working proof-of-concept code is public. The graphical version is not affected.",
-   "action": "Update Vim to 9.2.1608 or your distribution's patched package on servers and Macs, and avoid opening untrusted files in Vim until you do.",
-   "heat": 2,
-   "cat": "patch",
-   "source_name": "BleepingComputer",
-   "source_url": "https://bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened"
+   "source_url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+   "heat": 3,
+   "cat": "crypto"
   }
  ]
 }
