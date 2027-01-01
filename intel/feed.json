@@ -12,6 +12,36 @@
   "items": [
     {
       "cat": "news",
+      "source": "The Hacker News",
+      "date": "2027-01-01",
+      "title": "Anthropic says Claude apps sent chat titles and some locations to fraud vendor Sift for about two years",
+      "tldr": "Anthropic said Claude web, Desktop and mobile apps unintentionally sent chat and project titles, page addresses and some mobile locations to fraud-prevention firm Sift from mid-2024 to December 2026. It says full chats and the API were not affected, and it is deleting the data and auditing other vendors.",
+      "smb": "Check what your AI tools send to third-party trackers, keep client names and secrets out of chat titles, and update the Claude mobile app and restart Desktop.",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "link_label": "Read The Hacker News report"
+    },
+    {
+      "cat": "news",
+      "source": "The Hacker News, citing SOCRadar",
+      "date": "2027-01-01",
+      "title": "SOCRadar: AI agents likely ran most of the OMPLocker ransomware attack on an Indian GovTech supplier",
+      "tldr": "SOCRadar says a November intrusion at an Indian government tech supplier, which affected seven public clients, was mostly run by AI coding agents, with about 2,280 generated scripts against 39 typed commands. The attackers got in through a test analytics server and an identity system still on factory logins.",
+      "smb": "Find and change every default admin login, including on test and pre-production systems, and alert on mass deletions in cloud storage.",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "link_label": "Read The Hacker News roundup"
+    },
+    {
+      "cat": "news",
+      "source": "OpenSSH",
+      "date": "2026-12-28",
+      "title": "OpenSSH 10.7 ships a record batch of fixes, many found by AI, and promises more frequent security releases",
+      "tldr": "The OpenSSH team released version 10.7 with an unprecedented number of bug fixes, crediting community reports and Anthropic's open-source scanner, with most security bugs of limited impact. The maintainers say attackers can likely find the same bugs with AI, so they will release fixes more often for now.",
+      "smb": "Update OpenSSH on servers, firewalls and laptops to 10.7 and set a monthly check so faster upstream releases actually reach your systems.",
+      "url": "https://www.openssh.org/txt/release-10.7",
+      "link_label": "Read the OpenSSH release notes"
+    },
+    {
+      "cat": "news",
       "source": "The Record",
       "date": "2026-12-31",
       "title": "At least 18 European banks cut back online services over two weeks as Italy ties an attack surge to AI",
