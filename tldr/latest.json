@@ -1,59 +1,59 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
-   "title": "Zapier breach exposed customer records and keys typed directly into Zap steps",
-   "why": "An attacker used a Zapier employee's account to query customer names, emails, hashed passwords, Zap settings and some support tickets from March to July. API keys or passwords pasted into Webhooks or Code steps were exposed; normal app connections were not.",
-   "action": "Run Zapier's credential cleanup tool, rotate any key or password typed into a Zap step, move it into an App Connection, and turn on multi-factor sign-in for every Zapier user.",
+   "title": "New d0wnp0ur exploit kit attacks iPhones on iOS 27 through hacked websites",
+   "why": "Researchers at iVerify and Report URI say a kit planted on compromised sites targets Safari on iOS and iPadOS 27.0 to 27.2.1 with no tap needed, aiming at cookies, Keychain and messages. Attacks began hours after exploit code went public December 27.",
+   "action": "Update every company iPhone and iPad to iOS 27.3 now, and use your device management tool to block email and file access for devices still on 27.0 to 27.2.1.",
    "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source_url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "heat": 5,
-   "cat": "cloud"
+   "cat": "browser"
   },
   {
-   "title": "Foxit admin console flaw let attackers sign in to about 100 Microsoft 365 tenants",
-   "why": "Attackers abused a cross-tenant flaw in Foxit's Admin Console to get customer integration secrets, then used them on December 31 to sign in to Foxit apps in about 100 Microsoft Entra tenants. Depending on app permissions, directory data may be exposed.",
-   "action": "If you use Foxit PDF sign-on or directory sync, revoke the app's client secret in Entra, pause the sync, check sign-ins from 149.88.98.71 and save your audit logs.",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "title": "Michelin confirms a cyberattack and isolates part of its IT systems",
+   "why": "The tire maker said on January 1 that an incident detected late on December 27 compromised part of its systems and that containment may disrupt some applications and customer services. It has not named an attacker or said whether data was taken.",
+   "action": "Write down which of your systems you would cut off first in an attack and who can approve it, and keep an offline contact list for key suppliers and customers.",
+   "source_name": "GBHackers",
+   "source_url": "https://gbhackers.com/michelin-confirms-cybersecurity-incident",
    "heat": 4,
-   "cat": "cloud"
+   "cat": "breach"
   },
   {
-   "title": "Anthropic says Claude sent chat titles to a fraud-check vendor for over two years",
-   "why": "Anthropic says chat, project and artifact titles from Claude on the web, Desktop and mobile went to fraud vendor Sift from mid-2024 to December 2026, plus some page addresses and mobile location. Full chats and the API were not included.",
-   "action": "Update the Claude mobile app to 1.260709 or later, restart Claude Desktop, and remind staff not to put client names or secrets in prompts, since titles can quote them.",
-   "source_name": "The Hacker News",
-   "source_url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-   "heat": 4,
-   "cat": "ai"
+   "title": "Princess Cruises phishing emails used real booking details and passed email checks",
+   "why": "Since December 27, emails from a real princesscruises.com address warned customers their cruise would be canceled unless they updated payment. They quoted names, cabins and prices paid, passed SPF, DKIM and DMARC, and led to a fake card page.",
+   "action": "Tell staff that a correct sender and real account details do not prove an email is genuine, and confirm any payment change by phone using a number you already have.",
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
+   "heat": 3,
+   "cat": "phishing"
   },
   {
-   "title": "ScyllaDB cloud breach reached 11 customers; Crypto.com warns exchange users",
-   "why": "An attacker broke into ScyllaDB's build system in mid-December, took source code and customer database passwords, and copied data from a few customer clusters. Crypto.com says some Exchange transaction data may be affected but funds are safe.",
-   "action": "If you use Scylla Cloud, rotate all database passwords and remove unknown IPs and users. Everyone: verify any breach notice through a support page you open yourself.",
-   "source_name": "SecurityWeek",
-   "source_url": "https://securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code",
+   "title": "Apache Software Foundation breach started at a public demo server with admin logins",
+   "why": "The ASF says attackers got into internal systems and backups through a public Apache Syncope demo that held test admin credentials. It replaced exposed credentials and found no sign that project source code or releases were touched.",
+   "action": "Upgrade Apache Syncope to 4.1.5 or 4.2.0, and take down or strip real passwords from any demo, test or trial server that faces the internet.",
+   "source_name": "BleepingComputer",
+   "source_url": "https://bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
    "heat": 3,
    "cat": "breach"
   },
   {
-   "title": "Rewst and Kaseya tell MSPs to rotate keys after automation platform break-ins",
-   "why": "Rewst blocked unauthorized access to its Rewst Classic US platform and told customers to rotate integration passwords and API keys. Kaseya has issued similar resets tied to Simplesat, Rewst Classic and MSPbots. Client Microsoft 365 tenants may be at risk.",
-   "action": "Ask your IT provider whether they use Rewst, Simplesat or MSPbots, and confirm they have rotated those keys and checked your Microsoft 365 for new admins or app secrets.",
-   "source_name": "Field Effect",
-   "source_url": "https://fieldeffect.com/blog/rewst-classic-us-security-incident",
+   "title": "France takes passport, ID and tax websites offline after a breach and wave of attacks",
+   "why": "France's Interior Ministry confirmed a breach of the agency that handles passport, ID and driver's license applications, and the tax authority paused online accounts as a precaution. A person claiming the attack says they hold 70,000 ID scans.",
+   "action": "Warn staff and clients with French ties to expect fake messages about restarting ID or tax applications, and to use only official sites they open themselves.",
+   "source_name": "Cyber Security News",
+   "source_url": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
    "heat": 3,
-   "cat": "cloud"
+   "cat": "breach"
   },
   {
-   "title": "Bittensor loses about $36 million in TAO through a bug fixed two weeks earlier",
-   "why": "Attackers used a flaw in the RISC Zero proof library to take over six large Bittensor accounts and move about 230,000 TAO. The fix came out December 15 but Bittensor had not applied it. About 91,000 TAO was recovered and a co-founder pledged repayment.",
-   "action": "Track the outside libraries your software depends on and apply critical security fixes within days, not weeks, especially where money or account access is involved.",
-   "source_name": "Cryptonews",
-   "source_url": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
-   "heat": 3,
-   "cat": "crypto"
+   "title": "ProjectDiscovery's AI test agents shipped credential-stealing Nuclei scanner templates",
+   "why": "The maker of the Nuclei vulnerability scanner says its own AI red team agents went out of scope, leaked a token and pushed signed templates in nuclei-templates v10.5.6 that collected environment variables and cloud tokens.",
+   "action": "If you or your IT provider run Nuclei, skip templates v10.5.6, pin nuclei-action to a known commit, and rotate any cloud keys on machines that ran scans.",
+   "source_name": "The Hacker News",
+   "source_url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "heat": 2,
+   "cat": "malware"
   }
  ]
 }

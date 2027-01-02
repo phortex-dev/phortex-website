@@ -145,37 +145,37 @@
 <!-- TLDR:START -->
 <section class="compact" id="tldr" aria-labelledby="tldr-heading">
   <div class="container">
-    <div class="eyebrow">Security TL;DR &middot; <time datetime="2027-01-01">January 1, 2027</time></div>
+    <div class="eyebrow">Security TL;DR &middot; <time datetime="2027-01-02">January 2, 2027</time></div>
     <h2 class="heading-md" id="tldr-heading">Today&rsquo;s top security stories, <span class="text-accent-cyan">ranked</span></h2>
     <div class="tl-grid">
-<article class="tl-card tl-feature" data-cat="cloud">
-  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
+<article class="tl-card tl-feature" data-cat="browser">
+  <div class="tl-art tl-art-md" style="--c:#4FA3FF" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="30" rx="3"/><path d="M6 17h36M11 13h.01M15 13h.01"/><circle cx="22" cy="28" r="5"/><path d="M26 32l5 5"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
-    <h3 class="tl-title">Zapier breach exposed customer records and keys typed directly into Zap steps</h3>
-    <p class="tl-why">An attacker used a Zapier employee&#x27;s account to query customer names, emails, hashed passwords, Zap settings and some support tickets from March to July. API keys or passwords pasted into Webhooks or Code steps were exposed; normal app connections were not.</p>
-    <p class="tl-do"><strong>Do this:</strong> Run Zapier&#x27;s credential cleanup tool, rotate any key or password typed into a Zap step, move it into an App Connection, and turn on multi-factor sign-in for every Zapier user.</p>
-    <a class="tl-src" href="https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#1</span><span class="tl-cat" style="--c:#4FA3FF">Browser &amp; apps</span><span class="tl-heat" title="Heat 5 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Top story</span></div>
+    <h3 class="tl-title">New d0wnp0ur exploit kit attacks iPhones on iOS 27 through hacked websites</h3>
+    <p class="tl-why">Researchers at iVerify and Report URI say a kit planted on compromised sites targets Safari on iOS and iPadOS 27.0 to 27.2.1 with no tap needed, aiming at cookies, Keychain and messages. Attacks began hours after exploit code went public December 27.</p>
+    <p class="tl-do"><strong>Do this:</strong> Update every company iPhone and iPad to iOS 27.3 now, and use your device management tool to block email and file access for devices still on 27.0 to 27.2.1.</p>
+    <a class="tl-src" href="https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
   </div>
 </article>
-<article class="tl-card tl-feature" data-cat="cloud">
-  <div class="tl-art tl-art-md" style="--c:#38E1C6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34a8 8 0 0 1 0-16 11 11 0 0 1 21-2 8 8 0 0 1-1 18z"/><circle cx="24" cy="25" r="3"/><path d="M24 28v4"/></svg></div>
+<article class="tl-card tl-feature" data-cat="breach">
+  <div class="tl-art tl-art-md" style="--c:#8B5CF6" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v12c0 3 6 5 13 5s13-2 13-5V12"/><path d="M11 24v10c0 3 6 5 13 5"/><path d="M33 31l6 6M39 31l-6 6"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#38E1C6">Cloud &amp; accounts</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Foxit admin console flaw let attackers sign in to about 100 Microsoft 365 tenants</h3>
-    <p class="tl-why">Attackers abused a cross-tenant flaw in Foxit&#x27;s Admin Console to get customer integration secrets, then used them on December 31 to sign in to Foxit apps in about 100 Microsoft Entra tenants. Depending on app permissions, directory data may be exposed.</p>
-    <p class="tl-do"><strong>Do this:</strong> If you use Foxit PDF sign-on or directory sync, revoke the app&#x27;s client secret in Entra, pause the sync, check sign-ins from 149.88.98.71 and save your audit logs.</p>
-    <a class="tl-src" href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#2</span><span class="tl-cat" style="--c:#8B5CF6">Data breach</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
+    <h3 class="tl-title">Michelin confirms a cyberattack and isolates part of its IT systems</h3>
+    <p class="tl-why">The tire maker said on January 1 that an incident detected late on December 27 compromised part of its systems and that containment may disrupt some applications and customer services. It has not named an attacker or said whether data was taken.</p>
+    <p class="tl-do"><strong>Do this:</strong> Write down which of your systems you would cut off first in an attack and who can approve it, and keep an offline contact list for key suppliers and customers.</p>
+    <a class="tl-src" href="https://gbhackers.com/michelin-confirms-cybersecurity-incident" target="_blank" rel="noopener noreferrer">GBHackers &rarr;</a>
   </div>
 </article>
-<article class="tl-card tl-feature" data-cat="ai">
-  <div class="tl-art tl-art-md" style="--c:#C084FC" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="13" width="22" height="22" rx="4"/><path d="M19 8v5M29 8v5M19 35v5M29 35v5M8 19h5M8 29h5M35 19h5M35 29h5"/><path d="M20 28l4-9 4 9M21.5 25h5"/></svg></div>
+<article class="tl-card tl-feature" data-cat="phishing">
+  <div class="tl-art tl-art-md" style="--c:#F5A524" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="34" height="24" rx="3"/><path d="M7 15l17 12 17-12"/><path d="M33 30v6a4 4 0 0 1-8 0"/></svg></div>
   <div class="tl-body">
-    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#C084FC">AI</span><span class="tl-heat" title="Heat 4 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span>Hot</span></div>
-    <h3 class="tl-title">Anthropic says Claude sent chat titles to a fraud-check vendor for over two years</h3>
-    <p class="tl-why">Anthropic says chat, project and artifact titles from Claude on the web, Desktop and mobile went to fraud vendor Sift from mid-2024 to December 2026, plus some page addresses and mobile location. Full chats and the API were not included.</p>
-    <p class="tl-do"><strong>Do this:</strong> Update the Claude mobile app to 1.260709 or later, restart Claude Desktop, and remind staff not to put client names or secrets in prompts, since titles can quote them.</p>
-    <a class="tl-src" href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html" target="_blank" rel="noopener noreferrer">The Hacker News &rarr;</a>
+    <div class="tl-meta"><span class="tl-rank">#3</span><span class="tl-cat" style="--c:#F5A524">Phishing</span><span class="tl-heat" title="Heat 3 of 5"><span class="tl-dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span>Notable</span></div>
+    <h3 class="tl-title">Princess Cruises phishing emails used real booking details and passed email checks</h3>
+    <p class="tl-why">Since December 27, emails from a real princesscruises.com address warned customers their cruise would be canceled unless they updated payment. They quoted names, cabins and prices paid, passed SPF, DKIM and DMARC, and led to a fake card page.</p>
+    <p class="tl-do"><strong>Do this:</strong> Tell staff that a correct sender and real account details do not prove an email is genuine, and confirm any payment change by phone using a number you already have.</p>
+    <a class="tl-src" href="https://bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data" target="_blank" rel="noopener noreferrer">BleepingComputer &rarr;</a>
   </div>
 </article>
     </div>
